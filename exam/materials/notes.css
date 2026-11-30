@@ -107,31 +107,6 @@ th, td {
 }
 th { color: var(--accent); }
 .unit-cell-table th:nth-child(n+3) { white-space: nowrap; }
-.source-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
-  gap: 13px;
-  margin-top: 19px;
-}
-.source-grid figure { min-width: 0; margin: 0; }
-.source-grid a {
-  display: block;
-  padding: 8px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  background: var(--background);
-  text-decoration: none;
-}
-.source-grid a:hover { border-color: var(--accent); }
-.source-grid img {
-  display: block;
-  width: 100%;
-  height: clamp(175px, 27vw, 295px);
-  object-fit: contain;
-  border-radius: 4px;
-}
-.source-grid figcaption { margin: 7px 1px 0; line-height: 1.5; }
-.source-grid small { display: block; color: var(--muted); margin-top: 5px; }
 .crystal-demo { margin: 15px 0 20px; }
 .crystal-demo[hidden] { display: none; }
 .cell-controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 7px 0 10px; }
@@ -181,4 +156,58 @@ canvas:active { cursor: grabbing; }
   .cell-label { padding: 0 13px 12px; }
   .chapter-jump { gap: 3px 13px; font-size: .87rem; }
   th, td { padding-inline: 6px; }
+}
+
+.note-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+  gap: 14px;
+  margin-block: 20px 4px;
+}
+.note-figure {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(9px, 2vw, 16px);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+}
+.note-figure h4 { margin: 2px 3px 10px; }
+.note-figure svg { display: block; width: 100%; height: auto; }
+.note-figure figcaption, .note-figure .rockwell-result {
+  margin: 7px 3px 2px;
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.note-figure svg text { fill: var(--text); font: 18px system-ui, "Microsoft YaHei", sans-serif; }
+.note-figure svg .hint { fill: var(--atom); font-size: 16px; }
+.note-figure svg .unit { fill: var(--muted); font-size: 16px; }
+.note-figure svg :is(.axis, .curve, .alt, .guide) {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.note-figure svg .axis { stroke: #8ca4b5; stroke-width: 1.6; }
+.note-figure svg .guide { stroke: #6c899b; stroke-width: 1.25; stroke-dasharray: 4 4; }
+.note-figure svg .curve { stroke: var(--accent); stroke-width: 3; }
+.note-figure svg .alt { stroke: var(--atom); stroke-width: 2.5; }
+.note-figure svg .dashed { stroke-dasharray: 6 5; }
+.note-figure svg .point { fill: var(--accent); stroke: var(--background); stroke-width: 1.2; }
+.note-figure svg :is(.atom, .secondary) { fill: var(--atom); stroke: var(--background); stroke-width: 1.2; }
+.note-figure svg .vacancy { fill: var(--background); stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 3 2; }
+.note-figure svg .plate { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+.note-figure svg .surface { fill: #193d50; stroke: #8ca4b5; stroke-width: 1.4; }
+.note-figure svg .indenter { fill: #a4dee6; stroke: #d7eef1; stroke-width: 1.5; }
+.note-figure svg .plane { fill: #744b37; fill-opacity: .75; stroke: var(--accent); stroke-width: 1.3; }
+.note-figure svg :is(.box, .outline) { fill: none; stroke: var(--accent); stroke-width: 2; }
+.note-figure svg .fine { fill: #28414d; }
+.note-figure svg .column { fill: #28465a; }
+.note-figure svg .core { fill: #4a362f; }
+.rockwell-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.rockwell-controls button { padding-inline: 5px; }
+.rockwell [data-indenter] { transition: transform .24s ease-out; }
+.note-figure .rockwell-result { color: var(--text); }
+@media (prefers-reduced-motion: reduce) {
+  .rockwell [data-indenter] { transition: none; }
 }

@@ -7,6 +7,7 @@
   <title>材料学 · 笔记 | KissCream</title>
   <link rel="stylesheet" href="./notes.css">
   <script src="./crystal.js" defer></script>
+  <script src="./hardness.js" defer></script>
 </head>
 <body>
 <main id="top">
@@ -39,7 +40,7 @@
     <article id="classification">
       <h3>工程材料及其分类</h3>
       <p>按用途，材料可分为结构材料和功能材料。结构材料主要承担载荷，常看强度、塑性和韧性。功能材料主要发挥导电、磁性、光学等特定功能，两类用途可以在同一种材料上重合。</p>
-      <p>图 1.1 按化学成分和结合键性质展开。课本这一页用“陶瓷材料”作分类，你在图上补记了更宽的“无机非金属材料”。</p>
+      <p>分类图按组成和结合特点展开。陶瓷材料属于更广的无机非金属材料。</p>
       <div class="table-wrap"><table><thead><tr><th scope="col">材料类别</th><th scope="col">课本图中的分支</th></tr></thead><tbody>
       <tr><td>金属材料</td><td>黑色金属有碳钢、合金钢、铸铁。有色金属包括铝、镁、钛、铜、镍及其合金等。</td></tr>
       <tr><td>无机非金属材料</td><td>图中展开的是陶瓷，包括普通陶瓷、特种陶瓷和金属陶瓷。</td></tr>
@@ -47,6 +48,25 @@
       <tr><td>复合材料</td><td>由两种或多种材料组分结合而成。图中列了树脂基、金属基、陶瓷基和碳—碳复合材料。</td></tr>
       </tbody></table></div>
       <p><strong>力学性能</strong>描述材料在载荷和给定环境下抵抗变形或断裂的能力。对比性能数据时要注意载荷是静载、冲击还是循环，以及温度、试样和测试条件。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>工程材料四大类</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="工程材料四大类" xmlns="http://www.w3.org/2000/svg">
+          <rect class="plate" x="160" y="22" width="160" height="43" rx="3"/>
+          <text class="" x="240" y="49" text-anchor="middle">工程材料</text>
+          <path class="axis" d="M240 65v40 M66 105H414 M66 105v32 M182 105v32 M298 105v32 M414 105v32"/>
+          <rect class="plate" x="12" y="137" width="108" height="70" rx="3"/>
+          <text class="" x="66" y="163" text-anchor="middle">金属</text>
+          <text class="unit" x="66" y="189" text-anchor="middle">钢、铝合金</text>
+          <rect class="plate" x="128" y="137" width="108" height="70" rx="3"/>
+          <text class="" x="182" y="163" text-anchor="middle">无机非金属</text>
+          <text class="unit" x="182" y="189" text-anchor="middle">陶瓷</text>
+          <rect class="plate" x="244" y="137" width="108" height="70" rx="3"/>
+          <text class="" x="298" y="163" text-anchor="middle">高分子</text>
+          <text class="unit" x="298" y="189" text-anchor="middle">塑料、橡胶</text>
+          <rect class="plate" x="360" y="137" width="108" height="70" rx="3"/>
+          <text class="" x="414" y="163" text-anchor="middle">复合材料</text>
+          <text class="unit" x="414" y="189" text-anchor="middle">碳纤维复材</text>
+          </svg><figcaption>按组成和结合特点归纳，类别下方列出常见例子。</figcaption></figure>
+      </div>
     </article>
     <article id="tension">
       <h3>拉伸曲线、弹性与强度</h3>
@@ -61,35 +81,195 @@
       </ol>
       <p><strong>曲线没有明显屈服平台时</strong>，常读规定塑性延伸强度 <i>R</i><sub>p0.2</sub>。在应变轴的 0.002 处作初始弹性线的平行线，交拉伸曲线，取交点的应力。0.2% 指规定的塑性延伸，交点的总应变还包含弹性部分。</p>
       <div class="takeaway">做图题先标四个位置。弹性段斜率找 <i>E</i>，屈服区找 <i>R</i><sub>e</sub>，最高点找 <i>R</i><sub>m</sub>，末端定位断裂。</div>
+      <div class="note-figures"><figure class="note-figure"><h4>低碳钢的工程应力—应变曲线</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="低碳钢的工程应力—应变曲线" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">应力 R</text>
+          <text class="unit" x="442" y="244" text-anchor="end">应变 ε</text>
+          <path class="curve" d="M58 217L112 79L124 106Q132 97 140 104Q155 110 174 103C236 77 275 54 316 56C362 58 401 80 429 127"/>
+          <line class="guide" x1="317" y1="55" x2="317" y2="217"/>
+          <circle class="point" cx="112" cy="79" r="4"/>
+          <circle class="point" cx="174" cy="103" r="4"/>
+          <circle class="point" cx="316" cy="56" r="4"/>
+          <circle class="point" cx="429" cy="127" r="4"/>
+          <text class="" x="71" y="162" text-anchor="start">弹性</text>
+          <text class="" x="127" y="134" text-anchor="start">屈服</text>
+          <text class="" x="217" y="96" text-anchor="start">加工硬化</text>
+          <text class="" x="350" y="112" text-anchor="start">颈缩</text>
+          <text class="" x="89" y="67" text-anchor="start">a</text>
+          <text class="" x="170" y="90" text-anchor="start">e</text>
+          <text class="" x="300" y="43" text-anchor="start">m 峰值</text>
+          <text class="" x="435" y="145" text-anchor="start">u</text>
+          <text class="" x="67" y="207" text-anchor="start">O</text>
+          </svg><figcaption>m 点对应抗拉强度 Rₘ，u 点对应断裂。初始直线段的斜率是 E。</figcaption></figure>
+      <figure class="note-figure"><h4>0.2% 偏移法</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="0.2% 偏移法" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">应力 R</text>
+          <text class="unit" x="442" y="244" text-anchor="end">应变 ε</text>
+          <path class="curve" d="M58 217L136 89C153 64 213 56 291 48S391 40 424 37"/>
+          <path class="alt dashed" d="M130 217L244 30"/>
+          <line class="guide" x1="58" y1="59" x2="226" y2="59"/>
+          <circle class="point" cx="226" cy="59" r="4"/>
+          <text class="" x="67" y="52" text-anchor="start">Rₚ₀.₂</text>
+          <text class="unit" x="130" y="237" text-anchor="middle">0.002</text>
+          <text class="hint" x="251" y="91" text-anchor="start">平行于初始弹性段</text>
+          </svg><figcaption>从 ε = 0.002 作平行线，交点的纵坐标就是规定塑性延伸强度。曲线为定性示意。</figcaption></figure>
+      </div>
     </article>
     <article id="plasticity">
       <h3>塑性与断后尺寸</h3>
       <p>塑性表示材料断裂前能承受多大的永久变形。断后伸长率看标距方向的整体伸长，断面收缩率看颈缩最显著处的面积变化。把断开的两段对合后量断后标距 <i>L</i><sub>u</sub>，另量断口处最小面积 <i>S</i><sub>u</sub>。</p>
       <div class="formula"><span><i>A</i> = (<i>L</i><sub>u</sub> − <i>L</i><sub>0</sub>)/<i>L</i><sub>0</sub> × 100%</span><span><i>Z</i> = (<i>S</i><sub>0</sub> − <i>S</i><sub>u</sub>)/<i>S</i><sub>0</sub> × 100%</span></div>
       <p>圆试样若给原直径 <i>d</i><sub>0</sub> 和断口最小直径 <i>d</i><sub>u</sub>，用 <i>Z</i> = [1 − (<i>d</i><sub>u</sub>/<i>d</i><sub>0</sub>)²] × 100%。比较断后伸长率时还要看原标距的规定，颈缩段对短标距的伸长率影响更大。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>断后标距与最小断面</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="断后标距与最小断面" xmlns="http://www.w3.org/2000/svg">
+          <path class="surface" d="M69 41H411V94H69Z M69 149H160Q198 149 226 166L235 166V179L226 179Q198 196 160 196H69Z M411 149H320Q282 149 254 166L245 166V179L254 179Q282 196 320 196H411Z"/>
+          <line class="guide" x1="117" y1="53" x2="117" y2="83"/>
+          <line class="guide" x1="363" y1="53" x2="363" y2="83"/>
+          <line class="axis" x1="117" y1="62" x2="363" y2="62"/>
+          <text class="" x="240" y="85" text-anchor="middle">L₀</text>
+          <line class="guide" x1="97" y1="158" x2="97" y2="185"/>
+          <line class="guide" x1="383" y1="158" x2="383" y2="185"/>
+          <line class="axis" x1="97" y1="184" x2="383" y2="184"/>
+          <text class="" x="240" y="218" text-anchor="middle">断后两段对合量 Lᵤ</text>
+          <text class="hint" x="249" y="142" text-anchor="start">颈缩处 Sᵤ</text>
+          <line class="guide" x1="264" y1="146" x2="248" y2="167"/>
+          <text class="" x="89" y="31" text-anchor="start">拉伸前</text>
+          <text class="" x="89" y="139" text-anchor="start">断裂后</text>
+          </svg><figcaption>A 用标距变化计算，Z 用断口最细处的截面积变化计算。</figcaption></figure>
+      </div>
     </article>
     <article id="hardness">
       <h3>硬度 · 布氏、洛氏、维氏</h3>
       <p>压入硬度衡量材料抵抗压头引起局部永久变形的能力。三种方法分别读取压痕直径、深度差和对角线。读题先找<strong>压头、载荷和读数方式</strong>。</p>
       <div class="table-wrap"><table><thead><tr><th scope="col">方法</th><th scope="col">压头与读数</th><th scope="col">图中重点</th></tr></thead><tbody>
-      <tr><td>布氏 HBW / HBS</td><td>球压头，量压痕直径 <i>d</i>。按试验力与球冠压痕面积求硬度。</td><td>相同球径、试验力下，压痕越大，硬度越低。HBW 对应硬质合金球，原图中 HBS 对应钢球。</td></tr>
+      <tr><td>布氏 HBW / HBS</td><td>球压头，量压痕直径 <i>d</i>。按试验力与球冠压痕面积求硬度。</td><td>相同球径、试验力下，压痕越大，硬度越低。HBW 对应硬质合金球，旧标记 HBS 对应钢球。</td></tr>
       <tr><td>洛氏 HR</td><td>按标尺选金刚石圆锥或球压头。施加初试验力、施加主试验力，再卸去主试验力并在初试验力下读永久压入深度差。</td><td>压得越深，读数越小。课本 HRC 用 120° 金刚石圆锥，初试验力约 98.1 N，总试验力约 1471 N，常用于测淬硬钢。</td></tr>
       <tr><td>维氏 HV</td><td>相对面夹角 136° 的金刚石正四棱锥。测压痕的两条对角线，取平均值 <i>d</i>。</td><td>HV 与 <i>F</i>/<i>d</i>² 成正比。减小试验力可测小区域、薄层或组织中的局部硬度。</td></tr>
       </tbody></table></div>
-      <p>红笔例题的 <strong>120 HBS 10/1000/30</strong> 表示读数 120、球径 10 mm、试验力为旧记法 1000 kgf（约 9.81 kN）、保载 30 s。看标记时按“硬度值 → 标尺 → 试验条件”拆开读。</p>
+      <p>课本例题的 <strong>120 HBS 10/1000/30</strong> 表示读数 120、球径 10 mm、试验力为旧记法 1000 kgf（约 9.81 kN）、保载 30 s。看标记时按“硬度值 → 标尺 → 试验条件”拆开读。</p>
+      <div class="note-figures">
+<figure class="note-figure rockwell">
+  <h4>洛氏硬度 HRC · 分步试验</h4>
+  <div class="rockwell-controls" role="group" aria-label="洛氏硬度测试步骤">
+    <button type="button" data-step="0" aria-pressed="true">1. 加初试验力</button>
+    <button type="button" data-step="1" aria-pressed="false">2. 加主试验力</button>
+    <button type="button" data-step="2" aria-pressed="false">3. 卸主试验力</button>
+    <button type="button" data-step="3" aria-pressed="false">4. 算 HRC</button>
+  </div>
+
+        <svg viewBox="0 0 480 255" role="img" aria-label="压头、试样与洛氏硬度压入深度示意图" xmlns="http://www.w3.org/2000/svg">
+    <path class="surface" data-specimen d="M30 130H206L229 138L252 130H452V214H30Z"/>
+    <path class="guide" d="M234 138H447"/>
+    <text x="447" y="124" text-anchor="end" class="unit">初试验力下的基准</text>
+    <g data-indenter>
+      <path class="indenter" d="M208 44H250V105L229 138L208 105Z"/>
+      <path class="alt" d="M229 20V40M224 34l5 6 5-6"/>
+    </g>
+    <text x="38" y="53" class="hint">120° 金刚石圆锥</text>
+    <path class="guide" d="M179 59L210 91"/>
+    <text x="423" y="43" text-anchor="end" data-force>98.1 N</text>
+    <g data-depth visibility="hidden">
+      <path class="guide" d="M234 156H400M392 138V156"/>
+      <text x="406" y="154" class="hint">h</text>
+    </g>
+    <text x="40" y="198">试样</text>
+    <text x="447" y="239" class="unit" text-anchor="end">深度变化已放大</text>
+  </svg>
+  <p class="rockwell-result" data-result aria-live="polite">施加约 98.1 N 的初试验力，记录这一步的压头位置作为深度基准。</p>
+  <figcaption>用卸去主试验力后、仍保持初试验力时的永久深度差 h 求硬度。以 h = 0.100 mm 为例，HRC = 100 − 0.100 / 0.002 = 50。</figcaption>
+</figure>
+
+<figure class="note-figure"><h4>三种硬度试验读什么</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="三种硬度试验读什么" xmlns="http://www.w3.org/2000/svg">
+          <circle class="outline" cx="82" cy="93" r="39"/>
+          <line class="alt" x1="43" y1="93" x2="121" y2="93"/>
+          <text class="hint" x="82" y="86" text-anchor="middle">d</text>
+          <rect class="plate" x="176" y="80" width="115" height="43" rx="3"/>
+          <path class="alt" d="M177 81H216L234 109L252 81H289"/>
+          <line class="guide" x1="264" y1="82" x2="264" y2="109"/>
+          <text class="hint" x="273" y="107" text-anchor="start">h</text>
+          <polygon class="outline" points="398,46 450,97 398,148 346,97"/>
+          <line class="alt" x1="346" y1="97" x2="450" y2="97"/>
+          <line class="alt" x1="398" y1="46" x2="398" y2="148"/>
+          <text class="hint" x="428" y="83" text-anchor="start">d₁</text>
+          <text class="hint" x="404" y="136" text-anchor="start">d₂</text>
+          <text class="" x="82" y="190" text-anchor="middle">布氏</text>
+          <text class="" x="234" y="190" text-anchor="middle">洛氏</text>
+          <text class="" x="398" y="190" text-anchor="middle">维氏</text>
+          </svg><figcaption>布氏量圆形压痕直径，洛氏量永久压入深度差，维氏量两条对角线。</figcaption></figure>
+      </div>
     </article>
     <article id="impact">
       <h3>冲击试验与韧脆转变</h3>
       <p>夏比冲击试验让摆锤从高度 <i>H</i> 落下冲断带缺口的试样，随后摆到高度 <i>h</i>。按课本图示，摆锤损失的势能用作冲击吸收功。用净截面积归一化得到课本中的冲击韧性指标。</p>
       <div class="formula"><span><i>K</i> = <i>W</i>(<i>H</i> − <i>h</i>)</span><span>α<sub>K</sub> = <i>K</i>/<i>S</i><sub>净</sub></span></div>
       <p><i>W</i> 是摆锤重力，单位 N。<i>K</i> 用 J。<i>S</i><sub>净</sub> 是<strong>缺口处剩余截面积</strong>。V 形缺口比 U 形更尖，给定可比条件时会使局部应力集中更强。同一材料的结果要结合缺口型式、试样尺寸和温度比较。</p>
-      <p><strong>图 1.10 的横轴是温度，纵轴是冲击韧性。</strong>高温侧常为高吸能的韧性断裂区，低温侧为低吸能的脆性断裂区，中间为韧脆转变区。红笔写的“低温脆化”对应温度降低时，材料从韧性表现转向脆性表现。</p>
+      <p><strong>冲击韧性曲线的横轴是温度，纵轴是冲击韧性。</strong>高温侧常为高吸能的韧性断裂区，低温侧为低吸能的脆性断裂区，中间为韧脆转变区。“低温脆化”指出温度降低时，材料从韧性表现转向脆性表现。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>夏比摆锤冲击</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="夏比摆锤冲击" xmlns="http://www.w3.org/2000/svg">
+          <circle class="point" cx="240" cy="36" r="7"/>
+          <path class="guide" d="M70 134Q240 318 410 134"/>
+          <line class="axis" x1="240" y1="36" x2="95" y2="123"/>
+          <line class="alt dashed" x1="240" y1="36" x2="373" y2="156"/>
+          <circle class="point" cx="95" cy="123" r="19"/>
+          <circle class="secondary" cx="373" cy="156" r="19"/>
+          <rect class="plate" x="205" y="216" width="70" height="14" rx="3"/>
+          <path class="axis" d="M232 215l8 8 8 -8"/>
+          <line class="guide" x1="59" y1="123" x2="59" y2="231"/>
+          <line class="guide" x1="416" y1="156" x2="416" y2="231"/>
+          <text class="" x="30" y="175" text-anchor="start">H</text>
+          <text class="" x="426" y="193" text-anchor="start">h</text>
+          <text class="" x="240" y="249" text-anchor="middle">带缺口试样</text>
+          <text class="unit" x="240" y="23" text-anchor="middle">摆轴</text>
+          </svg><figcaption>冲断试样前后，摆锤最高点相差 H − h。用摆锤重力乘高度差估算吸收功。</figcaption></figure>
+      <figure class="note-figure"><h4>冲击韧性的温度依赖</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="冲击韧性的温度依赖" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">冲击韧性</text>
+          <text class="unit" x="442" y="244" text-anchor="end">试验温度</text>
+          <path class="curve" d="M72 179C161 179 179 177 210 149S251 79 284 61S353 53 430 53"/>
+          <line class="guide" x1="180" y1="144" x2="180" y2="217"/>
+          <line class="guide" x1="302" y1="70" x2="302" y2="217"/>
+          <text class="" x="81" y="165" text-anchor="start">低温脆性区</text>
+          <text class="" x="240" y="199" text-anchor="middle">转变区</text>
+          <text class="" x="320" y="40" text-anchor="start">高温韧性区</text>
+          </svg><figcaption>示意具有明显韧脆转变的材料。低温侧吸能较低，升温穿过转变区后吸能增大。</figcaption></figure>
+      </div>
     </article>
     <article id="fatigue">
       <h3>疲劳强度与 S–N 曲线</h3>
       <p>应力大小或方向随时间循环变化时，材料可能在低于静拉伸屈服强度的应力下失效。裂纹常先在表面缺口、应力集中区或内部缺陷处萌生，再随循环扩展，剩余截面承载不足时突然断裂。</p>
       <div class="formula"><span>应力幅 σ<sub>a</sub> = (σ<sub>max</sub> − σ<sub>min</sub>)/2</span><span>平均应力 σ<sub>m</sub> = (σ<sub>max</sub> + σ<sub>min</sub>)/2</span><span>应力比 <i>r</i> = σ<sub>min</sub>/σ<sub>max</sub></span></div>
       <p>对称循环中最大应力与最小应力大小相等、符号相反，所以 <i>r</i> = −1、σ<sub>m</sub> = 0。S–N 曲线把循环应力水平与断裂循环数 <i>N</i> 对应起来。曲线出现近似平台时可讨论疲劳极限，曲线持续下降时，报告指定循环次数下的疲劳强度。读数时先确认纵轴用的是哪一种应力指标。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>循环应力的峰值、谷值和平均值</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="循环应力的峰值、谷值和平均值" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">应力 σ</text>
+          <text class="unit" x="442" y="244" text-anchor="end">时间 t</text>
+          <line class="guide" x1="58" y1="60" x2="420" y2="60"/>
+          <line class="guide" x1="58" y1="123" x2="420" y2="123"/>
+          <line class="guide" x1="58" y1="185" x2="420" y2="185"/>
+          <path class="curve" d="M60 123C85 123 91 60 117 60S152 123 176 123S208 185 234 185S270 123 294 123S325 60 353 60S389 123 414 123"/>
+          <text class="" x="367" y="53" text-anchor="start">σₘₐₓ</text>
+          <text class="" x="365" y="115" text-anchor="start">σₘ</text>
+          <text class="" x="365" y="176" text-anchor="start">σₘᵢₙ</text>
+          <line class="alt dashed" x1="154" y1="60" x2="154" y2="123"/>
+          <text class="hint" x="160" y="92" text-anchor="start">σₐ</text>
+          </svg><figcaption>应力幅 σₐ 是峰谷差的一半，应力比 r 用最小应力除以最大应力。</figcaption></figure>
+      <figure class="note-figure"><h4>S–N 疲劳曲线</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="S–N 疲劳曲线" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">应力幅 S</text>
+          <text class="unit" x="442" y="244" text-anchor="end">断裂循环数 N（对数）</text>
+          <path class="curve" d="M75 46C156 82 201 111 256 126S347 131 435 131"/>
+          <path class="alt" d="M75 76C165 111 235 155 435 189"/>
+          <text class="" x="321" y="121" text-anchor="start">近似平台</text>
+          <text class="hint" x="320" y="202" text-anchor="start">持续下降</text>
+          <line class="guide" x1="309" y1="131" x2="309" y2="217"/>
+          </svg><figcaption>有平台时可讨论疲劳极限。曲线持续下降时，按指定循环数报告疲劳强度。</figcaption></figure>
+      </div>
     </article>
     <article id="creep">
       <h3>蠕变、蠕变极限与持久强度</h3>
@@ -101,6 +281,22 @@
       </ol>
       <p><strong>蠕变极限</strong>关心变形控制。给定温度后，可以按规定的稳态蠕变速率确定对应应力，也可以按规定时间内允许的蠕变应变确定对应应力。课本例子中，800°C 下 500 h 产生 0.2% 蠕变应变对应 200 MPa。</p>
       <p><strong>持久强度</strong>关心断裂时间。课本例子中，800°C 下持续 100 h 发生蠕变断裂对应 120 MPa。两组数字对应不同判据，答题时把温度、时间和判据一起写清楚。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>典型蠕变曲线</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="典型蠕变曲线" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">应变 ε</text>
+          <text class="unit" x="442" y="244" text-anchor="end">持续加载时间 t</text>
+          <path class="curve" d="M58 217V186C83 168 112 158 158 149L290 124C338 115 371 83 394 39"/>
+          <line class="guide" x1="158" y1="149" x2="158" y2="217"/>
+          <line class="guide" x1="290" y1="124" x2="290" y2="217"/>
+          <circle class="point" cx="394" cy="39" r="4"/>
+          <text class="unit" x="101" y="191" text-anchor="middle">Ⅰ 减速</text>
+          <text class="unit" x="224" y="190" text-anchor="middle">Ⅱ 稳态</text>
+          <text class="unit" x="352" y="188" text-anchor="middle">Ⅲ 加速</text>
+          <text class="" x="406" y="40" text-anchor="start">断裂</text>
+          <text class="hint" x="178" y="129" text-anchor="start">稳态段斜率近似恒定</text>
+          </svg><figcaption>初始加载应变之后，曲线由变缓到近直线，再到急剧上升，斜率表示蠕变速率。</figcaption></figure>
+      </div>
     </article>
   </section>
   <section class="chapter" id="chapter-2" aria-labelledby="chapter-2-heading">
@@ -124,6 +320,85 @@
       <p>晶体内部的原子在三维空间中具有<strong>长程有序</strong>，排列规律可以按一定周期重复。非晶体可在近邻范围内有一定秩序，但整体缺少这种长程周期。图中红线强调的是内部排列。晶体即使外形被加工得不规则，内部依然可以保持周期性。</p>
       <p>晶体在平衡条件下可有确定的熔点。单晶在不同方向上的原子密度和排列不同，性质可能表现出各向异性。课本提到，某些熔融合金快速冷却时，原子来不及排成规则晶格，可形成非晶结构。</p>
       <p><strong>晶格</strong>用规则排列的几何点描述晶体的周期性。<strong>晶胞</strong>是用于平移重复描述结构的基本单元。用边长 <i>a</i>、<i>b</i>、<i>c</i> 和夹角 α、β、γ 描述外形。课本列出的七种晶系与十四种布拉菲点阵，是按对称性和点阵排列方式归纳的两层分类。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>晶体和非晶体的局部原子排列</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="晶体和非晶体的局部原子排列" xmlns="http://www.w3.org/2000/svg">
+          <line class="guide" x1="55" y1="52" x2="89" y2="52"/>
+          <line class="guide" x1="55" y1="52" x2="55" y2="86"/>
+          <circle class="atom" cx="55" cy="52" r="6"/>
+          <line class="guide" x1="89" y1="52" x2="123" y2="52"/>
+          <line class="guide" x1="89" y1="52" x2="89" y2="86"/>
+          <circle class="atom" cx="89" cy="52" r="6"/>
+          <line class="guide" x1="123" y1="52" x2="157" y2="52"/>
+          <line class="guide" x1="123" y1="52" x2="123" y2="86"/>
+          <circle class="atom" cx="123" cy="52" r="6"/>
+          <line class="guide" x1="157" y1="52" x2="191" y2="52"/>
+          <line class="guide" x1="157" y1="52" x2="157" y2="86"/>
+          <circle class="atom" cx="157" cy="52" r="6"/>
+          <line class="guide" x1="191" y1="52" x2="191" y2="86"/>
+          <circle class="atom" cx="191" cy="52" r="6"/>
+          <line class="guide" x1="55" y1="86" x2="89" y2="86"/>
+          <line class="guide" x1="55" y1="86" x2="55" y2="120"/>
+          <circle class="atom" cx="55" cy="86" r="6"/>
+          <line class="guide" x1="89" y1="86" x2="123" y2="86"/>
+          <line class="guide" x1="89" y1="86" x2="89" y2="120"/>
+          <circle class="atom" cx="89" cy="86" r="6"/>
+          <line class="guide" x1="123" y1="86" x2="157" y2="86"/>
+          <line class="guide" x1="123" y1="86" x2="123" y2="120"/>
+          <circle class="atom" cx="123" cy="86" r="6"/>
+          <line class="guide" x1="157" y1="86" x2="191" y2="86"/>
+          <line class="guide" x1="157" y1="86" x2="157" y2="120"/>
+          <circle class="atom" cx="157" cy="86" r="6"/>
+          <line class="guide" x1="191" y1="86" x2="191" y2="120"/>
+          <circle class="atom" cx="191" cy="86" r="6"/>
+          <line class="guide" x1="55" y1="120" x2="89" y2="120"/>
+          <line class="guide" x1="55" y1="120" x2="55" y2="154"/>
+          <circle class="atom" cx="55" cy="120" r="6"/>
+          <line class="guide" x1="89" y1="120" x2="123" y2="120"/>
+          <line class="guide" x1="89" y1="120" x2="89" y2="154"/>
+          <circle class="atom" cx="89" cy="120" r="6"/>
+          <line class="guide" x1="123" y1="120" x2="157" y2="120"/>
+          <line class="guide" x1="123" y1="120" x2="123" y2="154"/>
+          <circle class="atom" cx="123" cy="120" r="6"/>
+          <line class="guide" x1="157" y1="120" x2="191" y2="120"/>
+          <line class="guide" x1="157" y1="120" x2="157" y2="154"/>
+          <circle class="atom" cx="157" cy="120" r="6"/>
+          <line class="guide" x1="191" y1="120" x2="191" y2="154"/>
+          <circle class="atom" cx="191" cy="120" r="6"/>
+          <line class="guide" x1="55" y1="154" x2="89" y2="154"/>
+          <circle class="atom" cx="55" cy="154" r="6"/>
+          <line class="guide" x1="89" y1="154" x2="123" y2="154"/>
+          <circle class="atom" cx="89" cy="154" r="6"/>
+          <line class="guide" x1="123" y1="154" x2="157" y2="154"/>
+          <circle class="atom" cx="123" cy="154" r="6"/>
+          <line class="guide" x1="157" y1="154" x2="191" y2="154"/>
+          <circle class="atom" cx="157" cy="154" r="6"/>
+          <circle class="atom" cx="191" cy="154" r="6"/>
+          <circle class="atom" cx="266" cy="48" r="6"/>
+          <circle class="atom" cx="306" cy="53" r="6"/>
+          <circle class="atom" cx="342" cy="44" r="6"/>
+          <circle class="atom" cx="387" cy="57" r="6"/>
+          <circle class="atom" cx="420" cy="52" r="6"/>
+          <circle class="atom" cx="287" cy="79" r="6"/>
+          <circle class="atom" cx="323" cy="91" r="6"/>
+          <circle class="atom" cx="367" cy="77" r="6"/>
+          <circle class="atom" cx="410" cy="86" r="6"/>
+          <circle class="atom" cx="262" cy="109" r="6"/>
+          <circle class="atom" cx="300" cy="124" r="6"/>
+          <circle class="atom" cx="342" cy="113" r="6"/>
+          <circle class="atom" cx="384" cy="118" r="6"/>
+          <circle class="atom" cx="420" cy="130" r="6"/>
+          <circle class="atom" cx="279" cy="155" r="6"/>
+          <circle class="atom" cx="318" cy="151" r="6"/>
+          <circle class="atom" cx="359" cy="155" r="6"/>
+          <circle class="atom" cx="400" cy="158" r="6"/>
+          <rect class="box" x="85" y="84" width="38" height="38" rx="3"/>
+          <line class="guide" x1="120" y1="124" x2="153" y2="154"/>
+          <text class="hint" x="152" y="172" text-anchor="start">重复单元</text>
+          <line class="guide" x1="240" y1="31" x2="240" y2="191"/>
+          <text class="" x="123" y="220" text-anchor="middle">晶体：周期重复</text>
+          <text class="" x="341" y="220" text-anchor="middle">非晶体：无长程周期</text>
+          </svg><figcaption>平面圆点表示原子位置。晶体可用晶胞的周期平移描述。</figcaption></figure>
+      </div>
     </article>
     <article id="unit-cells">
       <h3>三种常见晶胞 · BCC、FCC、HCP</h3>
@@ -161,34 +436,391 @@
       <p><strong>晶面指数 (hkl)</strong> 用平面对三个晶轴的截距来求。先选不在该面上的原点，截距分别以轴上的晶格参数为单位，取倒数，再化成最小整数比。平行某轴时截距为 ∞，倒数为 0。负数用上划线表示。</p>
       <div class="formula"><span>截距 (1, ∞, ∞) → (100)</span><span>截距 (1, 1/2, ∞) → (120)</span><span>截距 (1, 1, 1) → (111)</span></div>
       <p><strong>晶向指数 [uvw]</strong> 用方向向量求。可以把起点移到原点，也可以取终点坐标减起点坐标。按轴参数归一化，再化成最小整数比。例如位移 (1, 1/2, 0) 对应 [210]。箭头反向时，各分量同时变号。</p>
-      <p>等价晶面合在一起用 <strong>{hkl}</strong> 表示，等价晶向用 <strong>〈uvw〉</strong> 表示。立方晶体的 〈100〉 包含沿三个晶轴正、反方向的六条晶向。六方晶系常用四指数，晶面写 (hkil)，其中 <i>i</i> = −(<i>h</i> + <i>k</i>)，晶向写 [uvtw]，其中 <i>t</i> = −(<i>u</i> + <i>v</i>)。红笔画出的六方底面在四指数中是 (0001)，和图边用三轴记的 (001) 对应。</p>
+      <p>等价晶面合在一起用 <strong>{hkl}</strong> 表示，等价晶向用 <strong>〈uvw〉</strong> 表示。立方晶体的 〈100〉 包含沿三个晶轴正、反方向的六条晶向。六方晶系常用四指数，晶面写 (hkil)，其中 <i>i</i> = −(<i>h</i> + <i>k</i>)，晶向写 [uvtw]，其中 <i>t</i> = −(<i>u</i> + <i>v</i>)。六方底面在四指数中是 (0001)，和三轴表示的 (001) 对应。</p>
       <div class="takeaway">括号对应对象。圆括号看晶面截距，方括号看晶向箭头，花括号和尖括号看对称等价的一族。</div>
+      <div class="note-figures"><figure class="note-figure"><h4>晶面 (120) 与晶向 [210]</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="晶面 (120) 与晶向 [210]" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M93 194H369 M93 194V40 M93 194L207 127 M362 190l7 4 -7 4 M89 47l4 -7 4 7 M198 128l9 -1 -5 7"/>
+          <polygon class="plane" points="308,194 150,160 150,42 308,76"/>
+          <line class="alt" x1="93" y1="194" x2="365" y2="160"/>
+          <path class="alt" d="M354 157l11 3 -9 7"/>
+          <circle class="point" cx="308" cy="194" r="4"/>
+          <circle class="point" cx="150" cy="160" r="4"/>
+          <text class="" x="308" y="219" text-anchor="middle">x = 1</text>
+          <text class="" x="204" y="150" text-anchor="start">y</text>
+          <text class="" x="96" y="38" text-anchor="start">z</text>
+          <text class="" x="375" y="197" text-anchor="start">x</text>
+          <text class="hint" x="128" y="150" text-anchor="end">y = ½</text>
+          <text class="" x="217" y="104" text-anchor="start">(120)</text>
+          <text class="hint" x="370" y="151" text-anchor="start">[210]</text>
+          <text class="unit" x="155" y="60" text-anchor="start">平行 z</text>
+          </svg><figcaption>晶面由截距 (1, ½, ∞) 取倒数得到 (120)。晶向箭头由位移 (1, ½, 0) 得到 [210]。</figcaption></figure>
+      </div>
     </article>
     <article id="defects">
       <h3>点缺陷、刃型位错与螺型位错</h3>
       <p>按缺陷在空间中延伸的维度，分为点缺陷、线缺陷和面缺陷。它们会改变原子局部排列，影响扩散、塑性变形等行为。</p>
       <ul>
-      <li><strong>点缺陷。</strong>图 2.12 的 1 是空位，晶格点少了一个原子。2 是自间隙原子，3 是异类间隙原子，二者都占在原本的间隙里。4、5 是尺寸一小一大的置换原子，占的都是原有晶格点，周围点阵会不同程度地挤开或收缩。</li>
-      <li><strong>刃型位错。</strong>把图 2.13 想成在正常点阵中插入半个额外原子面。额外半原子面的边缘 EF 是位错线，两边原子间距因挤压发生变化。半面在滑移面上方或下方，可对应课本的正、负刃型示意。</li>
-      <li><strong>螺型位错。</strong>图 2.14 中，部分晶体沿滑移面错开，原子面围绕位错线呈螺旋台阶。沿回路绕位错线一周，会在高度或层位上差一个位移。可随螺旋方向区分左螺型和右螺型。</li>
+      <li><strong>点缺陷。</strong>空位是少了一个原子的晶格点。自间隙原子和异类间隙原子都占在原本的间隙里。不同尺寸的置换原子占原有晶格点，周围点阵会不同程度地挤开或收缩。</li>
+      <li><strong>刃型位错。</strong>图示在正常点阵中插入半个额外原子面。额外半原子面的边缘是位错线，两边原子间距因挤压发生变化。半面在滑移面上方或下方，可对应课本的正、负刃型示意。</li>
+      <li><strong>螺型位错。</strong>螺型位错示意图中，部分晶体沿滑移面错开，原子面围绕位错线呈螺旋台阶。沿回路绕位错线一周，会在高度或层位上差一个位移。可随螺旋方向区分左螺型和右螺型。</li>
       </ul>
       <p>位错运动使滑移可以逐步传递。溶质形成的畸变和晶界都会阻碍位错运动，这和后面的固溶强化、细晶强化相连。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>三类点缺陷</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="三类点缺陷" xmlns="http://www.w3.org/2000/svg">
+          <line class="guide" x1="40" y1="52" x2="73" y2="52"/>
+          <line class="guide" x1="40" y1="52" x2="40" y2="85"/>
+          <circle class="atom" cx="40" cy="52" r="6"/>
+          <line class="guide" x1="73" y1="52" x2="106" y2="52"/>
+          <line class="guide" x1="73" y1="52" x2="73" y2="85"/>
+          <circle class="atom" cx="73" cy="52" r="6"/>
+          <line class="guide" x1="106" y1="52" x2="106" y2="85"/>
+          <circle class="atom" cx="106" cy="52" r="6"/>
+          <line class="guide" x1="40" y1="85" x2="73" y2="85"/>
+          <line class="guide" x1="40" y1="85" x2="40" y2="118"/>
+          <circle class="atom" cx="40" cy="85" r="6"/>
+          <line class="guide" x1="73" y1="85" x2="106" y2="85"/>
+          <line class="guide" x1="73" y1="85" x2="73" y2="118"/>
+          <circle class="atom" cx="73" cy="85" r="6"/>
+          <line class="guide" x1="106" y1="85" x2="106" y2="118"/>
+          <circle class="atom" cx="106" cy="85" r="6"/>
+          <line class="guide" x1="40" y1="118" x2="73" y2="118"/>
+          <line class="guide" x1="40" y1="118" x2="40" y2="151"/>
+          <circle class="atom" cx="40" cy="118" r="6"/>
+          <line class="guide" x1="73" y1="118" x2="106" y2="118"/>
+          <line class="guide" x1="73" y1="118" x2="73" y2="151"/>
+          <circle class="vacancy" cx="73" cy="118" r="6"/>
+          <line class="guide" x1="106" y1="118" x2="106" y2="151"/>
+          <circle class="atom" cx="106" cy="118" r="6"/>
+          <line class="guide" x1="40" y1="151" x2="73" y2="151"/>
+          <circle class="atom" cx="40" cy="151" r="6"/>
+          <line class="guide" x1="73" y1="151" x2="106" y2="151"/>
+          <circle class="atom" cx="73" cy="151" r="6"/>
+          <circle class="atom" cx="106" cy="151" r="6"/>
+          <line class="guide" x1="193" y1="52" x2="226" y2="52"/>
+          <line class="guide" x1="193" y1="52" x2="193" y2="85"/>
+          <circle class="atom" cx="193" cy="52" r="6"/>
+          <line class="guide" x1="226" y1="52" x2="259" y2="52"/>
+          <line class="guide" x1="226" y1="52" x2="226" y2="85"/>
+          <circle class="atom" cx="226" cy="52" r="6"/>
+          <line class="guide" x1="259" y1="52" x2="259" y2="85"/>
+          <circle class="atom" cx="259" cy="52" r="6"/>
+          <line class="guide" x1="193" y1="85" x2="226" y2="85"/>
+          <line class="guide" x1="193" y1="85" x2="193" y2="118"/>
+          <circle class="atom" cx="193" cy="85" r="6"/>
+          <line class="guide" x1="226" y1="85" x2="259" y2="85"/>
+          <line class="guide" x1="226" y1="85" x2="226" y2="118"/>
+          <circle class="atom" cx="226" cy="85" r="6"/>
+          <line class="guide" x1="259" y1="85" x2="259" y2="118"/>
+          <circle class="atom" cx="259" cy="85" r="6"/>
+          <line class="guide" x1="193" y1="118" x2="226" y2="118"/>
+          <line class="guide" x1="193" y1="118" x2="193" y2="151"/>
+          <circle class="atom" cx="193" cy="118" r="6"/>
+          <line class="guide" x1="226" y1="118" x2="259" y2="118"/>
+          <line class="guide" x1="226" y1="118" x2="226" y2="151"/>
+          <circle class="point" cx="226" cy="118" r="9"/>
+          <line class="guide" x1="259" y1="118" x2="259" y2="151"/>
+          <circle class="atom" cx="259" cy="118" r="6"/>
+          <line class="guide" x1="193" y1="151" x2="226" y2="151"/>
+          <circle class="atom" cx="193" cy="151" r="6"/>
+          <line class="guide" x1="226" y1="151" x2="259" y2="151"/>
+          <circle class="atom" cx="226" cy="151" r="6"/>
+          <circle class="atom" cx="259" cy="151" r="6"/>
+          <line class="guide" x1="348" y1="52" x2="381" y2="52"/>
+          <line class="guide" x1="348" y1="52" x2="348" y2="85"/>
+          <circle class="atom" cx="348" cy="52" r="6"/>
+          <line class="guide" x1="381" y1="52" x2="414" y2="52"/>
+          <line class="guide" x1="381" y1="52" x2="381" y2="85"/>
+          <circle class="atom" cx="381" cy="52" r="6"/>
+          <line class="guide" x1="414" y1="52" x2="414" y2="85"/>
+          <circle class="atom" cx="414" cy="52" r="6"/>
+          <line class="guide" x1="348" y1="85" x2="381" y2="85"/>
+          <line class="guide" x1="348" y1="85" x2="348" y2="118"/>
+          <circle class="atom" cx="348" cy="85" r="6"/>
+          <line class="guide" x1="381" y1="85" x2="414" y2="85"/>
+          <line class="guide" x1="381" y1="85" x2="381" y2="118"/>
+          <circle class="atom" cx="381" cy="85" r="6"/>
+          <line class="guide" x1="414" y1="85" x2="414" y2="118"/>
+          <circle class="atom" cx="414" cy="85" r="6"/>
+          <line class="guide" x1="348" y1="118" x2="381" y2="118"/>
+          <line class="guide" x1="348" y1="118" x2="348" y2="151"/>
+          <circle class="atom" cx="348" cy="118" r="6"/>
+          <line class="guide" x1="381" y1="118" x2="414" y2="118"/>
+          <line class="guide" x1="381" y1="118" x2="381" y2="151"/>
+          <circle class="atom" cx="381" cy="118" r="6"/>
+          <line class="guide" x1="414" y1="118" x2="414" y2="151"/>
+          <circle class="atom" cx="414" cy="118" r="6"/>
+          <line class="guide" x1="348" y1="151" x2="381" y2="151"/>
+          <circle class="atom" cx="348" cy="151" r="6"/>
+          <line class="guide" x1="381" y1="151" x2="414" y2="151"/>
+          <circle class="atom" cx="381" cy="151" r="6"/>
+          <circle class="atom" cx="414" cy="151" r="6"/>
+          <circle class="point" cx="397.5" cy="101.5" r="4"/>
+          <text class="" x="73" y="205" text-anchor="middle">空位</text>
+          <text class="" x="226" y="205" text-anchor="middle">置换</text>
+          <text class="" x="381" y="205" text-anchor="middle">间隙</text>
+          </svg><figcaption>虚线圈标出空出的晶格点。大橙点占原位，小橙点占间隙。</figcaption></figure>
+      <figure class="note-figure"><h4>刃型位错的额外半原子面</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="刃型位错的额外半原子面" xmlns="http://www.w3.org/2000/svg">
+          <line class="guide" x1="65" y1="36" x2="109" y2="36"/>
+          <line class="guide" x1="65" y1="36" x2="65" y2="80"/>
+          <circle class="atom" cx="65" cy="36" r="6"/>
+          <line class="guide" x1="109" y1="36" x2="153" y2="36"/>
+          <line class="guide" x1="109" y1="36" x2="109" y2="80"/>
+          <circle class="atom" cx="109" cy="36" r="6"/>
+          <line class="guide" x1="153" y1="36" x2="197" y2="36"/>
+          <line class="guide" x1="153" y1="36" x2="153" y2="80"/>
+          <circle class="atom" cx="153" cy="36" r="6"/>
+          <line class="guide" x1="197" y1="36" x2="241" y2="36"/>
+          <line class="guide" x1="197" y1="36" x2="197" y2="80"/>
+          <circle class="atom" cx="197" cy="36" r="6"/>
+          <line class="guide" x1="241" y1="36" x2="285" y2="36"/>
+          <line class="guide" x1="241" y1="36" x2="241" y2="80"/>
+          <circle class="atom" cx="241" cy="36" r="6"/>
+          <line class="guide" x1="285" y1="36" x2="329" y2="36"/>
+          <line class="guide" x1="285" y1="36" x2="285" y2="80"/>
+          <circle class="atom" cx="285" cy="36" r="6"/>
+          <line class="guide" x1="329" y1="36" x2="329" y2="80"/>
+          <circle class="atom" cx="329" cy="36" r="6"/>
+          <line class="guide" x1="65" y1="80" x2="109" y2="80"/>
+          <line class="guide" x1="65" y1="80" x2="65" y2="124"/>
+          <circle class="atom" cx="65" cy="80" r="6"/>
+          <line class="guide" x1="109" y1="80" x2="153" y2="80"/>
+          <line class="guide" x1="109" y1="80" x2="109" y2="124"/>
+          <circle class="atom" cx="109" cy="80" r="6"/>
+          <line class="guide" x1="153" y1="80" x2="197" y2="80"/>
+          <line class="guide" x1="153" y1="80" x2="153" y2="124"/>
+          <circle class="atom" cx="153" cy="80" r="6"/>
+          <line class="guide" x1="197" y1="80" x2="241" y2="80"/>
+          <line class="guide" x1="197" y1="80" x2="197" y2="124"/>
+          <circle class="atom" cx="197" cy="80" r="6"/>
+          <line class="guide" x1="241" y1="80" x2="285" y2="80"/>
+          <line class="guide" x1="241" y1="80" x2="241" y2="124"/>
+          <circle class="atom" cx="241" cy="80" r="6"/>
+          <line class="guide" x1="285" y1="80" x2="329" y2="80"/>
+          <line class="guide" x1="285" y1="80" x2="285" y2="124"/>
+          <circle class="atom" cx="285" cy="80" r="6"/>
+          <line class="guide" x1="329" y1="80" x2="329" y2="124"/>
+          <circle class="atom" cx="329" cy="80" r="6"/>
+          <line class="guide" x1="65" y1="124" x2="109" y2="124"/>
+          <line class="guide" x1="65" y1="124" x2="65" y2="168"/>
+          <circle class="atom" cx="65" cy="124" r="6"/>
+          <line class="guide" x1="109" y1="124" x2="153" y2="124"/>
+          <line class="guide" x1="109" y1="124" x2="109" y2="168"/>
+          <circle class="atom" cx="109" cy="124" r="6"/>
+          <line class="guide" x1="153" y1="124" x2="197" y2="124"/>
+          <line class="guide" x1="153" y1="124" x2="153" y2="168"/>
+          <circle class="atom" cx="153" cy="124" r="6"/>
+          <line class="guide" x1="197" y1="124" x2="241" y2="124"/>
+          <line class="guide" x1="197" y1="124" x2="197" y2="168"/>
+          <circle class="atom" cx="197" cy="124" r="6"/>
+          <line class="guide" x1="241" y1="124" x2="285" y2="124"/>
+          <line class="guide" x1="241" y1="124" x2="241" y2="168"/>
+          <circle class="atom" cx="241" cy="124" r="6"/>
+          <line class="guide" x1="285" y1="124" x2="329" y2="124"/>
+          <line class="guide" x1="285" y1="124" x2="285" y2="168"/>
+          <circle class="atom" cx="285" cy="124" r="6"/>
+          <line class="guide" x1="329" y1="124" x2="329" y2="168"/>
+          <circle class="atom" cx="329" cy="124" r="6"/>
+          <line class="guide" x1="65" y1="168" x2="109" y2="168"/>
+          <line class="guide" x1="65" y1="168" x2="65" y2="212"/>
+          <circle class="atom" cx="65" cy="168" r="6"/>
+          <line class="guide" x1="109" y1="168" x2="153" y2="168"/>
+          <line class="guide" x1="109" y1="168" x2="109" y2="212"/>
+          <circle class="atom" cx="109" cy="168" r="6"/>
+          <line class="guide" x1="153" y1="168" x2="197" y2="168"/>
+          <line class="guide" x1="153" y1="168" x2="153" y2="212"/>
+          <circle class="atom" cx="153" cy="168" r="6"/>
+          <line class="guide" x1="197" y1="168" x2="241" y2="168"/>
+          <line class="guide" x1="197" y1="168" x2="197" y2="212"/>
+          <circle class="atom" cx="197" cy="168" r="6"/>
+          <line class="guide" x1="241" y1="168" x2="285" y2="168"/>
+          <line class="guide" x1="241" y1="168" x2="241" y2="212"/>
+          <circle class="atom" cx="241" cy="168" r="6"/>
+          <line class="guide" x1="285" y1="168" x2="329" y2="168"/>
+          <line class="guide" x1="285" y1="168" x2="285" y2="212"/>
+          <circle class="atom" cx="285" cy="168" r="6"/>
+          <line class="guide" x1="329" y1="168" x2="329" y2="212"/>
+          <circle class="atom" cx="329" cy="168" r="6"/>
+          <line class="guide" x1="65" y1="212" x2="109" y2="212"/>
+          <circle class="atom" cx="65" cy="212" r="6"/>
+          <line class="guide" x1="109" y1="212" x2="153" y2="212"/>
+          <circle class="atom" cx="109" cy="212" r="6"/>
+          <line class="guide" x1="153" y1="212" x2="197" y2="212"/>
+          <circle class="atom" cx="153" cy="212" r="6"/>
+          <line class="guide" x1="197" y1="212" x2="241" y2="212"/>
+          <circle class="atom" cx="197" cy="212" r="6"/>
+          <line class="guide" x1="241" y1="212" x2="285" y2="212"/>
+          <circle class="atom" cx="241" cy="212" r="6"/>
+          <line class="guide" x1="285" y1="212" x2="329" y2="212"/>
+          <circle class="atom" cx="285" cy="212" r="6"/>
+          <circle class="atom" cx="329" cy="212" r="6"/>
+          <path class="alt" d="M219 36V121"/>
+          <circle class="point" cx="219" cy="36" r="6"/>
+          <circle class="point" cx="219" cy="80" r="6"/>
+          <circle class="point" cx="219" cy="124" r="6"/>
+          <line class="guide" x1="70" y1="146" x2="348" y2="146"/>
+          <path class="axis" d="M251 140L223 126"/>
+          <text class="" x="258" y="144" text-anchor="start">半原子面边缘</text>
+          <text class="hint" x="65" y="231" text-anchor="start">垂直纸面的方向为位错线</text>
+          </svg><figcaption>二维示意突出额外半原子面的终止位置。</figcaption></figure>
+      <figure class="note-figure"><h4>螺型位错的台阶</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="螺型位错的台阶" xmlns="http://www.w3.org/2000/svg">
+          <polygon class="plane" points="65,121 235,121 319,72 148,72"/>
+          <polygon class="surface" points="235,121 354,121 426,79 319,79"/>
+          <polygon class="plate" points="235,121 354,121 354,153 235,153"/>
+          <polygon class="plate" points="354,121 426,79 426,110 354,153"/>
+          <line class="alt" x1="235" y1="121" x2="235" y2="153"/>
+          <path class="guide" d="M174 164L230 145"/>
+          <text class="hint" x="72" y="173" text-anchor="start">位错线方向</text>
+          <path class="guide" d="M294 183L331 152"/>
+          <text class="" x="290" y="203" text-anchor="start">滑移台阶</text>
+          <text class="unit" x="65" y="57" text-anchor="start">晶体一部分发生相对滑移</text>
+          </svg><figcaption>用局部台阶理解两块相邻原子面错开。在三维晶体中，绕位错线一周会遇到一个层位差。</figcaption></figure>
+      </div>
     </article>
     <article id="grain-boundaries">
       <h3>单晶、多晶与晶界</h3>
       <p><strong>单晶</strong>内晶格的整体取向统一。<strong>多晶</strong>由许多取向各异的晶粒组成，每一粒内部近似是单晶。晶粒取向充分随机时，宏观看起来可近似各向同性。若很多晶粒集中在某些取向上形成织构，宏观性质仍可能有方向性。</p>
       <p><strong>晶界</strong>是相邻不同取向晶粒的过渡区，局部原子排列比晶内紊乱、能量较高。课本以约 10° 区分小角度与大角度晶界，小角度晶界可用规则排布的位错解释。多晶图上每一小块内部网格方向相近，相邻格子方向改变的位置是晶界。</p>
       <p>晶界阻挡位错，常规条件下晶粒越细，单位体积晶界面积越大，强度通常越高。晶界也为原子提供较快的扩散通道，局部可比晶粒内部更容易腐蚀。亚晶界、孪晶界和相界也是常见面缺陷。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>多晶体的取向与晶界</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="多晶体的取向与晶界" xmlns="http://www.w3.org/2000/svg">
+          <circle class="atom" cx="38" cy="56" r="6"/>
+          <circle class="atom" cx="70" cy="50" r="6"/>
+          <circle class="atom" cx="104" cy="46" r="6"/>
+          <circle class="atom" cx="48" cy="88" r="6"/>
+          <circle class="atom" cx="79" cy="82" r="6"/>
+          <circle class="atom" cx="112" cy="76" r="6"/>
+          <circle class="atom" cx="57" cy="121" r="6"/>
+          <circle class="atom" cx="90" cy="114" r="6"/>
+          <circle class="atom" cx="122" cy="110" r="6"/>
+          <circle class="atom" cx="67" cy="153" r="6"/>
+          <circle class="atom" cx="98" cy="147" r="6"/>
+          <circle class="atom" cx="133" cy="143" r="6"/>
+          <circle class="atom" cx="76" cy="184" r="6"/>
+          <circle class="atom" cx="107" cy="178" r="6"/>
+          <circle class="atom" cx="142" cy="175" r="6"/>
+          <circle class="atom" cx="188" cy="38" r="6"/>
+          <circle class="atom" cx="220" cy="55" r="6"/>
+          <circle class="atom" cx="254" cy="70" r="6"/>
+          <circle class="atom" cx="173" cy="65" r="6"/>
+          <circle class="atom" cx="207" cy="83" r="6"/>
+          <circle class="atom" cx="239" cy="99" r="6"/>
+          <circle class="atom" cx="160" cy="94" r="6"/>
+          <circle class="atom" cx="193" cy="111" r="6"/>
+          <circle class="atom" cx="225" cy="127" r="6"/>
+          <circle class="atom" cx="153" cy="126" r="6"/>
+          <circle class="atom" cx="183" cy="141" r="6"/>
+          <circle class="atom" cx="211" cy="157" r="6"/>
+          <circle class="atom" cx="150" cy="155" r="6"/>
+          <circle class="atom" cx="170" cy="170" r="6"/>
+          <circle class="atom" cx="198" cy="186" r="6"/>
+          <path class="alt dashed" d="M146 25Q168 56 148 96T144 182"/>
+          <text class="" x="98" y="224" text-anchor="middle">晶粒 A</text>
+          <text class="" x="214" y="224" text-anchor="middle">晶粒 B</text>
+          <line class="guide" x1="260" y1="89" x2="155" y2="89"/>
+          <text class="" x="275" y="93" text-anchor="start">晶界</text>
+          <text class="hint" x="274" y="121" text-anchor="start">两侧点阵取向不同</text>
+          </svg><figcaption>晶界连接取向不同的晶粒。虚线附近原子排列发生调整。</figcaption></figure>
+      </div>
     </article>
     <article id="solid-solutions">
       <h3>合金、组元与固溶体</h3>
       <p>合金由两种或以上组元构成并具有金属特性。<strong>组元</strong>用来描述合金由什么构成，比如 Fe–C、Cu–Ni 是二元体系，Al–Cu–Mg 是三元体系。<strong>相</strong>是具有共同结构和成分特征、由界面与其他部分隔开的均匀部分。比如铁碳合金可同时存在铁素体相和渗碳体相。</p>
-      <p>在<strong>固溶体</strong>中，溶剂提供晶格类型，溶质进入其中。图 2.16 左图的黑球取代了部分溶剂原子，占原有晶格点，即<strong>置换固溶体</strong>。右图的小黑点在晶格点之间，即<strong>间隙固溶体</strong>，如少量碳进入 α-Fe 的间隙。</p>
+      <p>在<strong>固溶体</strong>中，溶剂提供晶格类型，溶质进入其中。左图中的橙色溶质取代了部分溶剂原子，占原有晶格点，即<strong>置换固溶体</strong>。右图的小橙点在晶格点之间，即<strong>间隙固溶体</strong>，如少量碳进入 α-Fe 的间隙。</p>
       <ul>
       <li><strong>按溶解度分。</strong>有限固溶体在给定温度有固溶度上限。无限固溶体在适当条件下可在整个成分范围固溶，课本这一页把它限定在有可能发生的置换型体系。原子尺寸、晶格类型和温度等都会影响固溶度。</li>
       <li><strong>按位点排列分。</strong>无序固溶体中，溶质在可占位点上的分布近似随机。一定条件下，置换原子可按优先位置规律排列成有序固溶体。它和有限、无限固溶度是两种分类依据。</li>
-      <li><strong>固溶强化。</strong>图 2.17 的网格弯曲表示点阵畸变。溶质尺寸或弹性差异会在周围产生局部应力场，使位错更难移动，于是强度、硬度通常上升，塑性或韧性可能降低。</li>
+      <li><strong>固溶强化。</strong>尺寸不匹配会改变相邻原子之间的距离，造成点阵畸变。溶质尺寸或弹性差异会在周围产生局部应力场，使位错更难移动，于是强度、硬度通常上升，塑性或韧性可能降低。</li>
       </ul>
+      <div class="note-figures"><figure class="note-figure"><h4>置换固溶与间隙固溶</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="置换固溶与间隙固溶" xmlns="http://www.w3.org/2000/svg">
+          <line class="guide" x1="68" y1="38" x2="104" y2="38"/>
+          <line class="guide" x1="68" y1="38" x2="68" y2="74"/>
+          <circle class="atom" cx="68" cy="38" r="6"/>
+          <line class="guide" x1="104" y1="38" x2="140" y2="38"/>
+          <line class="guide" x1="104" y1="38" x2="104" y2="74"/>
+          <circle class="atom" cx="104" cy="38" r="6"/>
+          <line class="guide" x1="140" y1="38" x2="176" y2="38"/>
+          <line class="guide" x1="140" y1="38" x2="140" y2="74"/>
+          <circle class="atom" cx="140" cy="38" r="6"/>
+          <line class="guide" x1="176" y1="38" x2="176" y2="74"/>
+          <circle class="atom" cx="176" cy="38" r="6"/>
+          <line class="guide" x1="68" y1="74" x2="104" y2="74"/>
+          <line class="guide" x1="68" y1="74" x2="68" y2="110"/>
+          <circle class="atom" cx="68" cy="74" r="6"/>
+          <line class="guide" x1="104" y1="74" x2="140" y2="74"/>
+          <line class="guide" x1="104" y1="74" x2="104" y2="110"/>
+          <circle class="point" cx="104" cy="74" r="9"/>
+          <line class="guide" x1="140" y1="74" x2="176" y2="74"/>
+          <line class="guide" x1="140" y1="74" x2="140" y2="110"/>
+          <circle class="atom" cx="140" cy="74" r="6"/>
+          <line class="guide" x1="176" y1="74" x2="176" y2="110"/>
+          <circle class="atom" cx="176" cy="74" r="6"/>
+          <line class="guide" x1="68" y1="110" x2="104" y2="110"/>
+          <line class="guide" x1="68" y1="110" x2="68" y2="146"/>
+          <circle class="atom" cx="68" cy="110" r="6"/>
+          <line class="guide" x1="104" y1="110" x2="140" y2="110"/>
+          <line class="guide" x1="104" y1="110" x2="104" y2="146"/>
+          <circle class="atom" cx="104" cy="110" r="6"/>
+          <line class="guide" x1="140" y1="110" x2="176" y2="110"/>
+          <line class="guide" x1="140" y1="110" x2="140" y2="146"/>
+          <circle class="atom" cx="140" cy="110" r="6"/>
+          <line class="guide" x1="176" y1="110" x2="176" y2="146"/>
+          <circle class="atom" cx="176" cy="110" r="6"/>
+          <line class="guide" x1="68" y1="146" x2="104" y2="146"/>
+          <circle class="atom" cx="68" cy="146" r="6"/>
+          <line class="guide" x1="104" y1="146" x2="140" y2="146"/>
+          <circle class="atom" cx="104" cy="146" r="6"/>
+          <line class="guide" x1="140" y1="146" x2="176" y2="146"/>
+          <circle class="atom" cx="140" cy="146" r="6"/>
+          <circle class="atom" cx="176" cy="146" r="6"/>
+          <line class="guide" x1="302" y1="38" x2="338" y2="38"/>
+          <line class="guide" x1="302" y1="38" x2="302" y2="74"/>
+          <circle class="atom" cx="302" cy="38" r="6"/>
+          <line class="guide" x1="338" y1="38" x2="374" y2="38"/>
+          <line class="guide" x1="338" y1="38" x2="338" y2="74"/>
+          <circle class="atom" cx="338" cy="38" r="6"/>
+          <line class="guide" x1="374" y1="38" x2="410" y2="38"/>
+          <line class="guide" x1="374" y1="38" x2="374" y2="74"/>
+          <circle class="atom" cx="374" cy="38" r="6"/>
+          <line class="guide" x1="410" y1="38" x2="410" y2="74"/>
+          <circle class="atom" cx="410" cy="38" r="6"/>
+          <line class="guide" x1="302" y1="74" x2="338" y2="74"/>
+          <line class="guide" x1="302" y1="74" x2="302" y2="110"/>
+          <circle class="atom" cx="302" cy="74" r="6"/>
+          <line class="guide" x1="338" y1="74" x2="374" y2="74"/>
+          <line class="guide" x1="338" y1="74" x2="338" y2="110"/>
+          <circle class="atom" cx="338" cy="74" r="6"/>
+          <line class="guide" x1="374" y1="74" x2="410" y2="74"/>
+          <line class="guide" x1="374" y1="74" x2="374" y2="110"/>
+          <circle class="atom" cx="374" cy="74" r="6"/>
+          <line class="guide" x1="410" y1="74" x2="410" y2="110"/>
+          <circle class="atom" cx="410" cy="74" r="6"/>
+          <line class="guide" x1="302" y1="110" x2="338" y2="110"/>
+          <line class="guide" x1="302" y1="110" x2="302" y2="146"/>
+          <circle class="atom" cx="302" cy="110" r="6"/>
+          <line class="guide" x1="338" y1="110" x2="374" y2="110"/>
+          <line class="guide" x1="338" y1="110" x2="338" y2="146"/>
+          <circle class="atom" cx="338" cy="110" r="6"/>
+          <line class="guide" x1="374" y1="110" x2="410" y2="110"/>
+          <line class="guide" x1="374" y1="110" x2="374" y2="146"/>
+          <circle class="atom" cx="374" cy="110" r="6"/>
+          <line class="guide" x1="410" y1="110" x2="410" y2="146"/>
+          <circle class="atom" cx="410" cy="110" r="6"/>
+          <line class="guide" x1="302" y1="146" x2="338" y2="146"/>
+          <circle class="atom" cx="302" cy="146" r="6"/>
+          <line class="guide" x1="338" y1="146" x2="374" y2="146"/>
+          <circle class="atom" cx="338" cy="146" r="6"/>
+          <line class="guide" x1="374" y1="146" x2="410" y2="146"/>
+          <circle class="atom" cx="374" cy="146" r="6"/>
+          <circle class="atom" cx="410" cy="146" r="6"/>
+          <circle class="point" cx="356" cy="92" r="4"/>
+          <text class="" x="122" y="207" text-anchor="middle">置换：占据晶格点</text>
+          <text class="" x="356" y="207" text-anchor="middle">间隙：占据原子间空位</text>
+          </svg><figcaption>两种溶质进入方式都保留溶剂的基本晶格。橙色表示溶质。</figcaption></figure>
+      </div>
     </article>
     <article id="intermediate-phases">
       <h3>中间相与间隙化合物</h3>
@@ -196,51 +828,233 @@
       <ul>
       <li><strong>正常价化合物。</strong>组成比可按常见原子价理解，书上举了 Mg<sub>2</sub>Si、Mg<sub>2</sub>Sn、MnS。</li>
       <li><strong>电子化合物。</strong>按一定电子浓度 <i>e/a</i>（平均每原子的价电子数）归纳。书上用 3/2、21/13、7/4 对应 β、γ、ε 相。</li>
-      <li><strong>间隙化合物。</strong>由过渡金属和尺寸较小的非金属元素形成。课本用约 0.59 的原子半径比作划分简单结构和复杂结构的经验线。图 2.18 中，VC 是简单结构的例子，碳在钒原子形成的规则骨架间隙中。Fe<sub>3</sub>C 是复杂结构的例子，名称是<strong>渗碳体</strong>，是钢中的重要强化相。</li>
+      <li><strong>间隙化合物。</strong>由过渡金属和尺寸较小的非金属元素形成。课本用约 0.59 的原子半径比作划分简单结构和复杂结构的经验线。VC 是简单结构的例子，碳在钒原子形成的规则骨架间隙中。Fe<sub>3</sub>C 是复杂结构的例子，名称是<strong>渗碳体</strong>，是钢中的重要强化相。</li>
       </ul>
       <div class="takeaway">看间隙里的小原子时还要检查晶格。少量 C 溶入 α-Fe 仍以 α-Fe 晶格为骨架。形成 Fe<sub>3</sub>C 时则得到有独立晶体结构的相。</div>
+      <div class="note-figures"><figure class="note-figure"><h4>以碳进入铁为例</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="以碳进入铁为例" xmlns="http://www.w3.org/2000/svg">
+          <line class="guide" x1="55" y1="37" x2="92" y2="37"/>
+          <line class="guide" x1="55" y1="37" x2="55" y2="74"/>
+          <circle class="atom" cx="55" cy="37" r="6"/>
+          <line class="guide" x1="92" y1="37" x2="129" y2="37"/>
+          <line class="guide" x1="92" y1="37" x2="92" y2="74"/>
+          <circle class="atom" cx="92" cy="37" r="6"/>
+          <line class="guide" x1="129" y1="37" x2="166" y2="37"/>
+          <line class="guide" x1="129" y1="37" x2="129" y2="74"/>
+          <circle class="atom" cx="129" cy="37" r="6"/>
+          <line class="guide" x1="166" y1="37" x2="166" y2="74"/>
+          <circle class="atom" cx="166" cy="37" r="6"/>
+          <line class="guide" x1="55" y1="74" x2="92" y2="74"/>
+          <line class="guide" x1="55" y1="74" x2="55" y2="111"/>
+          <circle class="atom" cx="55" cy="74" r="6"/>
+          <line class="guide" x1="92" y1="74" x2="129" y2="74"/>
+          <line class="guide" x1="92" y1="74" x2="92" y2="111"/>
+          <circle class="atom" cx="92" cy="74" r="6"/>
+          <line class="guide" x1="129" y1="74" x2="166" y2="74"/>
+          <line class="guide" x1="129" y1="74" x2="129" y2="111"/>
+          <circle class="atom" cx="129" cy="74" r="6"/>
+          <line class="guide" x1="166" y1="74" x2="166" y2="111"/>
+          <circle class="atom" cx="166" cy="74" r="6"/>
+          <line class="guide" x1="55" y1="111" x2="92" y2="111"/>
+          <line class="guide" x1="55" y1="111" x2="55" y2="148"/>
+          <circle class="atom" cx="55" cy="111" r="6"/>
+          <line class="guide" x1="92" y1="111" x2="129" y2="111"/>
+          <line class="guide" x1="92" y1="111" x2="92" y2="148"/>
+          <circle class="atom" cx="92" cy="111" r="6"/>
+          <line class="guide" x1="129" y1="111" x2="166" y2="111"/>
+          <line class="guide" x1="129" y1="111" x2="129" y2="148"/>
+          <circle class="atom" cx="129" cy="111" r="6"/>
+          <line class="guide" x1="166" y1="111" x2="166" y2="148"/>
+          <circle class="atom" cx="166" cy="111" r="6"/>
+          <line class="guide" x1="55" y1="148" x2="92" y2="148"/>
+          <circle class="atom" cx="55" cy="148" r="6"/>
+          <line class="guide" x1="92" y1="148" x2="129" y2="148"/>
+          <circle class="atom" cx="92" cy="148" r="6"/>
+          <line class="guide" x1="129" y1="148" x2="166" y2="148"/>
+          <circle class="atom" cx="129" cy="148" r="6"/>
+          <circle class="atom" cx="166" cy="148" r="6"/>
+          <circle class="point" cx="110.5" cy="92.5" r="4"/>
+          <rect class="plate" x="274" y="34" width="143" height="119" rx="3"/>
+          <circle class="atom" cx="296" cy="53" r="6"/>
+          <circle class="atom" cx="345" cy="52" r="6"/>
+          <circle class="atom" cx="395" cy="53" r="6"/>
+          <circle class="atom" cx="317" cy="81" r="6"/>
+          <circle class="atom" cx="373" cy="81" r="6"/>
+          <circle class="atom" cx="296" cy="107" r="6"/>
+          <circle class="atom" cx="345" cy="108" r="6"/>
+          <circle class="atom" cx="395" cy="107" r="6"/>
+          <circle class="atom" cx="317" cy="133" r="6"/>
+          <circle class="atom" cx="373" cy="133" r="6"/>
+          <circle class="point" cx="345" cy="76" r="4"/>
+          <circle class="point" cx="345" cy="128" r="4"/>
+          <text class="" x="110" y="187" text-anchor="middle">α-Fe 中的间隙碳</text>
+          <text class="" x="346" y="187" text-anchor="middle">Fe₃C 独立相</text>
+          <text class="unit" x="346" y="213" text-anchor="middle">相结构概念示意</text>
+          </svg><figcaption>少量碳固溶时仍以铁素体晶格为基础。渗碳体有独立晶体结构，右图只表示形成独立相的概念。</figcaption></figure>
+      </div>
     </article>
     <article id="undercooling">
       <h3>纯金属冷却曲线与过冷</h3>
       <p>纯金属由液态变为固态叫凝固。课本讨论的通常情况是凝固后形成晶体，所以也叫结晶。热分析法记录冷却中的温度—时间关系，由曲线读出结晶放热和相变发生的温度区间。</p>
       <ol>
       <li>液态金属冷却到平衡结晶温度 <i>T</i><sub>0</sub> 以下，降到实际开始结晶温度 <i>T</i><sub>1</sub> 时出现稳定晶核。两温度的差叫<strong>过冷度</strong>。</li>
-      <li>形核和长大释放潜热，温度可回升。图 2.19 中随后的近水平段表示结晶潜热释放与向外散热大体相抵。</li>
+      <li>形核和长大释放潜热，温度可回升。冷却曲线中随后的近水平段表示结晶潜热释放与向外散热大体相抵。</li>
       <li>液相耗尽后，结晶潜热释放结束，温度继续下降。</li>
       </ol>
       <div class="formula"><span>Δ<i>T</i> = <i>T</i><sub>0</sub> − <i>T</i><sub>1</sub></span><span>过冷时的驱动力可用 <i>G</i><sub>液</sub> − <i>G</i><sub>固</sub> 表示</span></div>
-      <p><strong>看图 2.20 的两条自由能曲线。</strong>在 <i>T</i><sub>0</sub> 相交，固液两相的自由能相等。冷却到 <i>T</i><sub>0</sub> 以下时，固相自由能更低，液体转为固体能降低体系自由能。过冷度增加时，这个驱动力通常增大。实际形核还受界面能和原子迁移影响。</p>
+      <p><strong>比较固相和液相的自由能。</strong>在 <i>T</i><sub>0</sub> 相交，固液两相的自由能相等。冷却到 <i>T</i><sub>0</sub> 以下时，固相自由能更低，液体转为固体能降低体系自由能。过冷度增加时，这个驱动力通常增大。实际形核还受界面能和原子迁移影响。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>纯金属冷却与过冷</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="纯金属冷却与过冷" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">温度 T</text>
+          <text class="unit" x="442" y="244" text-anchor="end">冷却时间 t</text>
+          <path class="curve" d="M70 39L172 166Q182 189 209 122L355 122L428 206"/>
+          <line class="guide" x1="58" y1="120" x2="354" y2="120"/>
+          <line class="guide" x1="58" y1="170" x2="176" y2="170"/>
+          <line class="alt dashed" x1="111" y1="120" x2="111" y2="170"/>
+          <circle class="point" cx="175" cy="170" r="4"/>
+          <text class="" x="70" y="110" text-anchor="start">T₀</text>
+          <text class="" x="70" y="161" text-anchor="start">T₁</text>
+          <text class="hint" x="120" y="148" text-anchor="start">ΔT</text>
+          <text class="" x="221" y="107" text-anchor="start">潜热回升后的平台</text>
+          <text class="hint" x="127" y="201" text-anchor="start">开始结晶</text>
+          <text class="" x="367" y="166" text-anchor="start">固态冷却</text>
+          </svg><figcaption>T₀ 是平衡结晶温度，T₁ 是实际开始结晶温度。放出潜热时温度可先回升，再进入平台。</figcaption></figure>
+      <figure class="note-figure"><h4>固相和液相的自由能</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="固相和液相的自由能" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">自由能 G</text>
+          <text class="unit" x="442" y="244" text-anchor="end">温度 T</text>
+          <path class="curve" d="M74 91L430 159"/>
+          <path class="alt" d="M74 48L430 198"/>
+          <line class="guide" x1="260" y1="126" x2="260" y2="217"/>
+          <circle class="point" cx="260" cy="126" r="4"/>
+          <text class="" x="260" y="236" text-anchor="middle">T₀</text>
+          <text class="hint" x="87" y="54" text-anchor="start">液相</text>
+          <text class="" x="87" y="118" text-anchor="start">固相</text>
+          <line class="guide" x1="139" y1="75" x2="139" y2="103"/>
+          <text class="unit" x="146" y="88" text-anchor="start">ΔG</text>
+          <text class="hint" x="335" y="207" text-anchor="start">液相更稳定</text>
+          </svg><figcaption>在 T₀ 以下，固相自由能较低。液相与固相的自由能差提供结晶驱动力。</figcaption></figure>
+      </div>
     </article>
     <article id="nucleation">
       <h3>形核、长大与晶粒大小</h3>
-      <p>液态金属里出现小团簇并稳定下来，就是<strong>形核</strong>。已有的晶核接收液相原子，固液界面向液体推进，就是<strong>长大</strong>。这两个过程可同时发生，长大的晶粒相互碰到，液相耗尽后留下多晶组织。图 2.21 上面的手写箭头按“液态 → 出现晶核 → 长大 → 多晶组织”标出了各格。</p>
+      <p>液态金属里出现小团簇并稳定下来，就是<strong>形核</strong>。已有的晶核接收液相原子，固液界面向液体推进，就是<strong>长大</strong>。这两个过程可同时发生，长大的晶粒相互碰到，液相耗尽后留下多晶组织。图示按“液态 → 出现晶核 → 长大 → 多晶组织”排列。</p>
       <ul>
       <li><strong>均匀形核。</strong>原子团簇在液体内部出现，达到能稳定长大的尺寸才形成晶核，通常需要较大的过冷度。</li>
       <li><strong>非均匀形核。</strong>依附铸型壁或外来固体颗粒等表面形核，形成新界面所需的能量较低，所以通常较容易发生。</li>
-      <li><strong>平面长大和树枝状长大。</strong>界面前方液体更热时，小凸起伸向更热的液体，长大容易被压制，平面界面较稳定。界面前方存在过冷液体时，凸起可优先生长，陆续形成主晶轴、次级晶轴和侧枝。看图 2.22、2.23 对照界面形状。</li>
+      <li><strong>平面长大和树枝状长大。</strong>界面前方液体更热时，小凸起伸向更热的液体，长大容易被压制，平面界面较稳定。界面前方存在过冷液体时，凸起可优先生长，陆续形成主晶轴、次级晶轴和侧枝。在下方对照两种界面形状。</li>
       </ul>
-      <p>图 2.24 的 <i>N</i> 是<strong>单位时间、单位体积形成的晶核数</strong>，<i>G</i> 是<strong>界面长大的线速度</strong>。<i>N</i>/<i>G</i> 相对较大，单位体积内通常会有更多晶粒，最后组织更细。曲线右侧虚线表示过冷度极大时原子迁移困难，两个速率都有下降的可能。</p>
+      <p>相对速率图中的 <i>N</i> 是<strong>单位时间、单位体积形成的晶核数</strong>，<i>G</i> 是<strong>界面长大的线速度</strong>。<i>N</i>/<i>G</i> 相对较大，单位体积内通常会有更多晶粒，最后组织更细。曲线右侧虚线表示过冷度极大时原子迁移困难，两个速率都有下降的可能。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>从形核到晶粒相遇</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="从形核到晶粒相遇" xmlns="http://www.w3.org/2000/svg">
+          <rect class="plate" x="22" y="39" width="94" height="132" rx="3"/>
+          <text class="" x="69" y="199" text-anchor="middle">液态</text>
+          <rect class="plate" x="136" y="39" width="94" height="132" rx="3"/>
+          <text class="" x="183" y="199" text-anchor="middle">形核</text>
+          <rect class="plate" x="250" y="39" width="94" height="132" rx="3"/>
+          <text class="" x="297" y="199" text-anchor="middle">长大</text>
+          <rect class="plate" x="364" y="39" width="94" height="132" rx="3"/>
+          <text class="" x="411" y="199" text-anchor="middle">形成晶粒</text>
+          <circle class="point" cx="149" cy="67" r="4"/>
+          <circle class="point" cx="180" cy="96" r="4"/>
+          <circle class="point" cx="197" cy="143" r="4"/>
+          <circle class="point" cx="166" cy="133" r="4"/>
+          <path class="curve" d="M261 74H289 M275 60V88"/>
+          <path class="curve" d="M295 126H337 M316 105V147"/>
+          <path class="curve" d="M261 136H283 M272 125V147"/>
+          <path class="axis" d="M397 40L405 72L391 96L415 123L404 170 M365 80L391 96L458 79 M365 130L415 123L458 145 M428 40L405 72 M415 123L444 112"/>
+          </svg><figcaption>稳定小晶核一边出现一边长大。相邻晶粒相遇的位置形成晶界。</figcaption></figure>
+      <figure class="note-figure"><h4>过冷度对形核与长大速率的影响</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="过冷度对形核与长大速率的影响" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">相对速率</text>
+          <text class="unit" x="442" y="244" text-anchor="end">过冷度 ΔT</text>
+          <path class="curve" d="M64 211C153 207 174 118 238 63S338 57 389 135"/>
+          <path class="alt" d="M64 211C108 197 136 104 206 85S337 118 389 167"/>
+          <path class="curve dashed" d="M389 135Q419 172 441 211"/>
+          <path class="alt dashed" d="M389 167Q424 195 441 211"/>
+          <text class="" x="267" y="43" text-anchor="start">形核率 N</text>
+          <text class="hint" x="147" y="74" text-anchor="start">长大速率 G</text>
+          </svg><figcaption>定性趋势图，两条曲线按各自尺度示意。过冷极大时原子迁移受限，速率可能下降。</figcaption></figure>
+      <figure class="note-figure"><h4>平面与树枝状长大</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="平面与树枝状长大" xmlns="http://www.w3.org/2000/svg">
+          <rect class="plate" x="32" y="46" width="175" height="126" rx="3"/>
+          <rect class="plate" x="273" y="46" width="175" height="126" rx="3"/>
+          <path class="curve" d="M91 46V172"/>
+          <path class="alt" d="M321 107H428 M345 107l16 -26 m-16 26 16 25 M371 107l18 -34 m-18 34 18 33 M397 107l11 -20 m-11 20 11 21"/>
+          <text class="" x="120" y="198" text-anchor="middle">平面界面</text>
+          <text class="" x="362" y="198" text-anchor="middle">树枝晶</text>
+          <text class="unit" x="120" y="224" text-anchor="middle">前方较热</text>
+          <text class="unit" x="362" y="224" text-anchor="middle">凸起向过冷液体伸长</text>
+          </svg><figcaption>凸起在较热液体中容易被抑制，在过冷液体中则可能继续长大并分枝。</figcaption></figure>
+      </div>
     </article>
     <article id="cast-grains">
       <h3>铸件三区与细晶强化</h3>
-      <p>图 2.25 从铸型壁往中心看，通常可分为以下三区。判断各区时，要把局部冷却、形核条件和优先生长方向连起来。</p>
+      <p>从铸型壁往中心看，铸件通常可分为以下三区。判断各区时，要把局部冷却、形核条件和优先生长方向连起来。</p>
       <ol>
       <li><strong>表层细晶粒区。</strong>金属液先接触较冷的型壁，迅速冷却，加上型壁支持非均匀形核，短时间内形成大量细晶粒。</li>
-      <li><strong>中间柱状晶粒区。</strong>表层形成后，靠近固液界面的形核相对减少，部分晶粒沿温度梯度方向向液体内部定向长大。图 2.26 中一次晶轴大致垂直型壁的晶粒容易在竞争中长成柱状晶。</li>
+      <li><strong>中间柱状晶粒区。</strong>表层形成后，靠近固液界面的形核相对减少，部分晶粒沿温度梯度方向向液体内部定向长大。一次晶轴大致垂直型壁的晶粒容易在竞争中长成柱状晶。</li>
       <li><strong>中心等轴晶粒区。</strong>靠近中心时温度梯度减小，晶体多方向生长。液流携带的枝晶碎片或其他形核基底可在液体内部继续长大，形成等轴晶，通常比表层细晶粗。</li>
       </ol>
       <p><strong>细化晶粒的三种办法。</strong>① 加快冷却，例如采用导热更快的铸型，使通常工艺范围内的过冷度增加。② 变质或孕育处理，向熔体加入少量相关添加物，增加形核位置或改变组织生长。③ 附加机械、超声或电磁振动，可能让枝晶碎片成为额外晶核。</p>
       <p>细晶使同一体积内晶界更多，位错跨越晶粒变得更困难，通常能提高强度和硬度。课本还指出细晶组织常能使变形分布得更均匀，有利于塑性和韧性。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>铸件由型壁向中心的组织</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="铸件由型壁向中心的组织" xmlns="http://www.w3.org/2000/svg">
+          <rect class="plate" x="27" y="42" width="424" height="128" rx="3"/>
+          <rect class="fine" x="28" y="43" width="73" height="126" rx="3"/>
+          <rect class="column" x="101" y="43" width="164" height="126" rx="3"/>
+          <rect class="core" x="265" y="43" width="185" height="126" rx="3"/>
+          <path class="guide" d="M29 49l18 8 18 -5 17 6 18 -7"/>
+          <path class="guide" d="M29 69l18 8 18 -5 17 6 18 -7"/>
+          <path class="guide" d="M29 89l18 8 18 -5 17 6 18 -7"/>
+          <path class="guide" d="M29 109l18 8 18 -5 17 6 18 -7"/>
+          <path class="guide" d="M29 129l18 8 18 -5 17 6 18 -7"/>
+          <path class="guide" d="M29 149l18 8 18 -5 17 6 18 -7"/>
+          <path class="axis" d="M101 50l59 3 56 -4 49 6"/>
+          <path class="axis" d="M101 69l59 3 56 -4 49 6"/>
+          <path class="axis" d="M101 88l59 3 56 -4 49 6"/>
+          <path class="axis" d="M101 107l59 3 56 -4 49 6"/>
+          <path class="axis" d="M101 126l59 3 56 -4 49 6"/>
+          <path class="axis" d="M101 145l59 3 56 -4 49 6"/>
+          <path class="axis" d="M269 78l50 -22 42 42 39 -38 49 18 M271 139l59 -27 38 38 41 -35 41 18 M319 56l11 56 M361 98l7 52 M400 60l9 55 M313 169l17 -57 M415 169l-6 -54"/>
+          <text class="" x="67" y="198" text-anchor="middle">表层细晶</text>
+          <text class="" x="185" y="198" text-anchor="middle">中间柱状晶</text>
+          <text class="" x="358" y="198" text-anchor="middle">中心等轴晶</text>
+          <text class="unit" x="240" y="230" text-anchor="middle">从冷型壁到铸件中心 →</text>
+          </svg><figcaption>靠型壁的温降快，先形成细晶。柱状晶向内定向长大，中心区域常见较粗等轴晶。</figcaption></figure>
+      </div>
     </article>
     <article id="pure-iron">
       <h3>纯铁同素异构转变</h3>
-      <p>同一种金属在固态随温度改变而换一种晶格，叫<strong>同素异构转变</strong>。你在图 2.27 写的“固态也可以结晶”，对应固态中新结构也能形核和长大。纯铁从液态冷却时，按三个温度依次判断。</p>
+      <p>同一种金属在固态随温度改变而换一种晶格，叫<strong>同素异构转变</strong>。固态转变时，新结构同样可以形核并长大。纯铁从液态冷却时，按三个温度依次判断。</p>
       <div class="table-wrap"><table><thead><tr><th scope="col">冷却到</th><th scope="col">转变</th><th scope="col">得到的结构</th></tr></thead><tbody>
       <tr><td>1538°C</td><td>液态 → δ-Fe，凝固</td><td>体心立方 BCC</td></tr>
       <tr><td>1394°C</td><td>δ-Fe → γ-Fe，固态转变</td><td>面心立方 FCC</td></tr>
       <tr><td>912°C</td><td>γ-Fe → α-Fe，固态转变</td><td>体心立方 BCC</td></tr>
       </tbody></table></div>
       <p>室温下纯铁为 α-Fe。温度从高到低时，三个固态区间顺序是 <strong>BCC → FCC → BCC</strong>。钢的热处理利用了铁在不同温度下的结构变化，之后看铁碳相图时会继续用到这组相名。</p>
+      <div class="note-figures"><figure class="note-figure"><h4>纯铁冷却与同素异构转变</h4>
+        <svg viewBox="0 0 480 255" role="img" aria-label="纯铁冷却与同素异构转变" xmlns="http://www.w3.org/2000/svg">
+          <path class="axis" d="M58 28V217H451 M53 36l5 -8 5 8 M443 212l8 5 -8 5"/>
+          <text class="unit" x="18" y="21" text-anchor="start">温度 / °C</text>
+          <text class="unit" x="442" y="244" text-anchor="end">冷却时间 t</text>
+          <path class="curve" d="M89 33L142 62H187L237 111H280L326 169H370L423 207"/>
+          <line class="guide" x1="58" y1="62" x2="143" y2="62"/>
+          <line class="guide" x1="58" y1="111" x2="237" y2="111"/>
+          <line class="guide" x1="58" y1="169" x2="326" y2="169"/>
+          <text class="" x="63" y="57" text-anchor="start">1538</text>
+          <text class="" x="63" y="106" text-anchor="start">1394</text>
+          <text class="" x="63" y="164" text-anchor="start">912</text>
+          <text class="unit" x="99" y="26" text-anchor="start">液态</text>
+          <text class="" x="189" y="71" text-anchor="start">δ-Fe · BCC</text>
+          <text class="" x="278" y="118" text-anchor="start">γ-Fe · FCC</text>
+          <text class="" x="374" y="172" text-anchor="start">α-Fe</text>
+          <text class="unit" x="377" y="192" text-anchor="start">BCC</text>
+          </svg><figcaption>1538°C 时凝固。1394°C 与 912°C 附近的转变发生在固态。冷却时间轴仅示意先后。</figcaption></figure>
+      </div>
     </article>
   </section>
 </main>
