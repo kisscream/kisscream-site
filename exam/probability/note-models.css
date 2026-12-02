@@ -9,3 +9,12 @@
 .pm-source{font-size:13px;color:#4c675b;margin-bottom:0}
 
 .handwritten{background:#fff9eb;border-color:#ead7ab;margin-bottom:18px}.handwritten h4{margin:.4rem 0}.handwritten h5{margin:14px 0 4px;font-size:1rem}.model-host{margin-top:9px}.note-model summary{min-height:36px;padding-top:5px}
+
+.handwritten-inline{border-left:3px solid #b58336;background:#fff9eb;border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 15px}
+.handwritten-inline h4{margin:0 0 3px;font-size:16px;color:#744a1e}
+.handwritten-inline p:last-child{margin-bottom:0}
+.course-sources{margin-top:22px}
+.lecture-slide{margin:12px 0 16px}
+.lecture-slide img{width:100%;max-width:740px;border:1px solid #d5e3db;border-radius:8px;display:block}
+.lecture-slide figcaption{margin-top:5px;font-size:14px}
+.lecture-slide figcaption a{margin-inline-start:8px}
