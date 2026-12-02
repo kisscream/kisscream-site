@@ -1,0 +1,11 @@
+.probability-model{background:#f7fbf8;border:1px solid #cbded4;border-radius:12px;padding:16px;color:#233d34}
+.probability-model h4{font-size:21px;margin:0 0 8px;color:#126350}
+.probability-model canvas{display:block;max-width:100%;height:auto;background:white;border-radius:9px;margin:12px 0}
+.pm-controls{display:flex;gap:9px 16px;flex-wrap:wrap;align-items:center}
+.pm-controls label{display:grid;grid-template-columns:auto minmax(70px,115px) 46px;gap:6px;align-items:center;font-size:14px}
+.pm-controls input{width:100%;accent-color:#126350}
+.pm-controls output{font-variant-numeric:tabular-nums}
+.pm-readout{font-weight:600}
+.pm-source{font-size:13px;color:#4c675b;margin-bottom:0}
+
+.handwritten{background:#fff9eb;border-color:#ead7ab;margin-bottom:18px}.handwritten h4{margin:.4rem 0}.handwritten h5{margin:14px 0 4px;font-size:1rem}.model-host{margin-top:9px}.note-model summary{min-height:36px;padding-top:5px}
