@@ -125,3 +125,73 @@ figcaption small { color: #60736a; }
 
 .tabs { display: flex; gap: .3rem; }
 .tabs a:not([aria-current]) { background: #173e34; color: #f1f6f0; }
+
+.course-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+}
+.reading-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .35rem .65rem;
+  min-height: 2.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-size: .84rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.reading-mode[hidden] { display: none; }
+.reading-mode:hover { border-color: var(--green); }
+.reading-mode:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.reading-mode-indicator {
+  position: relative;
+  width: 1.95rem;
+  height: 1.1rem;
+  border: 1px solid #61756a;
+  border-radius: 1rem;
+  background: var(--mint);
+}
+.reading-mode-indicator::before {
+  content: "";
+  position: absolute;
+  inset: .14rem auto .14rem .15rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #425b4e;
+}
+.reading-mode[aria-pressed="true"] { border-color: var(--green); }
+.reading-mode[aria-pressed="true"] .reading-mode-indicator { background: var(--green); }
+.reading-mode[aria-pressed="true"] .reading-mode-indicator::before {
+  inset-inline: auto .15rem;
+  background: var(--sheet);
+}
+:root[data-reading-mode="eye"] {
+  --paper: #d8dfca;
+  --sheet: #e8eddb;
+  --ink: #23352a;
+  --muted: #4b5c4e;
+  --line: #a9b59b;
+  --green: #245443;
+  --mint: #d4e1cb;
+  --red: #783e2c;
+}
+[data-reading-mode="eye"] .hero { background: #325747; color: #eef1e1; }
+[data-reading-mode="eye"] .hero p,
+[data-reading-mode="eye"] .tabs a:not([aria-current]) { color: #e4eedc; }
+[data-reading-mode="eye"] .tabs a[aria-current] { color: var(--green); }
+[data-reading-mode="eye"] .contents { background: #dfe7d2; border-color: var(--line); }
+[data-reading-mode="eye"] .chapter,
+[data-reading-mode="eye"] figure,
+[data-reading-mode="eye"] figcaption { border-color: var(--line); }
+[data-reading-mode="eye"] :is(.problem-card, .answer, .equation, .given-equation) { background: #dee8d4; }
+[data-reading-mode="eye"] :is(.contents a:hover, .contents a[aria-current], .problem-card:hover, figure a:hover) { background: #cdddc3; }
+[data-reading-mode="eye"] :is(.priority, .caveat-badge, .takeaway) { background: #eee1ca; }
+[data-reading-mode="eye"] figure img { filter: sepia(.13) brightness(.91); }
