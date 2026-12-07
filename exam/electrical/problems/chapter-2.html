@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 2 章原题 · 电路的分析方法 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a aria-current="page" href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 2 章 电路的分析方法</h2><p>30 道原题</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-2-1">2.1</a></li><li><a href="#q-2-2">2.2</a></li><li><a href="#q-2-3">2.3</a></li><li><a href="#q-2-4">2.4</a></li><li><a href="#q-2-5">2.5</a></li><li><a href="#q-2-6">2.6</a></li><li><a href="#q-2-7">2.7</a></li><li><a href="#q-2-8">2.8</a></li><li><a href="#q-2-9">2.9</a></li><li><a href="#q-2-10">2.10</a></li><li><a href="#q-2-11">2.11</a></li><li><a href="#q-2-12">2.12</a></li><li><a href="#q-2-13">2.13</a></li><li><a href="#q-2-14">2.14</a></li><li><a href="#q-2-15">2.15</a></li><li><a href="#q-2-16">2.16</a></li><li><a href="#q-2-17">2.17</a></li><li><a href="#q-2-18">2.18</a></li><li><a href="#q-2-19">2.19</a></li><li><a href="#q-2-20">2.20</a></li><li><a href="#q-2-21">2.21</a></li><li><a href="#q-2-22">2.22</a></li><li><a href="#q-2-23">2.23</a></li><li><a href="#q-2-24">2.24</a></li><li><a href="#q-2-25">2.25</a></li><li><a href="#q-2-26">2.26</a></li><li><a href="#q-2-27">2.27</a></li><li><a href="#q-2-28">2.28</a></li><li><a href="#q-2-29">2.29</a></li><li><a href="#q-2-30">2.30</a></li></ul>
+<article class="problem" id="q-2-1">
+<h3><span class="problem-number">2.1</span> 逐层化简等效电阻</h3>
+<p class="original-stem">求图中各电路的等效电阻 Rab 值。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-1-1.svg" aria-label="2.1 题图 · PDF 第 6 页，打开大图"><img src="./diagrams/2-1-1.svg" width="603" height="535" alt="2.1 题图 · PDF 第 6 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 6 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 6 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>（a）30 Ω 和 6 Ω 同端，先并成 5 Ω，与前后电阻串联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>a</mi></msub><mo>=</mo><mn>6</mn><mo>+</mo><mo stretchy="false">(</mo><mn>30</mn><mo>∥</mo><mn>6</mn><mo stretchy="false">)</mo><mo>+</mo><mn>12</mn><mo>=</mo><mn>23</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_a=6+(30\parallel6)+12=23\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>（b）菱形两条路径各串联，再并联；外侧 6 Ω 最后相加。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>b</mi></msub><mo>=</mo><mn>6</mn><mo>+</mo><mo stretchy="false">[</mo><mo stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo stretchy="false">)</mo><mo>∥</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>=</mo><mn>8</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_b=6+[(2+4)\parallel(1+2)]=8\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>（c）梯形从右往左。最右 1+1=2 Ω 与竖直 2 Ω 并成 1 Ω；上一级完全同形，重复得到 1 Ω，最后再加入口的 1 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>c</mi></msub><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_c=2\,\Omega</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-2">
+<h3><span class="problem-number">2.2</span> 桥式网络的开关两态</h3>
+<p class="original-stem">图示电路中 R₁=R₂=R₃=R₄=300 Ω，R₅=600 Ω。求 S 断开、闭合时 a、b 两点之间的等效电阻。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-2-1.svg" aria-label="2.2 题图 · PDF 第 7 页，打开大图"><img src="./diagrams/2-2-1.svg" width="291" height="261" alt="2.2 题图 · PDF 第 7 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 7 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 6–7 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>S 断开时，按各交叉线的节点关系读出两条 600 Ω 串联支路，再连同 R₅ 并联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">f</mi><mi mathvariant="normal">f</mi></mrow></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub><mo stretchy="false">)</mo><mo>∥</mo><mo stretchy="false">(</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>4</mn></msub><mo stretchy="false">)</mo><mo>∥</mo><msub><mi>R</mi><mn>5</mn></msub><mo>=</mo><mn>200</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{off}}=(R_1+R_3)\parallel(R_2+R_4)\parallel R_5=200\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>S 闭合后右侧两节点短接，两组 300 Ω 电阻各并成 150 Ω，合起来是 300 Ω，再与 600 Ω 并联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>=</mo><mo stretchy="false">[</mo><mo stretchy="false">(</mo><msub><mi>R</mi><mn>1</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">(</mo><msub><mi>R</mi><mn>3</mn></msub><mo>∥</mo><msub><mi>R</mi><mn>4</mn></msub><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>∥</mo><msub><mi>R</mi><mn>5</mn></msub><mo>=</mo><mn>200</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{on}}=[(R_1\parallel R_2)+(R_3\parallel R_4)]\parallel R_5=200\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>同一结果也可由对称性说明，开关两端原本等电位。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-3">
+<h3><span class="problem-number">2.3</span> 多级分流和电流源端电压</h3>
+<p class="original-stem">求图示电路中各支路电流，并计算理想电流源的电压 U1。已知 I1=3A，R2=12Ω，R3=8Ω， R4=12Ω，R5=6Ω。电流和电压的参考方向如图中所示。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-3-1.svg" aria-label="2.3 题图 · PDF 第 7 页，打开大图"><img src="./diagrams/2-3-1.svg" width="469" height="215" alt="2.3 题图 · PDF 第 7 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 7 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 7 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>右侧 R₄∥R₅=4 Ω，与 R₃=8 Ω 串成 12 Ω；它和左侧 R₂=12 Ω 平分 3 A。由于源箭头向下，回流方向与电阻参考箭头相反。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mo>−</mo><mn>1.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_2=I_3=-1.5\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>右侧公共电压为 −1.5×4=−6 V，再按各电阻求支路电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>4</mn></msub><mo>=</mo><mfrac><mrow><mo>−</mo><mn>6</mn></mrow><mn>12</mn></mfrac><mo>=</mo><mo>−</mo><mn>0.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_4=\frac{-6}{12}=-0.5\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>5</mn></msub><mo>=</mo><mfrac><mrow><mo>−</mo><mn>6</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mo>−</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_5=\frac{-6}{6}=-1\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mn>12</mn><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>18</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_1=12I_2=-18\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-4">
+<h3><span class="problem-number">2.4</span> 用大电阻支路做近似</h3>
+<p class="original-stem">在图示电路中，估算电阻 Rab 的值，估算各支路电流。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-4-1.svg" aria-label="2.4 题图 · PDF 第 7 页，打开大图"><img src="./diagrams/2-4-1.svg" width="475" height="222" alt="2.4 题图 · PDF 第 7 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 7 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 7 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>1 Ω 与 50 Ω 并后的值约为 1 Ω，加上 9 Ω 约为 10 Ω；这一支路远小于 250 Ω，后者可暂略。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>≈</mo><mn>90</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>100</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{ab}\approx90+9+1=100\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>≈</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_1\approx0.1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>I₃、I₄ 与 0.1 A 同量级。节点 A 侧内部约 1 V，末端节点约 0.1 V。用这两个电压估两条细支路。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>≈</mo><mfrac><mn>1</mn><mn>250</mn></mfrac><mo>=</mo><mn>4</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_2\approx\frac1{250}=4\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>5</mn></msub><mo>≈</mo><mfrac><mn>0.1</mn><mn>50</mn></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_5\approx\frac{0.1}{50}=2\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+<li><p>若不近似，Rₐᵦ=90+[250∥(9+1∥50)]≈99.60 Ω。用节点电压回代会得到略小的 I₃、I₄。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-5">
+<h3><span class="problem-number">2.5</span> 空载电位器分压范围</h3>
+<p class="original-stem">图示为由电位器组成的分压电路，电位器电阻 Rₚ=270 Ω，两边串联电阻 R₁=350 Ω、R₂=550 Ω。输入电压 U₁=12 V，求输出电压 U₂ 的变化范围。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-5-1.svg" aria-label="2.5 题图 · PDF 第 8 页，打开大图"><img src="./diagrams/2-5-1.svg" width="205" height="248" alt="2.5 题图 · PDF 第 8 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 8 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 8 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>输出端未接负载，输入回路电流不随滑片改变，串联总电阻 1170 Ω。令滑片以下的电位器部分为 x，范围 0～270 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><mn>12</mn><mfrac><mrow><mn>550</mn><mo>+</mo><mi>x</mi></mrow><mn>1170</mn></mfrac></mrow><annotation encoding="application/x-tex">U_2=12\frac{550+x}{1170}</annotation></semantics></math></span></div></div></li>
+<li><p>单调随 x 增大，代两端点。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>min</mi><mo>⁡</mo></msub><mo>≈</mo><mn>5.64</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\min}\approx5.64\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>max</mi><mo>⁡</mo></msub><mo>≈</mo><mn>8.41</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\max}\approx8.41\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-6">
+<h3><span class="problem-number">2.6</span> 识别短接和反向电流</h3>
+<p class="original-stem">求图示电路的电流 I 和电压 U。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-6-1.svg" aria-label="2.6 题图 · PDF 第 8 页，打开大图"><img src="./diagrams/2-6-1.svg" width="356" height="249" alt="2.6 题图 · PDF 第 8 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 8 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 8 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>两个 10 Ω 电阻的各自两端被理想导线短接。剩余 5+1 Ω 与 6 Ω 并联，连同 27 Ω 得 30 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mtext>总</mtext></msub><mo>=</mo><mfrac><mn>30</mn><mrow><mn>27</mn><mo>+</mo><mo stretchy="false">(</mo><mn>6</mn><mo>∥</mo><mn>6</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{\mathrm{总}}=\frac{30}{27+(6\parallel6)}=1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>两条 6 Ω 支路平分，图中 I 的参考方向逆于流入 1 Ω 的电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mo>−</mo><mn>0.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=-0.5\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mn>0.5</mn><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>0.5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U=0.5(1)=0.5\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-7">
+<h3><span class="problem-number">2.7</span> 两次电流分配</h3>
+<p class="original-stem">在图示电路中，已知 E=6V，R1=6Ω，R2=3Ω，R3=4Ω，R4=3Ω，R5=1Ω，试求 I3 和 I4。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-7-1.svg" aria-label="2.7 题图 · PDF 第 8 页，打开大图"><img src="./diagrams/2-7-1.svg" width="321" height="214" alt="2.7 题图 · PDF 第 8 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 8 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-1">串并联与 Y–Δ 等效</a><span>题源 PDF 第 8–9 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>R₁∥R₄=6∥3=2 Ω，串 R₃ 后为 6 Ω，和 R₂ 并成 2 Ω，再串 R₅。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mtext>总</mtext></msub><mo>=</mo><mfrac><mn>6</mn><mrow><mn>1</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{\mathrm{总}}=\frac6{1+2}=2\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>2</mn><mfrac><mn>3</mn><mrow><mn>3</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_3=2\frac3{3+6}=\frac23\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>I₃ 到 R₁、R₄ 节点时再次分流，R₄ 上实际方向与图中参考反向。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>4</mn></msub><mo>=</mo><mo>−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mfrac><mn>6</mn><mrow><mn>6</mn><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mn>4</mn><mn>9</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_4=-\frac23\frac6{6+3}=-\frac49\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-8">
+<h3><span class="problem-number">2.8</span> 两个理想电压源的功率</h3>
+<p class="original-stem">求图示电路中通过电压源的电流 I1、I2 及其功率，并说明是起电源作用还是起负载作用。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-8-1.svg" aria-label="2.8 题图 · PDF 第 9 页，打开大图"><img src="./diagrams/2-8-1.svg" width="646" height="267" alt="2.8 题图 · PDF 第 9 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 9 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-1-2">参考方向、欧姆定律与功率</a><span>题源 PDF 第 9 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>40 V 与 10 V 的顶节点已被理想电压源固定。5 Ω 电阻上压差为 30 V，2 Ω 分流为 5 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>40</mn><mo>−</mo><mn>10</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mn>6</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_1=\frac{40-10}{5}=6\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>6</mn><mo>−</mo><mfrac><mn>10</mn><mn>2</mn></mfrac><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_2=6-\frac{10}{2}=1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>40 V 元件电流由负流向正，发出 240 W；10 V 元件电流进入正端，吸收 10 W。电阻消耗 180+50=230 W，恰好平衡。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-9">
+<h3><span class="problem-number">2.9</span> 两个理想电流源的功率</h3>
+<p class="original-stem">求图示电路中电流源两端的电压 U1、U2 及其功率，并说明是起电源作用还是起负载作用。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-9-1.svg" aria-label="2.9 题图 · PDF 第 9 页，打开大图"><img src="./diagrams/2-9-1.svg" width="661" height="235" alt="2.9 题图 · PDF 第 9 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 9 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-1-2">参考方向、欧姆定律与功率</a><span>题源 PDF 第 9 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>10 Ω 支路向右为 2 A。左节点的 1 A 不足以供给该支路，20 Ω 电阻还须向上补 1 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>2</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_3=2-1=1\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mn>20</mn><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>20</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_1=20I_3=20\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><mn>20</mn><msub><mi>I</mi><mn>3</mn></msub><mo>+</mo><mn>10</mn><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mn>40</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_2=20I_3+10(2)=40\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>按实际电流是否流进标出的正端，1 A 源吸收 20 W，2 A 源发出 80 W。电阻消耗 20+40=60 W。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-10">
+<h3><span class="problem-number">2.10</span> 多源变换后求 2 Ω 电流</h3>
+<p class="original-stem">试用电压源与电流源等效变换的方法，计算图中 2 Ω 电阻中的电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-10-1.svg" aria-label="2.10 题图 · PDF 第 9 页，打开大图"><img src="./diagrams/2-10-1.svg" width="535" height="285" alt="2.10 题图 · PDF 第 9 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 9 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-2">电源的等效变换</a><span>题源 PDF 第 9–10 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>左侧 6 V 串 3 Ω 化成向上 2 A 并 3 Ω，18 V 串 6 Ω 化成向下 3 A 并 6 Ω。合成向下 1 A 并 2 Ω。</p></li>
+<li><p>右侧 4 A 并 1 Ω 化为正端向右的 4 V 串 1 Ω。左侧再化为正端朝下的 2 V 串 2 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mtext>净</mtext></msub><mo>=</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">E_{\mathrm{净}}=4-2=2\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mtext>总</mtext></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{总}}=2+1+1+2=6\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>负载参考电流向下。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>2</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac26=\frac13\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-10-2.svg" aria-label="2.10 电源变换过程 · PDF 第 10 页，打开大图"><img src="./diagrams/2-10-2.svg" width="503" height="716" alt="2.10 电源变换过程 · PDF 第 10 页" loading="lazy" decoding="async"></a><figcaption><strong>电源变换过程 · PDF 第 10 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-2-11">
+<h3><span class="problem-number">2.11</span> 左右有源支路折到端口</h3>
+<p class="original-stem">电路如图所示，用电源等效变换法计算电压 U。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-11-1.svg" aria-label="2.11 题图 · PDF 第 10 页，打开大图"><img src="./diagrams/2-11-1.svg" width="445" height="281" alt="2.11 题图 · PDF 第 10 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 10 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-2">电源的等效变换</a><span>题源 PDF 第 10–11 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>左侧 6 A 并 2 Ω 变为 12 V 串 2 Ω。它再与 2 V 源反向串联、与 8 Ω 串联，得到正向 10 V 串 10 Ω。</p></li>
+<li><p>右侧 2 A 并 5 Ω 化成 10 V、5 Ω。与下方 5 V 和 5 Ω 串联后，在中间端口呈反向 5 V 串 10 Ω。两侧并联可先化为诺顿，净 0.5 A，内阻 10∥10=5 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">q</mi></mrow></msub><mo>=</mo><mn>0.5</mn><mo stretchy="false">(</mo><mn>5</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2.5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">E_{\mathrm{eq}}=0.5(5)=2.5\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mn>2.5</mn><mfrac><mn>20</mn><mrow><mn>5</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U=2.5\frac{20}{5+20}=2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+<div class="diagram-grid">
+<figure><a class="problem-image" href="./diagrams/2-11-2.svg" aria-label="2.11 第一次等效 · PDF 第 10 页，打开大图"><img src="./diagrams/2-11-2.svg" width="403" height="240" alt="2.11 第一次等效 · PDF 第 10 页" loading="lazy" decoding="async"></a><figcaption><strong>第一次等效 · PDF 第 10 页</strong></figcaption></figure>
+<figure><a class="problem-image" href="./diagrams/2-11-3.svg" aria-label="2.11 后续等效 · PDF 第 11 页，打开大图"><img src="./diagrams/2-11-3.svg" width="366" height="838" alt="2.11 后续等效 · PDF 第 11 页" loading="lazy" decoding="async"></a><figcaption><strong>后续等效 · PDF 第 11 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-2-12">
+<h3><span class="problem-number">2.12</span> 变换后返回原电路求功率</h3>
+<p class="original-stem">电路如图所示，试计算 I、I1、US，并判断 20V 的理想电压源和 5A 的理想电流源是电源还是负载。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-12-1.svg" aria-label="2.12 题图 · PDF 第 11 页，打开大图"><img src="./diagrams/2-12-1.svg" width="313" height="276" alt="2.12 题图 · PDF 第 11 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 11 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-2">电源的等效变换</a><span>题源 PDF 第 11–12 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>20 V 源所并的 10 Ω 不改变外端电压。另一 10 Ω 与 5 A 源串联，不影响该支路电流。化简后 5 A 与 2 Ω 等效为反向 10 V 串 2 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mn>20</mn><mo>−</mo><mn>10</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>8</mn></mrow></mfrac><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{20-10}{2+8}=1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>返回原图，20 V 源还向其并联的 10 Ω 提供 2 A。沿题图右侧回路绕行得到电流源端电压。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>20</mn><mn>10</mn></mfrac><mo>=</mo><mn>3</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_1=1+\frac{20}{10}=3\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>S</mi></msub><mo>=</mo><mo>−</mo><mn>5</mn><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>−</mo><mn>2</mn><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>+</mo><mn>1</mn><mo stretchy="false">(</mo><mn>8</mn><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>62</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_S=-5(10)-2(10)+1(8)=-62\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>按题图参考方向，两个源都供能，分别为 60 W 和 310 W。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-12-2.svg" aria-label="2.12 两步等效 · PDF 第 12 页，打开大图"><img src="./diagrams/2-12-2.svg" width="653" height="281" alt="2.12 两步等效 · PDF 第 12 页" loading="lazy" decoding="async"></a><figcaption><strong>两步等效 · PDF 第 12 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-2-13">
+<h3><span class="problem-number">2.13</span> 理想源串并联与负载等效</h3>
+<p class="original-stem">电路如图所示，试用电源等效变换法计算电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-13-1.svg" aria-label="2.13 题图 · PDF 第 12 页，打开大图"><img src="./diagrams/2-13-1.svg" width="458" height="264" alt="2.13 题图 · PDF 第 12 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 12 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-2">电源的等效变换</a><span>题源 PDF 第 12 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>左边 4 Ω 与理想 4 A 源串联，外特性仍由 4 A 源决定。16 V 源并联的 8 Ω 也不改变该支路的端电压。</p></li>
+<li><p>16 V 串 4 Ω 化成向上 4 A 并 4 Ω，与左侧 4 A 并 4 Ω 同向合成。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>N</mi></msub><mo>=</mo><mn>8</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_N=8\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><mn>4</mn><mo>∥</mo><mn>4</mn><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_N=4\parallel4=2\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mn>16</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">E_{\mathrm{Th}}=16\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>接回 8 Ω 负载。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>16</mn><mrow><mn>2</mn><mo>+</mo><mn>8</mn></mrow></mfrac><mo>=</mo><mn>1.6</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{16}{2+8}=1.6\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-13-2.svg" aria-label="2.13 等效变换过程 · PDF 第 12 页，打开大图"><img src="./diagrams/2-13-2.svg" width="709" height="580" alt="2.13 等效变换过程 · PDF 第 12 页" loading="lazy" decoding="async"></a><figcaption><strong>等效变换过程 · PDF 第 12 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-2-14">
+<h3><span class="problem-number">2.14</span> 两条 KCL 与一条 KVL</h3>
+<p class="original-stem">电路如图所示，求支路电流 I1、I2、I3 和电压 U1、U2。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-14-1.svg" aria-label="2.14 题图 · PDF 第 13 页，打开大图"><img src="./diagrams/2-14-1.svg" width="435" height="192" alt="2.14 题图 · PDF 第 13 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 13 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-3">支路电流法与节点电压法</a><span>题源 PDF 第 12–13 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>按图取各支路有符号电流。两个节点列电流约束，穿过 6 V 电源的回路列电压约束。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">I_1+I_2=1</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>+</mo><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">I_2+I_3=0.5</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>−</mo><mn>6</mn><mo>+</mo><mn>4</mn><msub><mi>I</mi><mn>3</mn></msub><mo>−</mo><mn>3</mn><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">I_1-6+4I_3-3I_2=0</annotation></semantics></math></span></div></div></li>
+<li><p>将前两式代入第三式，再用欧姆定律算源端电压。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>I</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>I</mi><mn>2</mn></msub><mo separator="true">,</mo><msub><mi>I</mi><mn>3</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true">(</mo><mfrac><mn>11</mn><mn>8</mn></mfrac><mo separator="true">,</mo><mo>−</mo><mfrac><mn>3</mn><mn>8</mn></mfrac><mo separator="true">,</mo><mfrac><mn>7</mn><mn>8</mn></mfrac><mo fence="true">)</mo></mrow><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">(I_1,I_2,I_3)=\left(\frac{11}8,-\frac38,\frac78\right)\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>11</mn><mn>8</mn></mfrac><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_1=\frac{11}8\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>2</mn></msub><mo>=</mo><msub><mi>U</mi><mn>1</mn></msub><mo>−</mo><mn>3</mn><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mfrac><mn>5</mn><mn>2</mn></mfrac><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_2=U_1-3I_2=\frac52\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-15">
+<h3><span class="problem-number">2.15</span> 用两种方法解同一电路</h3>
+<p class="original-stem">电路如图所示，试分别用支路电流法和结点电压法计算各支路电流。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-15-1.svg" aria-label="2.15 题图 · PDF 第 13 页，打开大图"><img src="./diagrams/2-15-1.svg" width="450" height="199" alt="2.15 题图 · PDF 第 13 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 13 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-3">支路电流法与节点电压法</a><span>题源 PDF 第 13 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>支路法分别列上节点 KCL、左右电源回路 KVL 和右源到负载回路 KVL。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><mo>+</mo><mn>10</mn><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">I_1+I_2+10=I</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0.8</mn><msub><mi>I</mi><mn>1</mn></msub><mo>−</mo><mn>120</mn><mo>+</mo><mn>116</mn><mo>−</mo><mn>0.4</mn><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0.8I_1-120+116-0.4I_2=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0.4</mn><msub><mi>I</mi><mn>2</mn></msub><mo>−</mo><mn>116</mn><mo>+</mo><mn>4</mn><mi>I</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0.4I_2-116+4I=0</annotation></semantics></math></span></div></div></li>
+<li><p>节点法用两个已知源电位写注入分子，第三电阻只进分母。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mi mathvariant="normal">/</mi><mn>0.8</mn><mo>+</mo><mn>116</mn><mi mathvariant="normal">/</mi><mn>0.4</mn><mo>+</mo><mn>10</mn></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>0.8</mn><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>0.4</mn><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>4</mn></mrow></mfrac><mo>=</mo><mn>112.5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{ab}=\frac{120/0.8+116/0.4+10}{1/0.8+1/0.4+1/4}=112.5\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>两种方法均得到同一组有符号电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mo>−</mo><mn>112.5</mn></mrow><mn>0.8</mn></mfrac><mo>=</mo><mn>9.375</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_1=\frac{120-112.5}{0.8}=9.375\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>8.75</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_2=8.75\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>112.5</mn><mn>4</mn></mfrac><mo>=</mo><mn>28.125</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{112.5}{4}=28.125\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 节点电压末尾写成 A，应该是 V。</p>
+</div></details>
+</article>
+<article class="problem" id="q-2-16">
+<h3><span class="problem-number">2.16</span> 三个已知电位的节点电压</h3>
+<p class="original-stem">电路如图所示，用结点电压法计算 A 点的电位及各支路电流。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-16-1.svg" aria-label="2.16 题图 · PDF 第 14 页，打开大图"><img src="./diagrams/2-16-1.svg" width="382" height="184" alt="2.16 题图 · PDF 第 14 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 14 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-3">支路电流法与节点电压法</a><span>题源 PDF 第 13–14 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>向外走三条支路的电流和为零。这里电阻用 kΩ，电流自然以 mA 计。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>−</mo><mn>15</mn></mrow><mn>1</mn></mfrac><mo>+</mo><mfrac><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>−</mo><mo stretchy="false">(</mo><mo>−</mo><mn>12</mn><mo stretchy="false">)</mo></mrow><mn>1</mn></mfrac><mo>+</mo><mfrac><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>−</mo><mn>0</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>0</mn><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mn>1.2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">\frac{V_A-15}1+\frac{V_A-(-12)}1+\frac{V_A-0}2=0\ \Rightarrow\ V_A=1.2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>按各箭头分别做电位差。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>15</mn><mo>−</mo><mn>1.2</mn><mo>=</mo><mn>13.8</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_1=15-1.2=13.8\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mn>1.2</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>13.2</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_2=1.2+12=13.2\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>3</mn></msub><mo>=</mo><mfrac><mn>1.2</mn><mn>2</mn></mfrac><mo>=</mo><mn>0.6</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_3=\frac{1.2}2=0.6\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-17">
+<h3><span class="problem-number">2.17</span> 电流源支路功率</h3>
+<p class="original-stem">电路如图所示，试用结点电压法求电压 U，并计算理想电流源的功率。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-17-1.svg" aria-label="2.17 题图 · PDF 第 14 页，打开大图"><img src="./diagrams/2-17-1.svg" width="458" height="265" alt="2.17 题图 · PDF 第 14 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 14 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-3">支路电流法与节点电压法</a><span>题源 PDF 第 14 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>看公共节点 U。16 V 源跨接的并联电阻不改变该源端压；电流源串联电阻不计入电阻支路导纳和。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mi>U</mi><mn>4</mn></mfrac><mo>+</mo><mfrac><mi>U</mi><mn>8</mn></mfrac><mo>+</mo><mfrac><mrow><mi>U</mi><mo>−</mo><mn>16</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mn>4</mn><mtext> </mtext><mo>⇒</mo><mtext> </mtext><mi>U</mi><mo>=</mo><mn>12.8</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">\frac U4+\frac U8+\frac{U-16}4=4\ \Rightarrow\ U=12.8\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>电流源的上端在 U 上再升 4×4 V；4 A 从负端进入源。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>S</mi></msub><mo>=</mo><mi>U</mi><mo>+</mo><mn>4</mn><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo><mo>=</mo><mn>28.8</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_S=U+4(4)=28.8\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mtext>发</mtext></msub><mo>=</mo><mn>28.8</mn><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo><mo>=</mo><mn>115.2</mn><mtext> </mtext><mi mathvariant="normal">W</mi></mrow><annotation encoding="application/x-tex">P_{\text{发}}=28.8(4)=115.2\,\mathrm W</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-18">
+<h3><span class="problem-number">2.18</span> 两个独立源分开计算</h3>
+<p class="original-stem">图示电路中 E=6 V，Iₛ=0.3 A，R₁=60 Ω，R₂=40 Ω，R₃=30 Ω，R₄=20 Ω。用叠加定理求图示电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-18-1.svg" aria-label="2.18 题图 · PDF 第 15 页，打开大图"><img src="./diagrams/2-18-1.svg" width="220" height="263" alt="2.18 题图 · PDF 第 15 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 15 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-4">叠加定理</a><span>题源 PDF 第 14–15 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>只保留电流源，电压源短路。R₂、R₄ 在相关分流处并联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>I</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>=</mo><mfrac><mn>20</mn><mrow><mn>40</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>0.3</mn><mo stretchy="false">)</mo><mo>=</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I&#x27;=\frac{20}{40+20}(0.3)=0.1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>只保留电压源，电流源开路。上、下两组并联等效为 24 Ω 和 12 Ω，再求 R₂ 上的分流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>I</mi><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msup><mo>=</mo><mfrac><mn>6</mn><mrow><mn>24</mn><mo>+</mo><mn>12</mn></mrow></mfrac><mfrac><mn>60</mn><mrow><mn>60</mn><mo>+</mo><mn>40</mn></mrow></mfrac><mo>=</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I&#x27;&#x27;=\frac6{24+12}\frac{60}{60+40}=0.1\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>两项与图示参考同向，相加得 I=0.2 A。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-19">
+<h3><span class="problem-number">2.19</span> 用总响应反推分响应</h3>
+<p class="original-stem">电路如图 (a)所示，E=12V，R1= R2=R3=R4，Uab=10V。若将理想电压源除去后[图(b)]， 试问这时 Uab 等于多少？</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-19-1.svg" aria-label="2.19 题图 · PDF 第 15 页，打开大图"><img src="./diagrams/2-19-1.svg" width="465" height="325" alt="2.19 题图 · PDF 第 15 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 15 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-4">叠加定理</a><span>题源 PDF 第 15 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>仅保留 12 V 电压源时，四个电阻串联且相等，R₃ 的分压等于电源四分之一。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mfrac><mn>12</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U&#x27;_{ab}=\frac{12}{4}=3\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>因原网络线性，两种独立激励的有符号电压可相加。把理想电压源置零后即只余另一分响应。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo>=</mo><mn>10</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>7</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U&#x27;&#x27;_{ab}=10-3=7\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-20">
+<h3><span class="problem-number">2.20</span> 非线性网络为何不能叠加</h3>
+<p class="original-stem">图示网络 A 的伏安关系为 U=2I³。分别求（1）2 A 电流源单独作用时的电压；（2）3 A 电流源单独作用时的电压；（3）两个电源同时作用时的电压；（4）判断叠加定理能否用于本题并说明理由。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-20-1.svg" aria-label="2.20 题图 · PDF 第 15 页，打开大图"><img src="./diagrams/2-20-1.svg" width="371" height="169" alt="2.20 题图 · PDF 第 15 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 15 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-6">受控源与非线性电阻</a><span>题源 PDF 第 15–16 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>题图关系是 U=2I³，上标 3 属于电流。按同向两电流源注入算 I。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo stretchy="false">(</mo><msup><mn>2</mn><mn>3</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mn>16</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U(2)=2(2^3)=16\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo stretchy="false">(</mo><mn>3</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo stretchy="false">(</mo><msup><mn>3</mn><mn>3</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mn>54</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U(3)=2(3^3)=54\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo stretchy="false">(</mo><mn>5</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo stretchy="false">(</mo><msup><mn>5</mn><mn>3</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mn>250</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U(5)=2(5^3)=250\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>16+54=70 V，与 250 V 不等。叠加要求响应与激励之间线性，立方伏安特性破坏这一条件。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-21">
+<h3><span class="problem-number">2.21</span> 同一电路改用戴维宁</h3>
+<p class="original-stem">试用戴维宁定理计算图中的电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-21-1.svg" aria-label="2.21 题图 · PDF 第 16 页，打开大图"><img src="./diagrams/2-21-1.svg" width="535" height="285" alt="2.21 题图 · PDF 第 16 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 16 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 16 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>拆掉 2 Ω 负载。左边两个电压源之间的闭环电流为 (18+6)/(3+6)，叠加右侧 4 A 源在并联 1 Ω 上建立的 4 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>4</mn><mo>−</mo><mn>18</mn><mo>+</mo><mfrac><mrow><mn>18</mn><mo>+</mo><mn>6</mn></mrow><mrow><mn>3</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>6</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=4-18+\frac{18+6}{3+6}(6)=2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>除去独立源后，端口看入为两个串联的 1 Ω 和 3∥6=2 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=1+1+2=4\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>2</mn><mrow><mn>4</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac2{4+2}=\frac13\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-22">
+<h3><span class="problem-number">2.22</span> 负的开路电压与负载电流</h3>
+<p class="original-stem">试用戴维宁定理计算图中的电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-22-1.svg" aria-label="2.22 题图 · PDF 第 17 页，打开大图"><img src="./diagrams/2-22-1.svg" width="398" height="236" alt="2.22 题图 · PDF 第 17 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 17 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 16–17 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>拆的是载有 I 的那只 5 Ω。由端口一端走向另一端，根据两只电流源的支路电流列 KVL。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>10</mn><mo>−</mo><mn>1</mn><mo stretchy="false">(</mo><mn>5</mn><mo stretchy="false">)</mo><mo>−</mo><mn>1</mn><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=10-1(5)-1(10)=-5\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>电流源开路、电压源短路后，剩余 10 Ω 与 5 Ω 串联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mn>15</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=15\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mn>5</mn></mrow><mrow><mn>15</mn><mo>+</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mn>0.25</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{-5}{15+5}=-0.25\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>负号表示真实流向与图示箭头相反。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-23">
+<h3><span class="problem-number">2.23</span> 先判断支路断开，再做端口等效</h3>
+<p class="original-stem">在图示电路中，已知 E1=15V，E2=13V，E3=4V，R1= R2=R3=R4=1Ω，R5=10Ω。（1） 当开关 S 断开时，试求电阻 R5 上的电压 U5 和电流 I5； （2）当开关 S 闭合后，试用戴维宁定理计算 I5。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-23-1.svg" aria-label="2.23 题图 · PDF 第 17 页，打开大图"><img src="./diagrams/2-23-1.svg" width="431" height="247" alt="2.23 题图 · PDF 第 17 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 17 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 17 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>S 断开时 R₅ 无电流，因而 R₅ 的端电压为零。S 闭合时暂拆 R₅，分开求两端节点电位。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>13</mn><mo>+</mo><mfrac><mrow><mn>15</mn><mo>−</mo><mn>13</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>−</mo><mfrac><mn>4</mn><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>12</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=13+\frac{15-13}{1+1}(1)-\frac4{1+1}(1)=12\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>左右两侧分别看入都是 1∥1，端口两侧再串联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>∥</mo><mn>1</mn><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">(</mo><mn>1</mn><mo>∥</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=(1\parallel1)+(1\parallel1)=1\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>5</mn></msub><mo>=</mo><mfrac><mn>12</mn><mn>11</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_5=\frac{12}{11}\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-24">
+<h3><span class="problem-number">2.24</span> 戴维宁与诺顿交叉检查</h3>
+<p class="original-stem">用戴维宁定理和诺顿定理分别计算图示电路中的电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-24-1.svg" aria-label="2.24 题图 · PDF 第 18 页，打开大图"><img src="./diagrams/2-24-1.svg" width="236" height="280" alt="2.24 题图 · PDF 第 18 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 18 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 17–18 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>去掉 3 Ω 后，给定源使 2 Ω 上产生 4 V，它同向叠加 10 V。独立源置零后，端口看入只剩 2 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>14</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=14\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=2\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>14</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mn>2.8</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{14}{2+3}=2.8\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>短接端口，2 A 的电流和由 10 V 经 2 Ω 提供的 5 A 同向。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>N</mi></msub><mo>=</mo><mn>2</mn><mo>+</mo><mfrac><mn>10</mn><mn>2</mn></mfrac><mo>=</mo><mn>7</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_N=2+\frac{10}{2}=7\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mn>7</mn><mfrac><mn>2</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mn>2.8</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=7\frac2{2+3}=2.8\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-25">
+<h3><span class="problem-number">2.25</span> 两组负载测量反求等效源</h3>
+<p class="original-stem">在图示电路中，当 R=2Ω 时，U=6V，当 R=3Ω 时，U=7.2V，求 R=6Ω 时的电流 I。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-25-1.svg" aria-label="2.25 题图 · PDF 第 18 页，打开大图"><img src="./diagrams/2-25-1.svg" width="489" height="180" alt="2.25 题图 · PDF 第 18 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 18 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 18 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>先把两组端口电压换成电流。R=2 Ω 时 I=3 A；R=3 Ω 时 I=2.4 A。用 U=E−IR₀ 联立。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>6</mn><mo>=</mo><mi>E</mi><mo>−</mo><mn>3</mn><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">6=E-3R_0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>7.2</mn><mo>=</mo><mi>E</mi><mo>−</mo><mn>2.4</mn><msub><mi>R</mi><mn>0</mn></msub><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msub><mi>R</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi><mo separator="true">,</mo><mtext> </mtext><mi>E</mi><mo>=</mo><mn>12</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">7.2=E-2.4R_0\ \Rightarrow\ R_0=2\,\Omega,\ E=12\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>接 6 Ω 时两电阻串联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>12</mn><mrow><mn>2</mn><mo>+</mo><mn>6</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{12}{2+6}=1.5\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-26">
+<h3><span class="problem-number">2.26</span> 开关试验辨识未知二端网络</h3>
+<p class="original-stem">电路如图所示，若当 S 断开时电压 Uab=2.5V，当 S 闭合时 I=3A，求有源二端网络 N 的戴维宁等效电路。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-26-1.svg" aria-label="2.26 题图 · PDF 第 19 页，打开大图"><img src="./diagrams/2-26-1.svg" width="821" height="207" alt="2.26 题图 · PDF 第 19 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 19 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 18–19 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>左边 10 V 与两只 5 Ω 先化为 5 V 串 2.5 Ω。右边设为 E 串 R₀。断开开关时，节点 a 为 2.5 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mn>5</mn><mo>−</mo><mn>2.5</mn></mrow><mn>2.5</mn></mfrac><mo>+</mo><mfrac><mrow><mi>E</mi><mo>−</mo><mn>2.5</mn></mrow><msub><mi>R</mi><mn>0</mn></msub></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{5-2.5}{2.5}+\frac{E-2.5}{R_0}=0</annotation></semantics></math></span></div></div></li>
+<li><p>闭合时 a、b 同电位，两个等效源贡献短路电流，合计 3 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>5</mn><mn>2.5</mn></mfrac><mo>+</mo><mfrac><mi>E</mi><msub><mi>R</mi><mn>0</mn></msub></mfrac><mo>=</mo><mn>3</mn><mtext> </mtext><mo>⇒</mo><mtext> </mtext><mi>E</mi><mo>=</mo><mn>1.25</mn><mtext> </mtext><mi mathvariant="normal">V</mi><mo separator="true">,</mo><mtext> </mtext><msub><mi>R</mi><mn>0</mn></msub><mo>=</mo><mn>1.25</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">\frac5{2.5}+\frac E{R_0}=3\ \Rightarrow\ E=1.25\,\mathrm V,\ R_0=1.25\,\Omega</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-27">
+<h3><span class="problem-number">2.27</span> 反推支路电动势</h3>
+<p class="original-stem">电路如图所示，已知 E1=18V，E2=8V，R1=2Ω，R2=4Ω，R3=1Ω，I=2A，用戴维宁定理求 E3 的值。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-27-1.svg" aria-label="2.27 题图 · PDF 第 19 页，打开大图"><img src="./diagrams/2-27-1.svg" width="380" height="265" alt="2.27 题图 · PDF 第 19 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 19 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 19 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>拆 E₃ 所在支路，右边 R₂、R₃ 在 18 V 上分压，然后按 E₂ 极性求端口电位差。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>8</mn><mo>+</mo><mfrac><mn>4</mn><mrow><mn>4</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo stretchy="false">(</mo><mn>18</mn><mo stretchy="false">)</mo><mo>=</mo><mn>6.4</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=-8+\frac4{4+1}(18)=6.4\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>独立源置零后，端口只看到 R₂∥R₃，接回 E₃ 后电流为 2 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mn>4</mn><mo>∥</mo><mn>1</mn><mo>=</mo><mn>0.8</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=4\parallel1=0.8\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mn>3</mn></msub><mo>=</mo><mn>6.4</mn><mo>−</mo><mn>2</mn><mo stretchy="false">(</mo><mn>0.8</mn><mo stretchy="false">)</mo><mo>=</mo><mn>4.8</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">E_3=6.4-2(0.8)=4.8\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-28">
+<h3><span class="problem-number">2.28</span> 桥式端口负载的功率</h3>
+<p class="original-stem">电路如图所示，已知 RL=20Ω，求 RL 支路的电流 IL 及功率 PL。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-28-1.svg" aria-label="2.28 题图 · PDF 第 19 页，打开大图"><img src="./diagrams/2-28-1.svg" width="446" height="262" alt="2.28 题图 · PDF 第 19 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 19 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-5">戴维宁与诺顿定理</a><span>题源 PDF 第 19–20 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>取下 20 Ω 负载，每一边分别是三个电阻汇到本节点。节点方程给 a、b 开路电位。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>V</mi><mi>a</mi></msub><mo>=</mo><mfrac><mrow><mn>12</mn><mi mathvariant="normal">/</mi><mn>20</mn><mo>−</mo><mn>12</mn><mi mathvariant="normal">/</mi><mn>30</mn></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>20</mn><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>30</mn><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><mn>60</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">V_a=\frac{12/20-12/30}{1/20+1/30+1/60}=2\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>V</mi><mi>b</mi></msub><mo>=</mo><mo>−</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">V_b=-2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>电源置零后左右各为 20∥30∥60=10 Ω，通过公共参考点串联为 20 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mo>−</mo><mo stretchy="false">(</mo><mo>−</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><mrow><mn>20</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_L=\frac{2-(-2)}{20+20}=0.1\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mi>L</mi></msub><mo>=</mo><msubsup><mi>I</mi><mi>L</mi><mn>2</mn></msubsup><mo stretchy="false">(</mo><mn>20</mn><mo stretchy="false">)</mo><mo>=</mo><mn>0.2</mn><mtext> </mtext><mi mathvariant="normal">W</mi></mrow><annotation encoding="application/x-tex">P_L=I_L^2(20)=0.2\,\mathrm W</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-2-29">
+<h3><span class="problem-number">2.29</span> 含受控源的叠加</h3>
+<p class="original-stem">用叠加定理计算图所示电路中的电流 I1。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-29-1.svg" aria-label="2.29 题图 · PDF 第 20 页，打开大图"><img src="./diagrams/2-29-1.svg" width="367" height="191" alt="2.29 题图 · PDF 第 20 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 20 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-6">受控源与非线性电阻</a><span>题源 PDF 第 20 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>两次都保留受控源 2I₁，只置零另一独立源。电压源单独工作时电流源开路，2 Ω 和 1 Ω 串联。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><msubsup><mi>I</mi><mn>1</mn><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>+</mo><mn>2</mn><msubsup><mi>I</mi><mn>1</mn><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mn>10</mn><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msubsup><mi>I</mi><mn>1</mn><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">(2+1)I&#x27;_1+2I&#x27;_1=10\ \Rightarrow\ I&#x27;_1=2\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>电流源单独工作时电压源短路，1 Ω 支路电流为 3+I″₁。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><msubsup><mi>I</mi><mn>1</mn><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo>+</mo><mo stretchy="false">(</mo><mn>3</mn><mo>+</mo><msubsup><mi>I</mi><mn>1</mn><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo stretchy="false">)</mo><mo>+</mo><mn>2</mn><msubsup><mi>I</mi><mn>1</mn><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo>=</mo><mn>0</mn><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msubsup><mi>I</mi><mn>1</mn><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo>=</mo><mo>−</mo><mn>0.6</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">2I&#x27;&#x27;_1+(3+I&#x27;&#x27;_1)+2I&#x27;&#x27;_1=0\ \Rightarrow\ I&#x27;&#x27;_1=-0.6\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>叠加得到 I₁=1.4 A。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-29-2.svg" aria-label="2.29 两组分电路 · PDF 第 20 页，打开大图"><img src="./diagrams/2-29-2.svg" width="757" height="210" alt="2.29 两组分电路 · PDF 第 20 页" loading="lazy" decoding="async"></a><figcaption><strong>两组分电路 · PDF 第 20 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-2-30">
+<h3><span class="problem-number">2.30</span> 测试源与开短路法</h3>
+<p class="original-stem">试求图示电路的戴维宁等效电路和诺顿等效电路。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/2-30-1.svg" aria-label="2.30 题图 · PDF 第 20 页，打开大图"><img src="./diagrams/2-30-1.svg" width="413" height="209" alt="2.30 题图 · PDF 第 20 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 20 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-2-6">受控源与非线性电阻</a><span>题源 PDF 第 20–21 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>端口开路时 10 Ω 并联电阻承受 I₁+3I₁。沿 10 V 源闭合的路径列式。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>10</mn><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><mn>10</mn><mo stretchy="false">(</mo><mn>4</mn><msub><mi>I</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">10I_1+10(4I_1)=10</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><mn>0.2</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_1=0.2\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>8</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=8\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>将 10 V 源置零，保留受控源，在端口加测试电压。按题图箭头有 I₁=−Uₜ/10，受控源随之反向。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>t</mi></msub><mo>=</mo><mfrac><msub><mi>U</mi><mi>t</mi></msub><mn>10</mn></mfrac><mo>+</mo><mfrac><msub><mi>U</mi><mi>t</mi></msub><mn>10</mn></mfrac><mo>+</mo><mn>3</mn><mfrac><msub><mi>U</mi><mi>t</mi></msub><mn>10</mn></mfrac></mrow><annotation encoding="application/x-tex">I_t=\frac{U_t}{10}+\frac{U_t}{10}+3\frac{U_t}{10}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mfrac><msub><mi>U</mi><mi>t</mi></msub><msub><mi>I</mi><mi>t</mi></msub></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=\frac{U_t}{I_t}=2\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>短接后并联 10 Ω 两端为零，I₁=10/10=1 A，短路电流为 1+3=4 A。戴维宁为 8 V 串 2 Ω，诺顿为 4 A 并 2 Ω。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-1.html">← 上一章</a><a href="#top">回到题目目录 ↑</a><a href="./chapter-3.html">下一章 →</a></footer></main></div></div></body></html>

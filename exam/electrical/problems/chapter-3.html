@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 3 章原题 · 电路的暂态分析 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a aria-current="page" href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 3 章 电路的暂态分析</h2><p>15 道原题</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-3-1">3.1</a></li><li><a href="#q-3-2">3.2</a></li><li><a href="#q-3-3">3.3</a></li><li><a href="#q-3-4">3.4</a></li><li><a href="#q-3-5">3.5</a></li><li><a href="#q-3-6">3.6</a></li><li><a href="#q-3-7">3.7</a></li><li><a href="#q-3-8">3.8</a></li><li><a href="#q-3-9">3.9</a></li><li><a href="#q-3-10">3.10</a></li><li><a href="#q-3-11">3.11</a></li><li><a href="#q-3-12">3.12</a></li><li><a href="#q-3-13">3.13</a></li><li><a href="#q-3-14">3.14</a></li><li><a href="#q-3-15">3.15</a></li></ul>
+<article class="problem" id="q-3-1">
+<h3><span class="problem-number">3.1</span> 带初压电容的换路瞬间</h3>
+<p class="original-stem">电路如图所示，换路前电路已处于稳态，求换路后的电压 uR(0+)、uC(0+)和电流 iC(0+)。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-1-1.svg" aria-label="3.1 题图 · PDF 第 21 页，打开大图"><img src="./diagrams/3-1-1.svg" width="835" height="211" alt="3.1 题图 · PDF 第 21 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 21 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-1">储能与换路定则</a><span>题源 PDF 第 21 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>稳态下电容开路，换路前极板电位差为 6 V。换路后先把电容用同极性的 6 V 电压源代替。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>−</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>6</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(0^-)=u_C(0^+)=6\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>由换路后的连接，电阻承担同一幅值的电压。按图中参考方向回算电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>R</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>6</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_R(0^+)=6\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>6</mn><mn>1000</mn></mfrac><mo>=</mo><mn>6</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_C(0^+)=\frac6{1000}=6\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-2">
+<h3><span class="problem-number">3.2</span> 电感断路瞬间的过电压</h3>
+<p class="original-stem">电路如图所示，换路前电路已处于稳态，已知 R=100Ω，RL=20Ω，RV=10kΩ 是量程为 10V 的电压表。求换路后 UAB(0+)的值。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-2-1.svg" aria-label="3.2 题图 · PDF 第 22 页，打开大图"><img src="./diagrams/3-2-1.svg" width="732" height="240" alt="3.2 题图 · PDF 第 22 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 22 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-1">储能与换路定则</a><span>题源 PDF 第 21–22 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>换路前为直流稳态，电感短路，电压表阻值远大于负载电阻，近似忽略其电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>−</mo></msup><mo stretchy="false">)</mo><mo>≃</mo><mfrac><mn>6</mn><mrow><mn>100</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mn>0.05</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_L(0^-)\simeq\frac6{100+20}=0.05\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>断开开关，电感电流初值保持，唯一返回路径是电压表，方向与 U_AB 的正端定义相反。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>≃</mo><mo>−</mo><mo stretchy="false">(</mo><mn>0.05</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msup><mn>10</mn><mn>4</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>500</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_{AB}(0^+)\simeq-(0.05)(10^4)=-500\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> 这是理想电路的瞬态计算，幅值已超出题给 10 V 表量程，不能把结果理解为可直接读到的表值。</p>
+</div></details>
+</article>
+<article class="problem" id="q-3-3">
+<h3><span class="problem-number">3.3</span> 同时处理 C 与 L 的初值</h3>
+<p class="original-stem">电路如图所示，换路前电路已处于稳态，已知 IS=10mA，R=2kΩ，RC=1 kΩ，RL=2 kΩ。 求换路后各支路电流的初始值（t=0+）。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-3-1.svg" aria-label="3.3 题图 · PDF 第 22 页，打开大图"><img src="./diagrams/3-3-1.svg" width="846" height="189" alt="3.3 题图 · PDF 第 22 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 22 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-1">储能与换路定则</a><span>题源 PDF 第 22 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>换路前用 C 开路、L 短路画直流稳态图，得到电容为 10 V，电感为 5 mA。换路瞬间这两个储能变量连续。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>10</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(0^+)=10\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>5</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_L(0^+)=5\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+<li><p>把 C、L 换成相应电压源和电流源，R 支路被短接，C 支路参考方向对应 −10 mA。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>R</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">i_R(0^+)=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>10</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_C(0^+)=-10\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+<li><p>最后对公共节点列 KCL。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>10</mn><mo>−</mo><mn>0</mn><mo>−</mo><mo stretchy="false">(</mo><mo>−</mo><mn>10</mn><mo stretchy="false">)</mo><mo>−</mo><mn>5</mn><mo>=</mo><mn>15</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i(0^+)=10-0-(-10)-5=15\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-4">
+<h3><span class="problem-number">3.4</span> 零初始电压电容的瞬间短接</h3>
+<p class="original-stem">图示电路换路前已处于稳态，U=12 V，R₁=R₂=50 Ω，u_C(0⁻)=0。求换路后各支路电流初值及 u_L(0⁺)、u_C(0⁺)。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-4-1.svg" aria-label="3.4 题图 · PDF 第 22 页，打开大图"><img src="./diagrams/3-4-1.svg" width="826" height="235" alt="3.4 题图 · PDF 第 22 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 22 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-1">储能与换路定则</a><span>题源 PDF 第 22–23 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>换路前 L 视为短接，相关 50 Ω 支路给 i_L=12/50=0.24 A。换路后 u_C 保持 0 V，C 用短路表示。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>0.24</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_L(0^+)=0.24\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_C(0^+)=0</annotation></semantics></math></span></div></div></li>
+<li><p>由短路连接知 R₂ 上无电压；R₁ 和 L 两端承受 12 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>12</mn><mn>50</mn></mfrac><mo>=</mo><mn>0.24</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_1(0^+)=\frac{12}{50}=0.24\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>2</mn></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">i_2(0^+)=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>12</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_L(0^+)=12\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>两条来流汇入电容。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>i</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>0.48</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(0^+)=i_C(0^+)=0.48\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-5">
+<h3><span class="problem-number">3.5</span> 用两张等效图读初值与终值</h3>
+<p class="original-stem">电路如图所示，已知 R1=2Ω，R2=8Ω，求在开关 S 闭合瞬间（t=0+）各元件中的电流及其两端电压；当电路达到稳态时又各等于多少？设在 t=0- 时，电路中的储能元件均未储能。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-5-1.svg" aria-label="3.5 题图 · PDF 第 23 页，打开大图"><img src="./diagrams/3-5-1.svg" width="350" height="242" alt="3.5 题图 · PDF 第 23 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 23 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-1">储能与换路定则</a><span>题源 PDF 第 23 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>0⁺ 时储能均为零，所以全部 C 短接、全部 L 开路。按 1 A 电流源和 2 Ω、8 Ω 参考箭头逐支路套 KCL 与欧姆定律。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>i</mi><mn>1</mn></msub><mo separator="true">,</mo><msub><mi>u</mi><mn>1</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi><mo separator="true">,</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(i_1,u_1)=(1\,\mathrm A,2\,\mathrm V)</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>i</mi><mn>2</mn></msub><mo separator="true">,</mo><msub><mi>u</mi><mn>2</mn></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">A</mi><mo separator="true">,</mo><mo>−</mo><mn>8</mn><mtext> </mtext><mi mathvariant="normal">V</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(i_2,u_2)=(-1\,\mathrm A,-8\,\mathrm V)</annotation></semantics></math></span></div></div></li>
+<li><p>这一瞬间两电容均为 1 A、0 V，两电感均为 0 A、8 V。直流终态则把 C 开路、L 短路重新列式。</p></li>
+<li><p>终态两电阻电流均为 1 A，压降各为 2 V、8 V；两电容是 0 A、8 V；两电感是 1 A、0 V。注意两张图中 R₂ 电流的实际方向不同。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-6">
+<h3><span class="problem-number">3.6</span> 电流源驱动的 RC 三要素</h3>
+<p class="original-stem">电路如图所示，已知 IS=10mA，R1=20Ω，R2=30Ω，C=2μF，uC(0-)=0。求换路后电压 uC 和电流 i1、i2、iC，并画出它们随时间的变化曲线。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-6-1.svg" aria-label="3.6 题图 · PDF 第 23 页，打开大图"><img src="./diagrams/3-6-1.svg" width="335" height="174" alt="3.6 题图 · PDF 第 23 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 23 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 23–24 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>C 起始为 0 V，短接 R₂，故 i₂(0⁺)=0、i_C(0⁺)=10 mA。直流终态 C 开路，10 mA 全流经 R₂=30 Ω，终压 0.3 V。</p></li>
+<li><p>置零理想电流源后，R₁ 所在路径断开，C 看入为 R₂=30 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mi>C</mi><mo>=</mo><mn>30</mn><mo stretchy="false">(</mo><mn>2</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow><mo stretchy="false">)</mo><mo>=</mo><mn>60</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">\tau=R_2C=30(2\,\mathrm{\mu F})=60\,\mathrm{\mu s}</annotation></semantics></math></span></div></div></li>
+<li><p>令 d=e^(−t/τ)。u_C、i₂ 单调上升，i_C 按同一时间常数衰减，i₁ 全程保持 10 mA。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>d</mi><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mrow><mn>60</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">s</mi></mrow></mrow></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">d=e^{-\frac{t}{60\,\mathrm{\mu s}}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo>=</mo><mn>0.3</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C=0.3(1-d)\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><mn>10</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_1=10\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>10</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="false">)</mo><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_2=10(1-d)\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>C</mi></msub><mo>=</mo><mn>10</mn><mi>d</mi><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_C=10d\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-6-response.svg" aria-label="3.6 电压与三条电流曲线，打开大图"><img src="./diagrams/3-6-response.svg" width="690" height="245" alt="3.6 电压与三条电流曲线" loading="lazy" decoding="async"></a><figcaption><strong>电压与三条电流曲线</strong></figcaption></figure>
+</div>
+<p class="takeaway"><strong>题源说明</strong> PDF 写 τ=R₂C 却代成 20 Ω；按题图 R₂=30 Ω，应为 60 μs。</p>
+</div></details>
+</article>
+<article class="problem" id="q-3-7">
+<h3><span class="problem-number">3.7</span> 开关断开后的电流源端电压</h3>
+<p class="original-stem">图示电路换路前已达稳态。R₁=2 kΩ，R₂=1 kΩ，C=3 μF，I=1 mA。开关断开后，求电流源的端电压。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-7-1.svg" aria-label="3.7 题图 · PDF 第 24 页，打开大图"><img src="./diagrams/3-7-1.svg" width="363" height="168" alt="3.7 题图 · PDF 第 24 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 24 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 24 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>断开前 C 与 R₁、R₂ 同端，初压由 R₁∥R₂ 决定。断开后 R₂ 脱离端口，终压由 R₁ 决定。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow><mo stretchy="false">(</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo>∥</mo><mn>1</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u(0^+)=1\,\mathrm{mA}(2\,\mathrm{k\Omega}\parallel1\,\mathrm{k\Omega})=\frac23\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u(\infty)=2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>电容从换路后端口看到 R₁。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mo stretchy="false">(</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>3</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow><mo stretchy="false">)</mo><mo>=</mo><mn>6</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">\tau=(2\,\mathrm{k\Omega})(3\,\mathrm{\mu F})=6\,\mathrm{ms}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo>−</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mn>0.006</mn></mfrac></mrow></msup><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u(t)=2-\frac43e^{-\frac{t}{0.006}}\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-8">
+<h3><span class="problem-number">3.8</span> 初压与终压异号的暂态</h3>
+<p class="original-stem">图示电路换路前已处于稳态。求换路后 t≥0 的电容电压 u_C。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-8-1.svg" aria-label="3.8 题图 · PDF 第 24 页，打开大图"><img src="./diagrams/3-8-1.svg" width="419" height="210" alt="3.8 题图 · PDF 第 24 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 24 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 24 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>断开时 1 mA 流过 20 kΩ，扣去 10 V 源后电容初压为 10 V。闭合后从分流支路流过 20 kΩ 的是 0.25 mA。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>20</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>10</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(0^+)=20-10=10\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0.25</mn><mo stretchy="false">(</mo><mn>20</mn><mo stretchy="false">)</mo><mo>−</mo><mn>10</mn><mo>=</mo><mo>−</mo><mn>5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(\infty)=0.25(20)-10=-5\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>源置零，从 C 两端看入为两个 20 kΩ 并联，故时间常数为 0.1 s。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mo stretchy="false">(</mo><mn>20</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo>∥</mo><mn>20</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>10</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow><mo stretchy="false">)</mo><mo>=</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=(20\,\mathrm{k\Omega}\parallel20\,\mathrm{k\Omega})(10\,\mathrm{\mu F})=0.1\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>5</mn><mo>+</mo><mn>15</mn><msup><mi>e</mi><mrow><mo>−</mo><mn>10</mn><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(t)=-5+15e^{-10t}\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-9">
+<h3><span class="problem-number">3.9</span> 同一时间常数下的两个节点电位</h3>
+<p class="original-stem">图示电路换路前已处于稳态。求换路后（1）电容电压 u_C；（2）B 点电位 v_B 和 A 点电位 v_A 的变化规律。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-9-1.svg" aria-label="3.9 题图 · PDF 第 25 页，打开大图"><img src="./diagrams/3-9-1.svg" width="319" height="249" alt="3.9 题图 · PDF 第 25 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 25 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 24–25 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>换路前后将电容开路求各稳态，0⁺ 初压继承原稳态。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>6</mn><mfrac><mn>5</mn><mrow><mn>5</mn><mo>+</mo><mn>25</mn></mrow></mfrac><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(0^+)=6\frac5{5+25}=1\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>12</mn><mfrac><mn>5</mn><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>25</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(\infty)=12\frac5{10+5+25}=1.5\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mo stretchy="false">(</mo><mn>35</mn><mo>∥</mo><mn>5</mn><mo stretchy="false">)</mo><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow><mo stretchy="false">(</mo><mn>100</mn><mtext> </mtext><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">F</mi></mrow><mo stretchy="false">)</mo><mo>=</mo><mn>0.4375</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">\tau=(35\parallel5)\,\mathrm{k\Omega}(100\,\mathrm{pF})=0.4375\,\mathrm{\mu s}</annotation></semantics></math></span></div></div></li>
+<li><p>0⁺ 以 1 V 源代 C，从 35 kΩ 主路径得 11/35 mA；终态路径为 40 kΩ，电流为 0.3 mA。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>v</mi><mi>B</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>6</mn><mo>−</mo><mfrac><mn>11</mn><mn>35</mn></mfrac><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2.8571</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">v_B(0^+)=6-\frac{11}{35}(10)=2.8571\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>v</mi><mi>A</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>11</mn><mn>35</mn></mfrac><mo stretchy="false">(</mo><mn>25</mn><mo stretchy="false">)</mo><mo>−</mo><mn>6</mn><mo>=</mo><mn>1.8571</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">v_A(0^+)=\frac{11}{35}(25)-6=1.8571\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>v</mi><mi>B</mi></msub><mo separator="true">,</mo><msub><mi>v</mi><mi>A</mi></msub><msub><mo stretchy="false">)</mo><mi mathvariant="normal">∞</mi></msub><mo>=</mo><mo stretchy="false">(</mo><mn>3</mn><mo separator="true">,</mo><mn>1.5</mn><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">(v_B,v_A)_\infty=(3,1.5)\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>令 d=e^(−t/τ)，三条曲线从各自初值趋向各自终值。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo>=</mo><mn>1.5</mn><mo>−</mo><mn>0.5</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">u_C=1.5-0.5d</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>v</mi><mi>B</mi></msub><mo>=</mo><mn>3</mn><mo>−</mo><mfrac><mn>1</mn><mn>7</mn></mfrac><mi>d</mi></mrow><annotation encoding="application/x-tex">v_B=3-\frac17d</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>v</mi><mi>A</mi></msub><mo>=</mo><mn>1.5</mn><mo>+</mo><mfrac><mn>5</mn><mn>14</mn></mfrac><mi>d</mi><mspace width="1em"/><mo stretchy="false">(</mo><mi mathvariant="normal">V</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">v_A=1.5+\frac5{14}d\quad(\mathrm V)</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-10">
+<h3><span class="problem-number">3.10</span> 由两个测量点反推 RC</h3>
+<p class="original-stem">图示电路换路前已处于稳态，U=100 V，R₁=10 kΩ。开关打开后 0.5 s，电容两端电压为 48.5 V；1 s 时为 29.4 V。求 R 和 C。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-10-1.svg" aria-label="3.10 题图 · PDF 第 26 页，打开大图"><img src="./diagrams/3-10-1.svg" width="335" height="202" alt="3.10 题图 · PDF 第 26 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 26 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 25–26 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>断开后的两个时间点都服从零输入指数，取比先消掉初值。数据取舍入精度，τ 约为 1 s，初压约为 80 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>0.5</mn></mrow><mrow><mi>ln</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>48.5</mn><mi mathvariant="normal">/</mi><mn>29.4</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>≈</mo><mn>1.00</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=\frac{1-0.5}{\ln(48.5/29.4)}\approx1.00\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>0</mn></msub><mo>=</mo><mn>48.5</mn><msup><mi>e</mi><mrow><mn>0.5</mn><mi mathvariant="normal">/</mi><mi>τ</mi></mrow></msup><mo>≈</mo><mn>80</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_0=48.5e^{0.5/\tau}\approx80\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>原稳态由 10 kΩ 与 R 分压，放电时只有 R 与 C。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>80</mn><mo>=</mo><mn>100</mn><mfrac><mi>R</mi><mrow><mn>10000</mn><mo>+</mo><mi>R</mi></mrow></mfrac><mtext> </mtext><mo>⇒</mo><mtext> </mtext><mi>R</mi><mo>≈</mo><mn>40</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">Ω</mi></mrow></mrow><annotation encoding="application/x-tex">80=100\frac R{10000+R}\ \Rightarrow\ R\approx40\,\mathrm{k\Omega}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>=</mo><mfrac><mi>τ</mi><mi>R</mi></mfrac><mo>≈</mo><mn>25</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow></mrow><annotation encoding="application/x-tex">C=\frac{\tau}{R}\approx25\,\mathrm{\mu F}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 将 40 kΩ 写成 40 Ω，并连带写出 0.025 F；用题设 R₁=10 kΩ 应取 25 μF。</p>
+</div></details>
+</article>
+<article class="problem" id="q-3-11">
+<h3><span class="problem-number">3.11</span> 电感电压与相邻支路电压</h3>
+<p class="original-stem">电路如图所示，已知 IS=10mA，R1=10Ω，R2=30Ω，R3=20Ω，L=0.1H，iL(0-)=0。求换路后的电压 uL、uR2、电流 iL。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-11-1.svg" aria-label="3.11 题图 · PDF 第 26 页，打开大图"><img src="./diagrams/3-11-1.svg" width="394" height="166" alt="3.11 题图 · PDF 第 26 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 26 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-5">RL 电路的响应</a><span>题源 PDF 第 26 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>0⁺ 电感初流为零，10 mA 先流过 30 Ω。终态 L 短接，电流在 30 Ω、20 Ω 分配。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>u</mi><msub><mi>R</mi><mn>2</mn></msub></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>300</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow><annotation encoding="application/x-tex">u_L(0^+)=u_{R_2}(0^+)=300\,\mathrm{mV}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>10</mn><mfrac><mn>30</mn><mrow><mn>30</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mn>6</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_L(\infty)=10\frac{30}{30+20}=6\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><msub><mi>R</mi><mn>2</mn></msub></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>120</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow><annotation encoding="application/x-tex">u_{R_2}(\infty)=120\,\mathrm{mV}</annotation></semantics></math></span></div></div></li>
+<li><p>独立电流源开路后，L 两侧经 R₂+R₃ 相连。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mn>0.1</mn><mrow><mn>30</mn><mo>+</mo><mn>20</mn></mrow></mfrac><mo>=</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">\tau=\frac{0.1}{30+20}=2\,\mathrm{ms}</annotation></semantics></math></span></div></div></li>
+<li><p>同一指数因子带入三要素式。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo>=</mo><mn>6</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>500</mn><mi>t</mi></mrow></msup><mo stretchy="false">)</mo><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_L=6(1-e^{-500t})\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo>=</mo><mn>300</mn><msup><mi>e</mi><mrow><mo>−</mo><mn>500</mn><mi>t</mi></mrow></msup><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow><annotation encoding="application/x-tex">u_L=300e^{-500t}\,\mathrm{mV}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><msub><mi>R</mi><mn>2</mn></msub></msub><mo>=</mo><mn>120</mn><mo>+</mo><mn>180</mn><msup><mi>e</mi><mrow><mo>−</mo><mn>500</mn><mi>t</mi></mrow></msup><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">V</mi></mrow></mrow><annotation encoding="application/x-tex">u_{R_2}=120+180e^{-500t}\,\mathrm{mV}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-12">
+<h3><span class="problem-number">3.12</span> 多响应量共用一个时间常数</h3>
+<p class="original-stem">电路如图所示，已知 IS=10mA，L=0.1H，R=100Ω，RL=50Ω，iL(0-)=0。求换路后的电压 uL、uAB、电流 i 和 iL。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-12-1.svg" aria-label="3.12 题图 · PDF 第 27 页，打开大图"><img src="./diagrams/3-12-1.svg" width="394" height="249" alt="3.12 题图 · PDF 第 27 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 27 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-5">RL 电路的响应</a><span>题源 PDF 第 26–27 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>起初 L 当开路，10 mA 经两只 100 Ω，故 u_L=2 V、u_AB=1 V、i=10 mA。终态 L 短路，10 mA 在 200 Ω 与 50 Ω 路径分流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>10</mn><mfrac><mn>200</mn><mn>250</mn></mfrac><mo>=</mo><mn>8</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_L(\infty)=10\frac{200}{250}=8\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i(\infty)=2\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u_L(\infty)=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_{AB}(\infty)=-2\,\mathrm V</annotation></semantics></math></span></div></div></li>
+<li><p>电感端口看入为 250 Ω。令 d=e^(−2500t)，逐项用初终值填入。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mn>0.1</mn><mn>250</mn></mfrac><mo>=</mo><mn>0.4</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">\tau=\frac{0.1}{250}=0.4\,\mathrm{ms}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo>=</mo><mn>8</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="false">)</mo><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i_L=8(1-d)\,\mathrm{mA}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mi>d</mi><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_L=2d\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mn>3</mn><mi>d</mi><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_{AB}=-2+3d\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>8</mn><mi>d</mi><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">i=2+8d\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-13">
+<h3><span class="problem-number">3.13</span> RL 电流达到动作门槛的时刻</h3>
+<p class="original-stem">电路如图所示，当具有电阻 R=1Ω 及电感 L=0.2H 的电磁继电器线圈中的电流 i=30A 时， 继电器立即动作而将电源切断。设负载电阻和线路电阻分别为 RL=20Ω 和 Rl=1Ω，直流电源电压 U=220V，试问当负载被短路后，需要经过多少时间继电器才能将电源切断？</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-13-1.svg" aria-label="3.13 题图 · PDF 第 27 页，打开大图"><img src="./diagrams/3-13-1.svg" width="407" height="237" alt="3.13 题图 · PDF 第 27 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 27 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-5">RL 电路的响应</a><span>题源 PDF 第 27–28 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>短路前是稳态，电流从 220/(20+1+1)=10 A 起步。短路后不计动作切断前的机械延迟，负载被旁路，终值为 110 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mn>0.2</mn><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>0.1</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=\frac{0.2}{1+1}=0.1\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mn>110</mn><mo>−</mo><mn>100</mn><msup><mi>e</mi><mrow><mo>−</mo><mn>10</mn><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(t)=110-100e^{-10t}\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>令线圈达到 30 A，用自然对数解时间。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>t</mi><mo>=</mo><mo>−</mo><mn>0.1</mn><mi>ln</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>0.8</mn><mo stretchy="false">)</mo><mo>≈</mo><mn>22.31</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></mrow><annotation encoding="application/x-tex">t=-0.1\ln(0.8)\approx22.31\,\mathrm{ms}</annotation></semantics></math></span></div></div></li>
+<li><p>原答案 0.02 s 是粗略取整。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-3-14">
+<h3><span class="problem-number">3.14</span> 两次换路中的两个时间常数</h3>
+<p class="original-stem">电路如图所示，已知 R1=2Ω，R2=1Ω，L1=0.01H，L2=0.02H，U=6V。 （1）试求 S1 闭合后电路中的电流 i1 和 i2 的变化规律；（2）当 S1 闭合后电路达到稳定状态时再闭合 S2，试求 i1 和 i2 的变化规律。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-14-1.svg" aria-label="3.14 题图 · PDF 第 28 页，打开大图"><img src="./diagrams/3-14-1.svg" width="370" height="229" alt="3.14 题图 · PDF 第 28 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 28 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-5">RL 电路的响应</a><span>题源 PDF 第 28 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>S₁ 闭合、S₂ 断开时，两个 RL 串联，初流是零、终流 2 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><mn>0.01</mn><mo>+</mo><mn>0.02</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>0.01</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=\frac{0.01+0.02}{2+1}=0.01\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>100</mn><mi>t</mi></mrow></msup><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_1=i_2=2(1-e^{-100t})\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>第二次闭合时重新令 t=0。两只电感均继承 2 A；左边有源 RL 趋于 3 A，右边自成无源 RL 趋于 0。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>0.01</mn><mn>2</mn></mfrac><mo>=</mo><mn>0.005</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau_1=\frac{0.01}{2}=0.005\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mn>2</mn></msub><mo>=</mo><mfrac><mn>0.02</mn><mn>1</mn></mfrac><mo>=</mo><mn>0.02</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau_2=\frac{0.02}{1}=0.02\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>200</mn><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_1=3-e^{-200t}\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><msup><mi>e</mi><mrow><mo>−</mo><mn>50</mn><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_2=2e^{-50t}\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 第二段 i₂ 少写系数 2；按换路定则必须在 0⁺ 等于 2 A。</p>
+</div></details>
+</article>
+<article class="problem" id="q-3-15">
+<h3><span class="problem-number">3.15</span> 电感初流反向后的响应</h3>
+<p class="original-stem">电路如图所示，在换路前已处于稳态。当将开关从 1 的位置合到 2 的位置后，试求 i 和 iL。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/3-15-1.svg" aria-label="3.15 题图 · PDF 第 28 页，打开大图"><img src="./diagrams/3-15-1.svg" width="659" height="283" alt="3.15 题图 · PDF 第 28 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 28 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-3-3">一阶电路的三要素法</a><span>题源 PDF 第 28–29 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>S 在 1 时先按直流稳态取 L 短路；换到 2 后电源极性换向，终态大小相同。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mfrac><mn>6</mn><mn>5</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_L(0^+)=-\frac65\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>6</mn><mn>5</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_L(\infty)=\frac65\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(0^+)=\frac15\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>9</mn><mn>5</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(\infty)=\frac95\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>从 L 两端看入得到等效电阻 1+(1∥2)=5/3 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mn>9</mn><mn>5</mn></mfrac><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=\frac95\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>6</mn><mn>5</mn></mfrac><mo>−</mo><mfrac><mn>12</mn><mn>5</mn></mfrac><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>5</mn><mn>9</mn></mfrac><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_L(t)=\frac65-\frac{12}{5}e^{-\frac59t}\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>9</mn><mn>5</mn></mfrac><mo>−</mo><mfrac><mn>8</mn><mn>5</mn></mfrac><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mn>5</mn><mn>9</mn></mfrac><mi>t</mi></mrow></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(t)=\frac95-\frac85e^{-\frac59t}\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-2.html">← 上一章</a><a href="#top">回到题目目录 ↑</a><a href="./chapter-4.html">下一章 →</a></footer></main></div></div></body></html>

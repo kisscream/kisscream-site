@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 5 章原题 · 非正弦周期电流电路 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a aria-current="page" href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 5 章 非正弦周期电流电路</h2><p>6 道原题</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-5-1">5.1</a></li><li><a href="#q-5-2">5.2</a></li><li><a href="#q-5-3">5.3</a></li><li><a href="#q-5-4">5.4</a></li><li><a href="#q-5-5">5.5</a></li><li><a href="#q-5-6">5.6</a></li></ul>
+<article class="problem" id="q-5-1">
+<h3><span class="problem-number">5.1</span> 半波整流的平均值</h3>
+<p class="original-stem">半波整流电路如图。输入电压 u=100sin(ωt) V，R_L=10 kΩ。整流元件的理想正向电阻为零、反向电阻无限大。求负载电流 i 的平均值。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-1-1.svg" aria-label="5.1 题图 · PDF 第 42 页，打开大图"><img src="./diagrams/5-1-1.svg" width="244" height="213" alt="5.1 题图 · PDF 第 42 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 42 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-1">非正弦量的平均值、有效值与功率</a><span>题源 PDF 第 42 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>只在正半周导通，负半周负载电流为零。最大电流是 100 V 除以 10 kΩ。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>m</mi></msub><mo>=</mo><mfrac><mn>100</mn><msup><mn>10</mn><mn>4</mn></msup></mfrac><mo>=</mo><mn>10</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_m=\frac{100}{10^4}=10\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+<li><p>对完整的 2π 周期平均，负半周没有积分贡献。令 θ=ωt。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mtext>av</mtext></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>π</mi></msubsup><mn>10</mn><mi>sin</mi><mo>⁡</mo><mi>θ</mi><mtext> </mtext><mi mathvariant="normal">d</mi><mi>θ</mi><mo>=</mo><mfrac><mn>10</mn><mi>π</mi></mfrac><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow><mo>≈</mo><mn>3.18</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">A</mi></mrow></mrow><annotation encoding="application/x-tex">I_{\text{av}}=\frac1{2\pi}\int_0^\pi10\sin\theta\,\mathrm d\theta=\frac{10}{\pi}\,\mathrm{mA}\approx3.18\,\mathrm{mA}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-5-2">
+<h3><span class="problem-number">5.2</span> 各次有效值与平均功率</h3>
+<p class="original-stem">图示电路的电压、电流如下，求电流的有效值和电路有功功率。</p>
+<div class="given-equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><mn>15</mn><mo>+</mo><mn>220</mn><msqrt><mn>2</mn></msqrt><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>ω</mi><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u(t)=[15+220\sqrt2\sin(\omega t)]\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">[</mo><mn>10</mn><mo>+</mo><mn>42</mn><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>ω</mi><mi>t</mi><mo stretchy="false">)</mo><mo>+</mo><mn>7</mn><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>5</mn><mi>ω</mi><mi>t</mi><mo>+</mo><msup><mn>30</mn><mo>∘</mo></msup><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i(t)=[10+42\sin(\omega t)+7\sin(5\omega t+30^\circ)]\,\mathrm A</annotation></semantics></math></span></div></div>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-2-1.svg" aria-label="5.2 题图 · PDF 第 42 页，打开大图"><img src="./diagrams/5-2-1.svg" width="220" height="177" alt="5.2 题图 · PDF 第 42 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 42 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-1">非正弦量的平均值、有效值与功率</a><span>题源 PDF 第 42 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>直流、基波、五次谐波两两正交，因此总有效值是各有效值的平方和开根号。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><msqrt><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true">(</mo><mfrac><mn>42</mn><msqrt><mn>2</mn></msqrt></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true">(</mo><mfrac><mn>7</mn><msqrt><mn>2</mn></msqrt></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>31.72</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\sqrt{10^2+\left(\frac{42}{\sqrt2}\right)^2+\left(\frac7{\sqrt2}\right)^2}=31.72\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>平均功率只由电压、电流中的同频项产生。电压无五次谐波，基波同相。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><mn>15</mn><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>+</mo><mn>220</mn><mfrac><mn>42</mn><msqrt><mn>2</mn></msqrt></mfrac><mi>cos</mi><mo>⁡</mo><msup><mn>0</mn><mo>∘</mo></msup><mo>≈</mo><mn>6.684</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">W</mi></mrow></mrow><annotation encoding="application/x-tex">P=15(10)+220\frac{42}{\sqrt2}\cos0^\circ\approx6.684\,\mathrm{kW}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 用 P₃ 标无贡献项，按题面频率应记为五次项 P₅，结果不受影响。</p>
+</div></details>
+</article>
+<article class="problem" id="q-5-3">
+<h3><span class="problem-number">5.3</span> 并联阻断基波、串联通过四次谐波</h3>
+<p class="original-stem">图示滤波电路要求四次谐波电流能送到负载 R，基波不能到达负载。C=1 μF，ω=1000 rad/s。求 L₁、L₂。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-3-1.svg" aria-label="5.3 题图 · PDF 第 43 页，打开大图"><img src="./diagrams/5-3-1.svg" width="572" height="274" alt="5.3 题图 · PDF 第 43 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 43 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-2">按频率分量分析电路</a><span>题源 PDF 第 42–43 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>基波处 L₁∥C 谐振，理想并联支路阻抗无穷大，从而切断基波到负载的路径。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>1</mn><mrow><msup><mi>ω</mi><mn>2</mn></msup><mi>C</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mtext> </mtext><mi mathvariant="normal">H</mi></mrow><annotation encoding="application/x-tex">L_1=\frac1{\omega^2C}=1\,\mathrm H</annotation></semantics></math></span></div></div></li>
+<li><p>四次谐波 ω₄=4000 rad/s；此时两元件的阻抗是 j4000 Ω、−j250 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mrow><msub><mi>L</mi><mn>1</mn></msub><mo>∥</mo><mi>C</mi></mrow></msub><mo>=</mo><mfrac><mrow><mo stretchy="false">(</mo><mi>j</mi><mn>4000</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mo>−</mo><mi>j</mi><mn>250</mn><mo stretchy="false">)</mo></mrow><mrow><mi>j</mi><mn>4000</mn><mo>−</mo><mi>j</mi><mn>250</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mi>j</mi><mn>266.67</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">Z_{L_1\parallel C}=\frac{(j4000)(-j250)}{j4000-j250}=-j266.67\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>令串联 L₂ 抵消这一容抗，剩余串联阻抗为负载电阻。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mn>2</mn></msub><mo>=</mo><mfrac><mn>266.67</mn><mn>4000</mn></mfrac><mo>≈</mo><mn>66.7</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">H</mi></mrow></mrow><annotation encoding="application/x-tex">L_2=\frac{266.67}{4000}\approx66.7\,\mathrm{mH}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-5-4">
+<h3><span class="problem-number">5.4</span> 分离直流输出并旁路交流</h3>
+<p class="original-stem">图示电路的输入含 6 V 直流和有效值为 6 V、频率为 1000 Hz 的交流。要求 R₂ 上输出 1 V 直流、交流近似可忽略。求 R₂ 和旁路电容 C。</p>
+<div class="given-equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>C</mi></msub><mo>≤</mo><mfrac><msub><mi>R</mi><mn>2</mn></msub><mn>100</mn></mfrac></mrow><annotation encoding="application/x-tex">X_C\le\frac{R_2}{100}</annotation></semantics></math></span></div></div>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-4-1.svg" aria-label="5.4 题图 · PDF 第 43 页，打开大图"><img src="./diagrams/5-4-1.svg" width="451" height="371" alt="5.4 题图 · PDF 第 43 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 43 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-2">按频率分量分析电路</a><span>题源 PDF 第 43 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>在直流分析中 C 开路，R₁=2 kΩ 与 R₂ 串联，R₂ 上输出 1 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>1</mn><mo>=</mo><mn>6</mn><mfrac><msub><mi>R</mi><mn>2</mn></msub><mrow><mn>2000</mn><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msub><mi>R</mi><mn>2</mn></msub><mo>=</mo><mn>400</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">1=6\frac{R_2}{2000+R_2}\ \Rightarrow\ R_2=400\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>在 1000 Hz 下，要让旁路电容的容抗不超过 4 Ω，给交流电流提供低阻路径。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>≥</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi><mo stretchy="false">(</mo><mn>1000</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>4</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>=</mo><mn>39.8</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow></mrow><annotation encoding="application/x-tex">C\ge\frac1{2\pi(1000)(4)}=39.8\,\mathrm{\mu F}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-5-5">
+<h3><span class="problem-number">5.5</span> 直流与单频交流叠加</h3>
+<p class="original-stem">图示电路中 Iₛ=2 A，交流源 uₛ=12√2sin(314t) V。该频率下 X_C=3 Ω、X_L=6 Ω、R=4 Ω。求电阻电流的瞬时值、有效值及电阻消耗的有功功率。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-5-1.svg" aria-label="5.5 题图 · PDF 第 44 页，打开大图"><img src="./diagrams/5-5-1.svg" width="641" height="239" alt="5.5 题图 · PDF 第 44 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 44 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-1">非正弦量的平均值、有效值与功率</a><span>题源 PDF 第 43–44 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>直流分析时交流源置零，L 短路、C 开路，电阻承担给定的 2 A。交流分析时直流电流源开路，按图从 uₛ 经串联 RC 求电阻电流。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>R</mi><mo separator="true">,</mo><mn>1</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>12</mn><mi mathvariant="normal">∠</mi><msup><mn>0</mn><mo>∘</mo></msup></mrow><mrow><mn>4</mn><mo>−</mo><mi>j</mi><mn>3</mn></mrow></mfrac><mo>=</mo><mn>2.4</mn><mi mathvariant="normal">∠</mi><msup><mn>36.87</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_{R,1}=\frac{12\angle0^\circ}{4-j3}=2.4\angle36.87^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>先还原正弦瞬时值，再叠加直流；有效值仍按平方和。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>R</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>2.4</mn><msqrt><mn>2</mn></msqrt><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>314</mn><mi>t</mi><mo>+</mo><msup><mn>36.87</mn><mo>∘</mo></msup><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">i_R(t)=2+2.4\sqrt2\sin(314t+36.87^\circ)\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>R</mi></msub><mo>=</mo><msqrt><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2.4</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>3.124</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_R=\sqrt{2^2+2.4^2}=3.124\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>电阻按合成有效值算发热功率。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mi>R</mi></msub><mo>=</mo><mn>4</mn><mo stretchy="false">(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2.4</mn><mn>2</mn></msup><mo stretchy="false">)</mo><mo>=</mo><mn>39.04</mn><mtext> </mtext><mi mathvariant="normal">W</mi></mrow><annotation encoding="application/x-tex">P_R=4(2^2+2.4^2)=39.04\,\mathrm W</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-5-6">
+<h3><span class="problem-number">5.6</span> 画直流和交流分量通路</h3>
+<p class="original-stem">图示电路中既有直流电源 E，又有交流电源 u，试应用叠加原理分别画出分析直流和交流的电路图(电容对交流可视作短路)，并说明直流电源中是否通过交流电流，交流电源中是否通过直流电流。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/5-6-1.svg" aria-label="5.6 题图 · PDF 第 44 页，打开大图"><img src="./diagrams/5-6-1.svg" width="595" height="406" alt="5.6 题图 · PDF 第 44 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 44 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-5-2">按频率分量分析电路</a><span>题源 PDF 第 44–45 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>直流分量保留 E，把理想交流电压源置零，电容断开。沿图检查，电容隔开的交流源支路无直流回路。</p></li>
+<li><p>交流分量保留 u，把理想直流电压源置零，并按题意把电容视作短路。原 E 所在支路仍可成为交流回路的一段，故 E 可流过交流分量。</p></li>
+<li><p>检查方法是沿每张等效图追踪从源返回源的闭合路径，分别判断两个电源的位置是否有电流。</p></li>
+</ol>
+<div class="diagram-grid">
+<figure><a class="problem-image" href="./diagrams/5-6-2.svg" aria-label="5.6 直流等效 · PDF 第 45 页，打开大图"><img src="./diagrams/5-6-2.svg" width="436" height="399" alt="5.6 直流等效 · PDF 第 45 页" loading="lazy" decoding="async"></a><figcaption><strong>直流等效 · PDF 第 45 页</strong></figcaption></figure>
+<figure><a class="problem-image" href="./diagrams/5-6-3.svg" aria-label="5.6 交流等效 · PDF 第 45 页，打开大图"><img src="./diagrams/5-6-3.svg" width="339" height="237" alt="5.6 交流等效 · PDF 第 45 页" loading="lazy" decoding="async"></a><figcaption><strong>交流等效 · PDF 第 45 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-4.html">← 上一章</a><a href="#top">回到题目目录 ↑</a><a href="./chapter-6.html">下一章 →</a></footer></main></div></div></body></html>

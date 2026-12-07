@@ -15,7 +15,7 @@
       <h1>电工与电子技术</h1>
       <p>按手写笔记复习电路、相量与电机。小节编号参照随笔记提供的教材目录。</p>
     </div>
-    <nav class="tabs" aria-label="课程分栏"><a href="./" aria-current="page">知识点</a></nav>
+    <nav class="tabs" aria-label="课程分栏"><a href="./" aria-current="page">知识点</a><a href="./problems/">原题</a></nav>
   </header>
   <div class="layout">
     <nav class="contents" aria-labelledby="contents-heading">
@@ -25,6 +25,7 @@
         <li><a href="#chapter-2"><span>02</span>电路的分析方法</a></li>
         <li><a href="#chapter-3"><span>03</span>电路的暂态分析</a></li>
         <li><a href="#chapter-4"><span>04</span>正弦交流电路</a></li>
+        <li><a href="#chapter-5"><span>05</span>非正弦周期电流电路</a></li>
         <li><a href="#chapter-6"><span>06</span>三相电路</a></li>
         <li><a href="#chapter-7"><span>07</span>磁路、铁心线圈与变压器</a></li>
         <li><a href="#chapter-8"><span>08</span>交流电动机</a></li>
@@ -458,6 +459,7 @@
         </article>
         <footer class="chapter-footer"><span>依据手写笔记第 10–14 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
+<section class="chapter" id="chapter-5" aria-labelledby="heading-5"><header class="chapter-head"><span class="chapter-no">第 5 章</span><h2 id="heading-5">非正弦周期电流电路</h2><p>根据第 5 章原题补充。</p></header><article id="topic-5-1"><h3>非正弦量的平均值、有效值与功率</h3><div class="equations"><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">v</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><mi>x</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>t</mi><mo separator="true">,</mo><mspace width="2em"/><msub><mi>X</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>T</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>T</mi></msubsup><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">d</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">X_{\mathrm{av}}=\frac1T\int_0^T x(t)\,\mathrm dt,\qquad X_{\mathrm{rms}}=\sqrt{\frac1T\int_0^T x^2(t)\,\mathrm dt}</annotation></semantics></math></span></div></div><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><msqrt><mrow><msubsup><mi>X</mi><mn>0</mn><mn>2</mn></msubsup><mo>+</mo><munder><mo>∑</mo><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow></munder><msubsup><mi>X</mi><mi>n</mi><mn>2</mn></msubsup></mrow></msqrt><mo separator="true">,</mo><mspace width="2em"/><mi>P</mi><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><msub><mi>I</mi><mn>0</mn></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow></munder><msub><mi>U</mi><mi>n</mi></msub><msub><mi>I</mi><mi>n</mi></msub><mi>cos</mi><mo>⁡</mo><msub><mi>φ</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">X_{\mathrm{rms}}=\sqrt{X_0^2+\sum_{n\ge1}X_n^2},\qquad P=U_0I_0+\sum_{n\ge1}U_nI_n\cos\varphi_n</annotation></semantics></math></span></div></div></div><p>不同次数的谐波在完整周期上正交。半波整流求平均值时，负半周电流为零，但平均仍应除以完整周期。</p></article><article id="topic-5-2"><h3>按频率分量分析电路</h3><div class="equations"><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mrow><mi>L</mi><mo separator="true">,</mo><mi>n</mi></mrow></msub><mo>=</mo><mi>j</mi><mi>n</mi><mi>ω</mi><mi>L</mi><mo separator="true">,</mo><mspace width="2em"/><msub><mi>Z</mi><mrow><mi>C</mi><mo separator="true">,</mo><mi>n</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>j</mi><mi>n</mi><mi>ω</mi><mi>C</mi></mrow></mfrac><mo separator="true">,</mo><mspace width="2em"/><msub><mi>ω</mi><mn>0</mn></msub><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mi>L</mi><mi>C</mi></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">Z_{L,n}=jn\omega L,\qquad Z_{C,n}=\frac1{jn\omega C},\qquad \omega_0=\frac1{\sqrt{LC}}</annotation></semantics></math></span></div></div></div><p>在线性电路中，直流和各次交流先分别计算。直流稳态 C 开路、L 短路。各次谐波按自己的频率计算阻抗，最后在时域叠加。</p><a href="./problems/chapter-5.html">第 5 章原题 →</a></article></section>
       <section class="chapter" id="chapter-6" aria-labelledby="heading-6">
         <header class="chapter-head">
           <span class="chapter-no">第 6 章</span>

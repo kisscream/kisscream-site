@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 10 章原题 · 继电接触器控制系统 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a aria-current="page" href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 10 章 继电接触器控制系统</h2><p>9 道原题。沿用原 PDF 第 10 章题号，对应知识点页第 9 章。</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-10-1">10.1</a></li><li><a href="#q-10-2">10.2</a></li><li><a href="#q-10-3">10.3</a></li><li><a href="#q-10-4">10.4</a></li><li><a href="#q-10-5">10.5</a></li><li><a href="#q-10-6">10.6</a></li><li><a href="#q-10-7">10.7</a></li><li><a href="#q-10-8">10.8</a></li><li><a href="#q-10-9">10.9</a></li></ul>
+<article class="problem" id="q-10-1">
+<h3><span class="problem-number">10.1</span> 短路保护与过载保护</h3>
+<p class="original-stem">为什么熔断器不能用作电动机过载保护？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-1">常用控制电器</a><span>题源 PDF 第 56 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>笼型电动机正常直接起动就会有短时的大电流，因此熔断器的选型要让它通过起动过程。如果只按熔断器保护，较小但持续的过载可能还没达到熔断条件，绕组却已升温过高。</p></li>
+<li><p>主回路采用熔断器作短路保护；用热继电器检测持续过载，其常闭触点断开控制回路，使接触器释放。这两个器件分别对应不同的故障电流和持续时间。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-10-2">
+<h3><span class="problem-number">10.2</span> 复合按钮的先断后合</h3>
+<p class="original-stem">复合按钮中的动断触点和动合触点在按下按钮时它们的动作顺序是怎样的？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-1">常用控制电器</a><span>题源 PDF 第 56 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>按钮从未按到按下时，动断触点先断开，再由动合触点闭合。</p></li>
+<li><p>在正反转或点动线路中，先断开原通路再建立新通路，可防止两个控制通路在动作交接过程中同时导通。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-10-3">
+<h3><span class="problem-number">10.3</span> 连续和点动共用一个接触器</h3>
+<p class="original-stem">试画出三相鼠笼电动机既能连续工作、又能点动工作的继电接触器控制线路。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-2">直接起动与自锁</a><span>题源 PDF 第 56 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>主回路用 Q、FU、KM 主触点和 FR 发热元件接三相电机。控制回路将停止常闭、FR 常闭和 KM 线圈串在公共路径。</p></li>
+<li><p>连续起动按钮给 KM 一条瞬时接通路径，KM 常开辅助触点随后接通自锁支路，松开仍运转。</p></li>
+<li><p>点动用一对机械联动触点：先由点动常闭触点切开自锁支路，再由点动常开触点给 KM 送电。松手先断点动送电路径，KM 释放，再恢复连续控制支路。图示是其中一种接法。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-3-1.svg" aria-label="10.3 作答示意 · PDF 第 56 页，打开大图"><img src="./diagrams/10-3-1.svg" width="550" height="400" alt="10.3 作答示意 · PDF 第 56 页" loading="lazy" decoding="async"></a><figcaption><strong>作答示意 · PDF 第 56 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-10-4">
+<h3><span class="problem-number">10.4</span> 根据故障现象定位控制或主回路</h3>
+<p class="original-stem">根据图 10.3.2 接线做实验时，将开关 Q 合上后按下起动按钮 SB2，发现有下列现象， 试分析和处理故障： （1）接触器 KM 不动作；（2）接触器 KM 动作，但电动机不转动；（3） 电动机转动，但一松手电动机就不转； （4）接触器动作，但吸合不上； （5）接触器有明显颤动，噪声较大； （6）接触器线圈冒烟甚至烧坏； （7）电动机不转动或者转的很慢，并有嗡嗡声。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="../figures/starter.webp" aria-label="10.4 同类直接起动与自锁电路，打开大图"><img src="../figures/starter.webp" width="1448" height="1086" alt="10.4 同类直接起动与自锁电路" loading="lazy" decoding="async"></a><figcaption><strong>同类直接起动与自锁电路</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-9-2">直接起动与自锁</a><span>题源 PDF 第 56–57 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>① KM 不动作：先查控制电源和 FU，再顺序查 FR、停止、起动按钮、KM 线圈是否形成回路。② KM 动作但电机不转：控制已发出命令，转查三相主触点、接线及电机。③ 松手停机：重点查跨接起动按钮的 KM 自锁常开触点和导线。</p></li>
+<li><p>④ 有动作但吸合不上：核对线圈端电压与额定值，检查衔铁阻滞和铁心气隙。⑤ 明显颤动或噪声：排查电压偏低、吸合面异常或交流短路环损坏。</p></li>
+<li><p>⑥ 线圈冒烟：先停电，再查额定电压匹配、过压以及衔铁未完全吸合引起长时间大电流。⑦ 低速、嗡鸣或堵转：先停电，检查缺相、主触点、接线及机械负载，排除后再试。</p></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 只引用教材图 10.3.2，没有附原图。这里按标准直接起动、自锁线路分析，配的是知识点页已核对的同类电路。</p>
+</div></details>
+</article>
+<article class="problem" id="q-10-5">
+<h3><span class="problem-number">10.5</span> 两台电机的先起动许可与点动</h3>
+<p class="original-stem">图示为两台异步电动机的直接起动控制电路，试说明其控制功能。应如何改进电路才能更合理？</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-5-1.svg" aria-label="10.5 题图 · PDF 第 57 页，打开大图"><img src="./diagrams/10-5-1.svg" width="914" height="548" alt="10.5 题图 · PDF 第 57 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 57 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-9-2">直接起动与自锁</a><span>题源 PDF 第 57 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>上支路起动 M₁ 并由 KM₁ 辅助触点保持；下支路串 KM₁ 的常开许可，所以只有 M₁ 接触器已吸合，M₂ 的线圈才有通路。M₂ 的连续支路由 KM₂ 自锁，点动路径暂时切开自锁。</p></li>
+<li><p>图中的停止控制会通过切去上游许可而使 M₂ 退出。改进时为两台电动机各设过载保护，FR 发热元件放对应主回路、常闭触点放对应线圈支路；控制电源单设短路保护。</p></li>
+<li><p>区分“先起动许可”和“禁止提前停机”：本题图实现前一类，后一类需要额外的顺序停车逻辑。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-10-6">
+<h3><span class="problem-number">10.6</span> 先开 M₁、后停 M₁ 的顺序控制</h3>
+<p class="original-stem">某生产机械由两台鼠笼式异步电动机 M1、M2 拖动，要求 M1 起动后 M2 才能起动， M2 停止后 M1 才能停止。分析图示设计图中有无错误？应如何改正？</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-6-1.svg" aria-label="10.6 题图 · PDF 第 58 页，打开大图"><img src="./diagrams/10-6-1.svg" width="781" height="521" alt="10.6 题图 · PDF 第 58 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 58 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-9-3">正反转与互锁</a><span>题源 PDF 第 57–58 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>检查两项独立约束：M₂ 的起动/自锁支路要串 KM₁ 常开许可；普通停 M₁ 的按钮动作时，如果 M₂ 正运行，KM₁ 需要保持。原图用 KM₂ 自己的辅助触点形成相关路径并没有正确建立第一个许可关系。</p></li>
+<li><p>把 KM₁ 常开触点串入 KM₂ 整个控制支路；M₁ 的普通停机按钮旁并接 KM₂ 常开辅助触点。M₂ 运行时旁路有效，先按 M₁ 普通停止不会停；停止 M₂ 后旁路打开，再按停止 M₁ 才释放。</p></li>
+<li><p>两个自锁回路仍各自需要各自的常开辅助触点。总停与 FR 保护触点保留在相应公共串联路径，顺序旁路只跨普通停机按钮。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-6-2.svg" aria-label="10.6 修改后 · PDF 第 58 页，打开大图"><img src="./diagrams/10-6-2.svg" width="806" height="470" alt="10.6 修改后 · PDF 第 58 页" loading="lazy" decoding="async"></a><figcaption><strong>修改后 · PDF 第 58 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-10-7">
+<h3><span class="problem-number">10.7</span> 油泵许可与主轴正反转</h3>
+<p class="original-stem">某机床主轴由一台鼠笼电动机带动，润滑油泵由另一台鼠笼电动机带动。今要求：（1） 主轴必须在油泵开动后，才能开动； （2）主轴要求能用电器实现正反转，并能单独停车； （3） 有短路、零压及过载保护。试画出控制线路。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-3">正反转与互锁</a><span>题源 PDF 第 58 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>油泵用 KM₁ 独立起停、自锁与 FR₁。主轴控制入口串 KM₁ 常开辅助许可，油泵接触器释放时主轴两个方向的控制都失去许可。</p></li>
+<li><p>主轴正反接触器 KM₂、KM₃ 的主触点接线互换任意两相；两线圈各用对方常闭触点串联互锁，各有本身的常开触点自锁。主轴专用停止按钮串在两方向支路分岔之前。</p></li>
+<li><p>FU 做短路保护，两电机各由对应 FR 做过载；控制电压掉电，接触器自锁解除，恢复供电后仍须重新按起动。用油泵起动、主轴起动、主轴独停、油泵断开四种状态逐一检查。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-7-2.svg" aria-label="10.7 作答示意 · PDF 第 59 页，打开大图"><img src="./diagrams/10-7-2.svg" width="1052" height="531" alt="10.7 作答示意 · PDF 第 59 页" loading="lazy" decoding="async"></a><figcaption><strong>作答示意 · PDF 第 59 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-10-8">
+<h3><span class="problem-number">10.8</span> 小车往返与到站定时</h3>
+<p class="original-stem">设计一个运物小车控制电路,要求如下：每按一次起动开关后，小车从起始地出发向目的地运行，到达目的地后自动停车，停车 2 分钟后自动返回出发位置并停车。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-3">正反转与互锁</a><span>题源 PDF 第 59 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>把流程写成四态：原位待机、正转前行、目的地停留、反转返回。起点限位只结束回程；目的地限位要结束前行并触发停留计时。</p></li>
+<li><p>按起动后，正转接触器在反转互锁、前限位常闭许可下自锁。到站时前限位使 KM 正转释放，同时启动 2 min 定时，电机保持停车。</p></li>
+<li><p>定时到点后，延时常开触点给反转接触器送电，反转支路用自己的保持触点接续回程。触到原位限位后反转释放，计时/循环信号复位。正反接触器相互串对方常闭触点，避免同时工作。</p></li>
+<li><p>这道题允许多个等效接法；判断任何接法都可以用四态顺序和两端限位逐个验证。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-8-1.svg" aria-label="10.8 作答示意 · PDF 第 59 页，打开大图"><img src="./diagrams/10-8-1.svg" width="818" height="470" alt="10.8 作答示意 · PDF 第 59 页" loading="lazy" decoding="async"></a><figcaption><strong>作答示意 · PDF 第 59 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-10-9">
+<h3><span class="problem-number">10.9</span> 按下停止后延时断电</h3>
+<p class="original-stem">设计一个控制电动机运行的电路，要求如下： （1）按下起动按钮后电动机立即起动； （2） 按下停机按钮后，电动机延时 30s 后再停机； （3）停机后控制电路中的各种电器应断电。画出能满足上述控制要求的电路原理图。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-9-2">直接起动与自锁</a><span>题源 PDF 第 59 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>可使用断电延时时间继电器 KT。按原图的动作逻辑，按下起动按钮后，KT 线圈立即得电并自锁；KT 的瞬时闭合、断电延时断开的触点使 KM 立即吸合。</p></li>
+<li><p>按下普通停止按钮，先解除 KT 的线圈自锁。此时只进入 30 s 断电延时，保持触点尚闭合，KM 仍运行。30 s 到点后该触点断开，主接触器释放，KT、KM 线圈均无电。</p></li>
+<li><p>FR 或总停仍可切断公共控制回路；普通停止延时、过载保护动作和总停是三种不同通路。使用的断电延时器必须能完成失去计时输入后的延时复位。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/10-9-1.svg" aria-label="10.9 作答示意 · PDF 第 60 页，打开大图"><img src="./diagrams/10-9-1.svg" width="624" height="477" alt="10.9 作答示意 · PDF 第 60 页" loading="lazy" decoding="async"></a><figcaption><strong>作答示意 · PDF 第 60 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-8.html">← 上一章</a><a href="#top">回到题目目录 ↑</a></footer></main></div></div></body></html>

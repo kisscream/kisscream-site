@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 8 章原题 · 交流电动机 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a aria-current="page" href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 8 章 交流电动机</h2><p>9 道原题</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-8-1">8.1</a></li><li><a href="#q-8-2">8.2</a></li><li><a href="#q-8-3">8.3</a></li><li><a href="#q-8-4">8.4</a></li><li><a href="#q-8-5">8.5</a></li><li><a href="#q-8-6">8.6</a></li><li><a href="#q-8-7">8.7</a></li><li><a href="#q-8-8">8.8</a></li><li><a href="#q-8-9">8.9</a></li></ul>
+<article class="problem" id="q-8-1">
+<h3><span class="problem-number">8.1</span> 由同步速求极数与转差率</h3>
+<p class="original-stem">转差率 s 越大表明电动机转动的越快还是越慢？若一台 50Hz 的三相异步电动机 n0=1500r/min，这台电动机是几极的？当 n=0 时及 n=1440r/min 时，转差率 s 是多少？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-1">定转子与转差率</a><span>题源 PDF 第 53 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>同步转速固定时，转差率增大意味着转子变慢。先用 f₁ 和 n₀ 求极对数。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><mn>60</mn><mo stretchy="false">(</mo><mn>50</mn><mo stretchy="false">)</mo></mrow><mn>1500</mn></mfrac><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mspace width="1em"/><mtext>极数</mtext><mo>=</mo><mn>2</mn><mi>p</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">p=\frac{60(50)}{1500}=2,\quad \text{极数}=2p=4</annotation></semantics></math></span></div></div></li>
+<li><p>代入两种转子转速，起动转差率为 1，额定附近转差率为 4%。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s_0=1</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mn>1440</mn></msub><mo>=</mo><mfrac><mrow><mn>1500</mn><mo>−</mo><mn>1440</mn></mrow><mn>1500</mn></mfrac><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">s_{1440}=\frac{1500-1440}{1500}=0.04</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-2">
+<h3><span class="problem-number">8.2</span> 转子电流频率</h3>
+<p class="original-stem">三相交流异步电动机转子电流的频率 f2 与定子电流的频率 f1 相同吗（何时相同，何时不同）？一台 50Hz 的三相异步电动机，当 n0=1500r/min 时，求 n=0 和 n=1440r/min 时转子电流频率 f2 之值。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-2">转子每相电路</a><span>题源 PDF 第 53 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>正常电动工况 f₂=sf₁，起动时 n=0、s=1，两频率相同。转速向同步速接近，转子电流的频率降低。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mn>50</mn><mtext> </mtext><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">z</mi></mrow></mrow><annotation encoding="application/x-tex">f_2(0)=50\,\mathrm{Hz}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mn>1440</mn><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mn>1500</mn><mo>−</mo><mn>1440</mn></mrow><mn>1500</mn></mfrac><mo stretchy="false">(</mo><mn>50</mn><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn><mtext> </mtext><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">z</mi></mrow></mrow><annotation encoding="application/x-tex">f_2(1440)=\frac{1500-1440}{1500}(50)=2\,\mathrm{Hz}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 此处把转差率写作 0.027，但其 2 Hz 结果实际对应 0.04。</p>
+</div></details>
+</article>
+<article class="problem" id="q-8-3">
+<h3><span class="problem-number">8.3</span> 三种情况下的相对转速</h3>
+<p class="original-stem">有一台三相异步电动机，其额定转速为 1470r/min。电源频率为 50Hz。在（a）起动瞬间、 （b）转子转速为同步转速的 2/3 时、（c）转差率为 0.02 时三种情况下，试求： （1）定子旋转磁场对定子的转速； （2）定子旋转磁场对转子的转速； （3）转子旋转磁场对转子的转速； （4）转子旋转磁场对定子的转速； （5）转子旋转磁场对定子旋转磁场的转速。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-2">转子每相电路</a><span>题源 PDF 第 53 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>50 Hz、1470 r/min 对应四极电机，n₀=1500 r/min。定子场相对定子始终 n₀。</p></li>
+<li><p>定子场、转子场都相对转子以 n₀−n 转动；再叠加转子自身机械转速，转子场相对定子同样为 n₀。两磁场相对速度为零。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>n</mi><mrow><mi>S</mi><mi mathvariant="normal">/</mi><mi>S</mi></mrow></msub><mo separator="true">,</mo><msub><mi>n</mi><mrow><mi>S</mi><mi mathvariant="normal">/</mi><mi>R</mi></mrow></msub><mo separator="true">,</mo><msub><mi>n</mi><mrow><mi>R</mi><mi mathvariant="normal">/</mi><mi>R</mi></mrow></msub><mo separator="true">,</mo><msub><mi>n</mi><mrow><mi>R</mi><mi mathvariant="normal">/</mi><mi>S</mi></mrow></msub><mo separator="true">,</mo><msub><mi>n</mi><mrow><mi>R</mi><mi mathvariant="normal">/</mi><mi>S</mi><mtext>场</mtext></mrow></msub><mo stretchy="false">)</mo><mo>=</mo><mo stretchy="false">(</mo><mn>1500</mn><mo separator="true">,</mo><mn>1500</mn><mo>−</mo><mi>n</mi><mo separator="true">,</mo><mn>1500</mn><mo>−</mo><mi>n</mi><mo separator="true">,</mo><mn>1500</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(n_{S/S},n_{S/R},n_{R/R},n_{R/S},n_{R/S\text{场}})=(1500,1500-n,1500-n,1500,0)</annotation></semantics></math></span></div></div></li>
+<li><p>三种工况 n 分别为 0、1000、1470 r/min；题中第（2）（3）项分别为 1500、500、30 r/min，第（1）（4）项均为 1500 r/min，第（5）项均为 0。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-4">
+<h3><span class="problem-number">8.4</span> 转子电流随转差率变化</h3>
+<p class="original-stem">一台三相异步电动机，P=3，额定转速 nN=960r/min.转子电阻 R2=0.02Ω，X20=0.08Ω，转子电动势 E20=20V，电源频率 f1=50Hz。求该电动机在起动和额定转速下，转子电流 I2 是多少？分析转子电流 I2 在何时最大？为什么？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-2">转子每相电路</a><span>题源 PDF 第 54 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>三对极时 n₀=1000 r/min，额定转差率为 0.04。用简化转子每相回路。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mn>20</mn><mi>s</mi></mrow><msqrt><mrow><msup><mn>0.02</mn><mn>2</mn></msup><mo>+</mo><mo stretchy="false">(</mo><mn>0.08</mn><mi>s</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">I_2(s)=\frac{20s}{\sqrt{0.02^2+(0.08s)^2}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo><mo>≈</mo><mn>242.54</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_2(1)\approx242.54\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mn>0.04</mn><mo stretchy="false">)</mo><mo>≈</mo><mn>39.50</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_2(0.04)\approx39.50\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>在 0≤s≤1 内，分子分母同除以 s 后，分母随 s 增大而减小，故最大值在起动 s=1。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-5">
+<h3><span class="problem-number">8.5</span> 轻度降压后的稳定工作点</h3>
+<p class="original-stem">三相异步电动机在一定负载转矩下运行时，如果电源电压略微降低，待稳定后电动机的转矩、电流和转速如何变化？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-5">转矩、机械特性与铭牌</a><span>题源 PDF 第 54 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>给定负载转矩，新的稳态仍需电磁转矩平衡负载转矩及损耗。固定转速时转矩大致随电压平方减小，所以电机会先减速。</p></li>
+<li><p>在正常稳定区，减速带来较大转差，转子电流与电磁转矩随之增大，直到重新平衡。典型结果为转矩近似原值、转速下降、电流增大，前提是仍能在稳定区运行。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-6">
+<h3><span class="problem-number">8.6</span> 铭牌接法与起动量</h3>
+<p class="original-stem">三相异步电动机的技术数据如下：电源电压 380/220V、 接法 Y/Δ、 PN=3kW、 nN=2960r/min、 频率为 50Hz、功率因数 0.88、效率 0.86、Ist/IN=7、Tst/TN=1.5、Tmax/TN=2.2。 （1）若电源的线电压为 220V 时，应如何联结？IN、Ist、TN、Tst、Tmax 为多少？（2）若电源的线电压为 380V 时，应如何联结？IN、Ist、TN、Tst、Tmax 又为多少？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-5">转矩、机械特性与铭牌</a><span>题源 PDF 第 54–55 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>220 V 线电压用 Δ，380 V 用 Y，使每相绕组都承受约 220 V。额定功率是轴输出。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>N</mi></msub><mo>=</mo><mfrac><mn>3000</mn><mrow><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mn>0.88</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>0.86</mn><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">I_N=\frac{3000}{\sqrt3U_L(0.88)(0.86)}</annotation></semantics></math></span></div></div></li>
+<li><p>220 V 时额定线电流约 10.40 A、起动约 72.82 A；380 V 时额定线电流约 6.02 A、起动约 42.16 A。两种额定接法的机械额定状态相同。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mi>N</mi></msub><mo>=</mo><mn>9550</mn><mfrac><mn>3</mn><mn>2960</mn></mfrac><mo>=</mo><mn>9.68</mn><mtext> </mtext><mrow><mi mathvariant="normal">N</mi><mo>⋅</mo><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">T_N=9550\frac{3}{2960}=9.68\,\mathrm{N\cdot m}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>=</mo><mn>14.52</mn><mtext> </mtext><mrow><mi mathvariant="normal">N</mi><mo>⋅</mo><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">T_{\mathrm{st}}=14.52\,\mathrm{N\cdot m}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mi>max</mi><mo>⁡</mo></msub><mo>=</mo><mn>21.29</mn><mtext> </mtext><mrow><mi mathvariant="normal">N</mi><mo>⋅</mo><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">T_{\max}=21.29\,\mathrm{N\cdot m}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-7">
+<h3><span class="problem-number">8.7</span> 额定转速、转矩和功率因数</h3>
+<p class="original-stem">四极三相异步电动机，额定功率 30 kW、额定电压 380 V，Δ 接、50 Hz。在额定负载下转差率 0.02、效率 90%、线电流 57.5 A。求（1）转子旋转磁场相对转子的转速；（2）额定转矩；（3）功率因数。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-5">转矩、机械特性与铭牌</a><span>题源 PDF 第 55 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>四极与 50 Hz 给 n₀=1500 r/min。转子场相对转子的机械转速是 sn₀，转子电流频率则是 sf₁。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>n</mi><mrow><mi>R</mi><mi mathvariant="normal">/</mi><mi>R</mi></mrow></msub><mo>=</mo><mn>0.02</mn><mo stretchy="false">(</mo><mn>1500</mn><mo stretchy="false">)</mo><mo>=</mo><mn>30</mn><mtext> </mtext><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></mrow><annotation encoding="application/x-tex">n_{R/R}=0.02(1500)=30\,\mathrm{r/min}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>n</mi><mi>N</mi></msub><mo>=</mo><mn>1470</mn><mtext> </mtext><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></mrow><annotation encoding="application/x-tex">n_N=1470\,\mathrm{r/min}</annotation></semantics></math></span></div></div></li>
+<li><p>额定轴转矩用轴输出 30 kW。功率因数是输入有功除以三相视在功率。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mi>N</mi></msub><mo>=</mo><mn>9550</mn><mfrac><mn>30</mn><mn>1470</mn></mfrac><mo>≈</mo><mn>194.90</mn><mtext> </mtext><mrow><mi mathvariant="normal">N</mi><mo>⋅</mo><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">T_N=9550\frac{30}{1470}\approx194.90\,\mathrm{N\cdot m}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>φ</mi><mo>=</mo><mfrac><mn>30000</mn><mrow><mn>0.9</mn><msqrt><mn>3</mn></msqrt><mo stretchy="false">(</mo><mn>380</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>57.5</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>≈</mo><mn>0.881</mn></mrow><annotation encoding="application/x-tex">\cos\varphi=\frac{30000}{0.9\sqrt3(380)(57.5)}\approx0.881</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 第（1）问给 1 Hz，量纲为电流频率；题问相对机械转速，答案是 30 r/min。</p>
+</div></details>
+</article>
+<article class="problem" id="q-8-8">
+<h3><span class="problem-number">8.8</span> 星三角起动能力</h3>
+<p class="original-stem">上题中电动机的 Tst/TN=1.2，Ist/IN=7，试求： （1）用 Y-Δ 换接起动时的起动电流和起动转矩； （2）当负载转矩为额定转矩的 60%和 25%时，电动机能否起动？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-3">降压起动</a><span>题源 PDF 第 55 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>直接 Δ 起动时 Iₛₜ=7×57.5，Tₛₜ=1.2×194.90。同一线压改用 Y 起动，线电流和起动转矩均变成原来的三分之一。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mi>I</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mfrac><mn>402.5</mn><mn>3</mn></mfrac><mo>≈</mo><mn>134.17</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I&#x27;_{\mathrm{st}}=\frac{402.5}{3}\approx134.17\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mi>T</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mfrac><mn>233.88</mn><mn>3</mn></mfrac><mo>≈</mo><mn>77.96</mn><mtext> </mtext><mrow><mi mathvariant="normal">N</mi><mo>⋅</mo><mi mathvariant="normal">m</mi></mrow></mrow><annotation encoding="application/x-tex">T&#x27;_{\mathrm{st}}=\frac{233.88}{3}\approx77.96\,\mathrm{N\cdot m}</annotation></semantics></math></span></div></div></li>
+<li><p>60% 额定对应约 116.94 N·m，超过起动转矩；25% 对应约 48.72 N·m，低于起动转矩。前者不能起动，后者按题设可以起动。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-8-9">
+<h3><span class="problem-number">8.9</span> 自耦变压器的两种起动电流</h3>
+<p class="original-stem">在上题中，如果采用自耦变压器降压起动，而使电动机的起动转矩为额定转矩的 85%， 试求： （1）自耦变压器的变比； （2）电动机的起动电流和线路上的起动电流各为多少？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-8-3">降压起动</a><span>题源 PDF 第 55–56 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>令 n=电源电压/电机端电压。锁转时起动转矩随电压平方变，先由目标转矩比求 n。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msubsup><mi>T</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><msub><mi>T</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub></mfrac><mo>=</mo><mfrac><mn>0.85</mn><mn>1.2</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">\frac{T&#x27;_{\mathrm{st}}}{T_{\mathrm{st}}}=\frac{0.85}{1.2}=\frac1{n^2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>n</mi><mo>=</mo><msqrt><mfrac><mn>1.2</mn><mn>0.85</mn></mfrac></msqrt><mo>≈</mo><mn>1.188</mn></mrow><annotation encoding="application/x-tex">n=\sqrt{\frac{1.2}{0.85}}\approx1.188</annotation></semantics></math></span></div></div></li>
+<li><p>电机端的锁转电流按电压比降一次；再由自耦变压器把电机端电流折回到电源侧，电源侧再降一次。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">r</mi></mrow></msub><mo>=</mo><mfrac><mn>402.5</mn><mi>n</mi></mfrac><mo>≈</mo><mn>338.76</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{\mathrm{motor}}=\frac{402.5}{n}\approx338.76\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">e</mi></mrow></msub><mo>=</mo><mfrac><mn>402.5</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo>≈</mo><mn>285.10</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{\mathrm{line}}=\frac{402.5}{n^2}\approx285.10\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>PDF 先把 n 四舍五入到 1.19，所以电流结果略低。</p></li>
+</ol>
+
+
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-7.html">← 上一章</a><a href="#top">回到题目目录 ↑</a><a href="./chapter-10.html">下一章 →</a></footer></main></div></div></body></html>

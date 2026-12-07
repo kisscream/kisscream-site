@@ -122,3 +122,6 @@ figcaption small { color: #60736a; }
   figure.wide a { overflow-x: auto; }
   figure.wide img { min-width: 465px; }
 }
+
+.tabs { display: flex; gap: .3rem; }
+.tabs a:not([aria-current]) { background: #173e34; color: #f1f6f0; }

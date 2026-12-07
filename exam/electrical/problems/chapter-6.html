@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 6 章原题 · 三相电路 | KissCream</title>
+<link rel="stylesheet" href="../notes.css">
+<link rel="stylesheet" href="./problems.css">
+</head><body id="top"><div class="wrap">
+<a class="breadcrumb" href="../../">← KissCream 备考</a>
+<header class="hero"><div><h1>电工与电子技术</h1><p>教材原题与逐步解析</p></div><nav class="tabs" aria-label="课程分栏"><a href="../">知识点</a><a href="./" aria-current="page">原题</a></nav></header>
+<div class="layout"><nav class="contents" aria-label="原题章节"><h2>原题章节</h2><ol><li><a href="./chapter-1.html"><span>01</span>电路元件与电路定律</a></li>
+<li><a href="./chapter-2.html"><span>02</span>电路的分析方法</a></li>
+<li><a href="./chapter-3.html"><span>03</span>电路的暂态分析</a></li>
+<li><a href="./chapter-4.html"><span>04</span>正弦交流电路</a></li>
+<li><a href="./chapter-5.html"><span>05</span>非正弦周期电流电路</a></li>
+<li><a aria-current="page" href="./chapter-6.html"><span>06</span>三相电路</a></li>
+<li><a href="./chapter-7.html"><span>07</span>磁路、铁心线圈与变压器</a></li>
+<li><a href="./chapter-8.html"><span>08</span>交流电动机</a></li>
+<li><a href="./chapter-10.html"><span>10</span>继电接触器控制系统</a></li></ol></nav>
+<main class="chapter problem-chapter"><header class="chapter-head"><a class="back-link" href="./">← 全部原题</a><h2>第 6 章 三相电路</h2><p>9 道原题。原 PDF 题号从 6.7 跳至 6.11。</p></header>
+<ul class="subtopics problem-jumps" aria-label="题号"><li><a href="#q-6-1">6.1</a></li><li><a href="#q-6-2">6.2</a></li><li><a href="#q-6-3">6.3</a></li><li><a href="#q-6-4">6.4</a></li><li><a href="#q-6-5">6.5</a></li><li><a href="#q-6-6">6.6</a></li><li><a href="#q-6-7">6.7</a></li><li><a href="#q-6-11">6.11</a></li><li><a href="#q-6-12">6.12</a></li></ul>
+<article class="problem" id="q-6-1">
+<h3><span class="problem-number">6.1</span> Y 和 Δ 负载线电流相加</h3>
+<p class="original-stem">电路如图所示，有两组三相对称负载，若电源线电压为 380V，则电流表读数为多少 A？</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-1-1.svg" aria-label="6.1 题图 · PDF 第 45 页，打开大图"><img src="./diagrams/6-1-1.svg" width="669" height="329" alt="6.1 题图 · PDF 第 45 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 45 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-3">三角形负载与线电流</a><span>题源 PDF 第 45–46 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>Y 的每相 10 Ω，Δ 每相 30 Ω 折成 Y 也是 10 Ω，两份都是同相的纯电阻支路。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mrow><mi>A</mi><mi>Y</mi></mrow></msub><mo>=</mo><msub><mi>I</mi><mrow><mi>A</mi><mi mathvariant="normal">Δ</mi></mrow></msub><mo>=</mo><mfrac><mn>380</mn><mrow><mn>10</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac><mo>≈</mo><mn>21.94</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{AY}=I_{A\Delta}=\frac{380}{10\sqrt3}\approx21.94\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>同相相量幅值可直接相加。教材把 380/√3 约为 220 V，因而报 44 A。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>A</mi></msub><mo>≈</mo><mn>43.88</mn><mtext> </mtext><mi mathvariant="normal">A</mi><mo>≃</mo><mn>44</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_A\approx43.88\,\mathrm A\simeq44\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-6-2">
+<h3><span class="problem-number">6.2</span> 由线电压异常判断绕组反接</h3>
+<p class="original-stem">有一台三相发电机，其绕组联成星形，每相额定电压为 220V。在一次试验时，用电压表量得相电压 UA=UB=UC=220V，而线电压则为 UAB=UCA=220V，UBC=380V，试问这种现象是如何造成的？</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-6-1">三相电动势与线电压</a><span>题源 PDF 第 46 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>相电压幅值都相等，故差异来自相位。BC 的 380 V 说明 B、C 仍互差 120°；异常的两线压都涉及 A 相。</p></li>
+<li><p>A 相绕组反接使该相相量转 180°。于是它与 B、C 的夹角都成了 60°，两个等长 220 V 相量相减得 220 V。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><msub><mi>U</mi><mrow><mi>C</mi><mi>A</mi></mrow></msub><mo>=</mo><mn>2</mn><mo stretchy="false">(</mo><mn>220</mn><mo stretchy="false">)</mo><mi>sin</mi><mo>⁡</mo><msup><mn>30</mn><mo>∘</mo></msup><mo>=</mo><mn>220</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_{AB}=U_{CA}=2(220)\sin30^\circ=220\,\mathrm V</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-6-3">
+<h3><span class="problem-number">6.3</span> 对称白炽灯组叠加单相日光灯</h3>
+<p class="original-stem">图示电源 380/220 V，三相四线。对称 Y 接白炽灯组总功率 180 W；C 相另接一盏额定 220 V、40 W、功率因数为 0.5 的日光灯。取 U̇_A=220∠0° V，求 İ_A、İ_B、İ_C、İ_N。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-3-1.svg" aria-label="6.3 题图 · PDF 第 46 页，打开大图"><img src="./diagrams/6-3-1.svg" width="410" height="338" alt="6.3 题图 · PDF 第 46 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 46 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-2">星形负载与中性点</a><span>题源 PDF 第 46 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>白炽灯每相 60 W，纯电阻电流为 60/220 A，分别与各相电压同相。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mn>0.273</mn><mi mathvariant="normal">∠</mi><msup><mn>0</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_A=0.273\angle0^\circ\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>=</mo><mn>0.273</mn><mi mathvariant="normal">∠</mi><mo stretchy="false">(</mo><mo>−</mo><msup><mn>120</mn><mo>∘</mo></msup><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_B=0.273\angle(-120^\circ)\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>C</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><mn>0.273</mn><mi mathvariant="normal">∠</mi><msup><mn>120</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I&#x27;_C=0.273\angle120^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>日光灯按感性解释，电流比 C 相电压落后 60°。将同一相的两支电流相量相加。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>C</mi><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msubsup><mo>=</mo><mfrac><mn>40</mn><mrow><mn>220</mn><mo stretchy="false">(</mo><mn>0.5</mn><mo stretchy="false">)</mo></mrow></mfrac><mi mathvariant="normal">∠</mi><msup><mn>60</mn><mo>∘</mo></msup><mo>=</mo><mn>0.364</mn><mi mathvariant="normal">∠</mi><msup><mn>60</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I&#x27;&#x27;_C=\frac{40}{220(0.5)}\angle60^\circ=0.364\angle60^\circ\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>C</mi></msub><mo>≈</mo><mn>0.553</mn><mi mathvariant="normal">∠</mi><msup><mn>85.3</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_C\approx0.553\angle85.3^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>三只白炽灯的相量在 N 线抵消，N 线只承担额外日光灯电流，方向按图取。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>N</mi></msub><mo>=</mo><mn>0.364</mn><mi mathvariant="normal">∠</mi><msup><mn>60</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_N=0.364\angle60^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-6-4">
+<h3><span class="problem-number">6.4</span> 三个等模不同相的负载</h3>
+<p class="original-stem">图示电路线电压为 380 V。（1）如果各相负载阻抗的数值都等于 10 Ω，是否为对称负载？（2）求各相电流，并用相量图求中性线电流；若其中性线电流参考箭头反向，结果如何？（3）求三相平均功率。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-4-1.svg" aria-label="6.4 题图 · PDF 第 47 页，打开大图"><img src="./diagrams/6-4-1.svg" width="321" height="265" alt="6.4 题图 · PDF 第 47 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 47 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-2">星形负载与中性点</a><span>题源 PDF 第 46–47 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>对称指复阻抗相等。这里 R、jX_L、−jX_C 三个阻抗的角不同，所以是不对称负载。按教材以相电压约 220 V 计算。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mn>22</mn><mi mathvariant="normal">∠</mi><msup><mn>0</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\dot I_A=22\angle0^\circ</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>=</mo><mn>22</mn><mi mathvariant="normal">∠</mi><msup><mn>150</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\dot I_B=22\angle150^\circ</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>C</mi></msub><mo>=</mo><mn>22</mn><mi mathvariant="normal">∠</mi><mo stretchy="false">(</mo><mo>−</mo><msup><mn>150</mn><mo>∘</mo></msup><mo stretchy="false">)</mo><mspace width="1em"/><mo stretchy="false">(</mo><mi mathvariant="normal">A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\dot I_C=22\angle(-150^\circ)\quad(\mathrm A)</annotation></semantics></math></span></div></div></li>
+<li><p>B、C 虚部相消，实部同向为负。N 参考反向则相量整体乘 −1。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>N</mi></msub><mo>=</mo><mn>22</mn><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msqrt><mn>3</mn></msqrt><mo stretchy="false">)</mo><mtext> </mtext><mi mathvariant="normal">A</mi><mo>≈</mo><mn>16.11</mn><mi mathvariant="normal">∠</mi><msup><mn>180</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_N=22(1-\sqrt3)\,\mathrm A\approx16.11\angle180^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>理想 L、C 的有功为零，只有 A 相电阻消耗有功。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><msup><mn>22</mn><mn>2</mn></msup><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mo>=</mo><mn>4840</mn><mtext> </mtext><mi mathvariant="normal">W</mi></mrow><annotation encoding="application/x-tex">P=22^2(10)=4840\,\mathrm W</annotation></semantics></math></span></div></div></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-4-phasor.svg" aria-label="6.4 三相电压、电流与中性线相量，打开大图"><img src="./diagrams/6-4-phasor.svg" width="600" height="235" alt="6.4 三相电压、电流与中性线相量" loading="lazy" decoding="async"></a><figcaption><strong>三相电压、电流与中性线相量</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-6-5">
+<h3><span class="problem-number">6.5</span> 感性 Y 与纯电阻 Δ 叠加</h3>
+<p class="original-stem">图示两组对称负载接在线电压 380 V 的三相电源上。求线电流 I₁。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-5-1.svg" aria-label="6.5 题图 · PDF 第 47 页，打开大图"><img src="./diagrams/6-5-1.svg" width="644" height="299" alt="6.5 题图 · PDF 第 47 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 47 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-3">三角形负载与线电流</a><span>题源 PDF 第 47 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>以 A 相电压为参考，Y 支路为 j10 Ω；Δ 每边电阻 38 Ω，AB 电流模为 380/38=10 A，超前 A 相电压 30°。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>Y</mi></mrow></msub><mo>≈</mo><mo>−</mo><mi>j</mi><mn>22</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_{AY}\approx-j22\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi mathvariant="normal">Δ</mi></mrow></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><mo stretchy="false">(</mo><mn>10</mn><mo stretchy="false">)</mo><mi mathvariant="normal">∠</mi><msup><mn>0</mn><mo>∘</mo></msup><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_{A\Delta}=\sqrt3(10)\angle0^\circ\,\mathrm A</annotation></semantics></math></span></div></div></li>
+<li><p>在 A 线上合成这两个相量，实虚部分别来自两组负载。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mn>10</mn><msqrt><mn>3</mn></msqrt><mo>−</mo><mi>j</mi><mn>22</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">\dot I_A=10\sqrt3-j22\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>A</mi></msub><mo>≈</mo><mn>28.0</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_A\approx28.0\,\mathrm A</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-6-6">
+<h3><span class="problem-number">6.6</span> 三角负载一相断开与一线断开</h3>
+<p class="original-stem">对称负载为 Δ 形。已知线电压 380 V、线电流 17.3 A、总功率 4.5 kW。求（1）每相电阻和感抗；（2）AB 相支路断开时各电流表读数和总功率；（3）A 线断开时各电流表读数和总功率。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-6-1.svg" aria-label="6.6 题图 · PDF 第 48 页，打开大图"><img src="./diagrams/6-6-1.svg" width="439" height="299" alt="6.6 题图 · PDF 第 48 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 48 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-4">三相功率</a><span>题源 PDF 第 47–48 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>正常时用三相功率求功率因数，再由线电流反求每相约 10 A、每相阻抗约 38 Ω。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>φ</mi><mo>=</mo><mfrac><mn>4500</mn><mrow><msqrt><mn>3</mn></msqrt><mo stretchy="false">(</mo><mn>380</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>17.3</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>≈</mo><mn>0.395</mn></mrow><annotation encoding="application/x-tex">\cos\varphi=\frac{4500}{\sqrt3(380)(17.3)}\approx0.395</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>R</mi><mo>≈</mo><mn>15.0</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R\approx15.0\,\Omega</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>≈</mo><mn>34.9</mn><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">X_L\approx34.9\,\Omega</annotation></semantics></math></span></div></div></li>
+<li><p>AB 支路断开后，AC、BC 仍各承受 380 V。A、B 线各约 10 A，C 线是两相量的差、约 17.3 A，总有功只剩两个相支路约 3.0 kW。</p></li>
+<li><p>A 线断开时，BC 直连一相阻抗，BA 与 AC 串成两倍阻抗，两个并联路径同相相加。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>A</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">I_A=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>B</mi></msub><mo>=</mo><msub><mi>I</mi><mi>C</mi></msub><mo>≈</mo><mn>10</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_B=I_C\approx10+5=15\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>≈</mo><mn>2.25</mn><mtext> </mtext><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">W</mi></mrow></mrow><annotation encoding="application/x-tex">P\approx2.25\,\mathrm{kW}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+
+</div></details>
+</article>
+<article class="problem" id="q-6-7">
+<h3><span class="problem-number">6.7</span> 三相星形电容补偿</h3>
+<p class="original-stem">工频对称三相 380 V 电源接图示两组对称负载。求（1）三相平均功率；（2）Δ 负载的功率因数；（3）把总功率因数提高至 0.9 时，每相最小电容（精确到 1 μF）。</p>
+<div class="given-equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mi mathvariant="normal">Δ</mi></msub><mo>=</mo><mn>15</mn><mo>+</mo><mi>j</mi><mn>15</mn><msqrt><mn>3</mn></msqrt><mtext> </mtext><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">Z_\Delta=15+j15\sqrt3\,\Omega</annotation></semantics></math></span></div></div>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-7-1.svg" aria-label="6.7 题图 · PDF 第 48 页，打开大图"><img src="./diagrams/6-7-1.svg" width="626" height="316" alt="6.7 题图 · PDF 第 48 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 48 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-4">三相功率</a><span>题源 PDF 第 48–49 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>Δ 的每相承受 380 V，阻抗 30∠60° Ω。用未舍入电流计算三相有功。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>P</mi></msub><mo>=</mo><mfrac><mn>380</mn><mn>30</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_P=\frac{380}{30}\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true">(</mo><mfrac><mn>380</mn><mn>30</mn></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup><mo stretchy="false">(</mo><mn>15</mn><mo stretchy="false">)</mo><mo>=</mo><mn>7220</mn><mtext> </mtext><mi mathvariant="normal">W</mi></mrow><annotation encoding="application/x-tex">P=3\left(\frac{380}{30}\right)^2(15)=7220\,\mathrm W</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><msub><mi>φ</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\cos\varphi_1=0.5</annotation></semantics></math></span></div></div></li>
+<li><p>目标功率因数 0.9 时，需减少的无功为 P(tan60°−tan(arccos0.9))。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Q</mi><mi>C</mi></msub><mo>≈</mo><mn>9008.6</mn><mtext> </mtext><mrow><mi mathvariant="normal">v</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow></mrow><annotation encoding="application/x-tex">Q_C\approx9008.6\,\mathrm{var}</annotation></semantics></math></span></div></div></li>
+<li><p>每相 Y 接电容承受 380/√3 V，所以三相 Q_C=ωU_L²C。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>=</mo><mfrac><mn>9008.6</mn><mrow><mn>2</mn><mi>π</mi><mo stretchy="false">(</mo><mn>50</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>380</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mfrac><mo>≈</mo><mn>198.6</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow><mtext> </mtext><mo>⇒</mo><mtext> </mtext><mn>199</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi><mi mathvariant="normal">/</mi><mtext>相</mtext></mrow></mrow><annotation encoding="application/x-tex">C=\frac{9008.6}{2\pi(50)(380)^2}\approx198.6\,\mathrm{\mu F}\ \Rightarrow\ 199\,\mathrm{\mu F/相}</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> PDF 前后使用 7260 W 与 7620 W 不一致，209 μF 由偏大的 7620 W 算出；这里按给定量直接复算。</p>
+</div></details>
+</article>
+<article class="problem" id="q-6-11">
+<h3><span class="problem-number">6.11</span> 用移相元件形成对称相电压</h3>
+<p class="original-stem">图示是小功率星形对称电阻负载从单相电源获得三相对称电压的电路。假设电阻 R=10Ω，电源频率=50Hz，求所需的 L 和 C 的数值。</p>
+
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-11-1.svg" aria-label="6.11 题图 · PDF 第 49 页，打开大图"><img src="./diagrams/6-11-1.svg" width="265" height="217" alt="6.11 题图 · PDF 第 49 页" loading="lazy" decoding="async"></a><figcaption><strong>题图 · PDF 第 49 页</strong></figcaption></figure>
+</div>
+<p class="extension">知识点延伸 <a href="../#topic-6-1">三相电动势与线电压</a><span>题源 PDF 第 49 页</span></p>
+<details class="answer"><summary>详细解析</summary><div class="answer-body">
+<ol class="steps">
+<li><p>按图把三个对称电阻负载的相电压画成相差 120° 的三个等长相量。电源跨接线电压，模为相电压的 √3 倍。</p></li>
+<li><p>L、C 的电压构成等边电压三角形，支路电流由 LC 的 ±90° 相移与电阻相电流构成等边电流三角形。因此 X_L=X_C=√3R。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>L</mi><mo>=</mo><mfrac><mrow><mn>10</mn><msqrt><mn>3</mn></msqrt></mrow><mrow><mn>2</mn><mi>π</mi><mo stretchy="false">(</mo><mn>50</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>≈</mo><mn>55.1</mn><mtext> </mtext><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">H</mi></mrow></mrow><annotation encoding="application/x-tex">L=\frac{10\sqrt3}{2\pi(50)}\approx55.1\,\mathrm{mH}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi><mo stretchy="false">(</mo><mn>50</mn><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>10</mn><msqrt><mn>3</mn></msqrt><mo stretchy="false">)</mo></mrow></mfrac><mo>≈</mo><mn>184</mn><mtext> </mtext><mrow><mi>μ</mi><mi mathvariant="normal">F</mi></mrow></mrow><annotation encoding="application/x-tex">C=\frac1{2\pi(50)(10\sqrt3)}\approx184\,\mathrm{\mu F}</annotation></semantics></math></span></div></div></li>
+<li><p>这种对称是在题给负载和频率下设计出来的，负载改变后不再自动保持。</p></li>
+</ol>
+<div class="diagram-grid single">
+<figure><a class="problem-image" href="./diagrams/6-11-2.svg" aria-label="6.11 相量解图 · PDF 第 49 页，打开大图"><img src="./diagrams/6-11-2.svg" width="558" height="400" alt="6.11 相量解图 · PDF 第 49 页" loading="lazy" decoding="async"></a><figcaption><strong>相量解图 · PDF 第 49 页</strong></figcaption></figure>
+</div>
+
+</div></details>
+</article>
+<article class="problem" id="q-6-12">
+<h3><span class="problem-number">6.12</span> 等条件的三相用铜量证明</h3>
+<p class="original-stem">在电压、输送功率、输送距离相同的情况下，不计线路损耗，则三相输电线路（设负载对称）的线缆材料为单相输电线路的 3/4，试证明之。</p>
+
+
+<p class="extension">知识点延伸 <a href="../#topic-6-4">三相功率</a><span>题源 PDF 第 49–50 页</span></p>
+<details class="answer"><summary>详细解析 <span class="caveat-badge">含题源说明</span></summary><div class="answer-body">
+<ol class="steps">
+<li><p>相同的线电压、输送有功和功率因数给出 I₁=√3I₃，其中下标分别指单相、三相。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><msub><mi>I</mi><mn>1</mn></msub><mi>cos</mi><mo>⁡</mo><mi>φ</mi><mo>=</mo><msqrt><mn>3</mn></msqrt><mi>U</mi><msub><mi>I</mi><mn>3</mn></msub><mi>cos</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">UI_1\cos\varphi=\sqrt3UI_3\cos\varphi</annotation></semantics></math></span></div></div></li>
+<li><p>再要求两种线路的总铜损相同。单相两根线、三相三根线，各根电阻分别是 r₁、r₃。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>2</mn><msubsup><mi>I</mi><mn>1</mn><mn>2</mn></msubsup><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><msubsup><mi>I</mi><mn>3</mn><mn>2</mn></msubsup><msub><mi>r</mi><mn>3</mn></msub><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mfrac><msub><mi>r</mi><mn>3</mn></msub><mn>2</mn></mfrac><mo separator="true">,</mo><mspace width="1em"/><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><msub><mi>A</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">2I_1^2r_1=3I_3^2r_3\ \Rightarrow\ r_1=\frac{r_3}{2},\quad A_1=2A_3</annotation></semantics></math></span></div></div></li>
+<li><p>线长和材料相同，用铜量正比于总截面积。</p><div class="equation"><div class="math-row"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msub><mi>M</mi><mn>3</mn></msub><msub><mi>M</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><msub><mi>A</mi><mn>3</mn></msub></mrow><mrow><mn>2</mn><msub><mi>A</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{M_3}{M_1}=\frac{3A_3}{2A_1}=\frac34</annotation></semantics></math></span></div></div></li>
+</ol>
+
+<p class="takeaway"><strong>题源说明</strong> 题面说“不计线路损耗”，但要唯一推出用铜量比例，必须再加相同允许铜损（及相同功率因数）的比较条件。这也是 PDF 解答实际使用的条件。</p>
+</div></details>
+</article>
+<footer class="chapter-footer"><a href="./chapter-5.html">← 上一章</a><a href="#top">回到题目目录 ↑</a><a href="./chapter-7.html">下一章 →</a></footer></main></div></div></body></html>

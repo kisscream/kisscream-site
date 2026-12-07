@@ -1,0 +1,28 @@
+.tabs { display:flex; gap:.3rem; }
+.tabs a { background:#173e34; color:#f1f6f0; }
+.tabs a[aria-current="page"] { background:var(--paper); color:#164838; }
+.chapter-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:.8rem; margin:1.2rem 0; }
+.problem-card { display:block; border:1px solid var(--line); padding:.95rem 1rem; border-radius:8px; color:var(--ink); background:#eef3ec; text-decoration:none; }
+.problem-card:hover { border-color:var(--green); background:#e4efe5; }
+.problem-card h3 { margin:.15rem 0; font-size:1.05rem; }
+.problem-card > span:last-child { color:var(--muted); font-size:.8rem; }
+.contents a[aria-current="page"] { background:#dce8dc; font-weight:750; }
+.back-link { display:block; margin-bottom:.45rem; font-size:.85rem; text-decoration:none; }
+.problem-jumps a { min-width:2.55rem; text-align:center; }
+.problem h3 { align-items:center; }
+.problem-number { color:#20513f; background:var(--mint); padding:.14rem .45rem; border-radius:5px; font-variant-numeric:tabular-nums; }
+.problem .original-stem { color:var(--ink); font-size:1rem; margin:.4rem 0 .75rem; }
+.problem .extension { display:flex; flex-wrap:wrap; align-items:baseline; gap:.35rem .55rem; font-size:.82rem; margin:.85rem 0 .6rem; }
+.extension span { margin-left:auto; color:var(--muted); }
+.answer { border:1px solid var(--line); border-radius:8px; background:#f6f8f3; }
+.answer summary { cursor:pointer; padding:.62rem .85rem; color:var(--green); font-weight:750; }
+.answer[open] summary { border-bottom:1px solid var(--line); }
+.answer-body { padding:.6rem .85rem .8rem; min-width:0; }
+.steps { margin:.15rem 0 .65rem; padding-left:1.45rem; }
+.steps li::marker { color:var(--green); font-variant-numeric:tabular-nums; font-weight:bold; }
+.steps li { padding:.1rem 0 .45rem .18rem; }
+.steps p { margin:.15rem 0 .35rem; }
+.caveat-badge { background:#f7e9e0; color:var(--red); border-radius:4px; font-size:.72rem; margin-left:.3rem; padding:.12rem .34rem; font-weight:650; }
+.given-equation { background:#f0f3eb; border-radius:5px; padding:.28rem .55rem; margin:.32rem 0; }
+.problem img { max-height:420px; object-fit:contain; }
+@media(max-width:620px) { .extension span { margin-left:0; flex-basis:100%; } .answer-body { padding-inline:.55rem; } .steps { padding-left:1.25rem; } }
