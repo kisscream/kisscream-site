@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 775 311" role="img" aria-label="10.4 直接起动和自锁的控制回路"><title>10.4 直接起动和自锁的控制回路</title><style>text{font:600 16px Arial,"Microsoft YaHei",sans-serif;fill:#17334b}.pol{fill:#a13a2e}.current{fill:#155b9c}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#155b9c"/></marker></defs><rect width="100%" height="100%" fill="#fffdfa"/>
+<text x="85" y="27" text-anchor="middle" class="">L1</text>
+<circle cx="85" cy="40" r="3" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<path d="M85 43V57l-8 15 M85 78V132l-8 15 M85 153V222l21 23" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="96" width="10" height="20" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<text x="131" y="27" text-anchor="middle" class="">L2</text>
+<circle cx="131" cy="40" r="3" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<path d="M131 43V57l-8 15 M131 78V132l-8 15 M131 153V222l0 23" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="126" y="96" width="10" height="20" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<text x="177" y="27" text-anchor="middle" class="">L3</text>
+<circle cx="177" cy="40" r="3" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<path d="M177 43V57l-8 15 M177 78V132l-8 15 M177 153V222l-21 23" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="172" y="96" width="10" height="20" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<path d="M74 67H183 M74 141H183" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="46" y="69" text-anchor="middle" class="">Q</text>
+<text x="43" y="109" text-anchor="middle" class="">FU</text>
+<text x="38" y="145" text-anchor="middle" class="">KM</text>
+<text x="40" y="197" text-anchor="middle" class="">FR</text>
+<rect x="80" y="185" width="10" height="20" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<rect x="172" y="185" width="10" height="20" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<circle cx="131" cy="269" r="29" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<text x="131" y="275" text-anchor="middle" class="">M 3∼</text>
+<text x="306" y="77" text-anchor="middle" class="">L</text>
+<text x="717" y="77" text-anchor="middle" class="">N</text>
+<path d="M306 83V129H322 M687 129H717V83" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M322 129H338 M364 129H380" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338 129v-8L364 129" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="351" y="112" text-anchor="middle" class="">SB₁ 停止</text>
+<path d="M438 129H454 M480 129H496" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 129l24 -10" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="467" y="112" text-anchor="middle" class="">SB₂ 启动</text>
+<rect x="561" y="117" width="24" height="24" fill="#fffdfa" stroke="#17334b" stroke-width="2.1"/>
+<text x="573" y="112" text-anchor="middle" class="">KM</text>
+<path d="M629 129H645 M671 129H687" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M645 129v-8L671 129" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="658" y="112" text-anchor="middle" class="">FR</text>
+<path d="M380 129H438 M496 129H561 M585 129H629 M404 129V205H438 M496 205H520V129" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M438 205H454 M480 205H496" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 205l24 -10" fill="none" stroke="#17334b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="467" y="188" text-anchor="middle" class="">KM 自锁</text>
+<circle cx="404" cy="129" r="2.65" fill="#17334b" stroke="#17334b" stroke-width="2.1"/>
+<circle cx="520" cy="129" r="2.65" fill="#17334b" stroke="#17334b" stroke-width="2.1"/>
+<text x="479" y="263" text-anchor="middle" class="">按下 SB₂ 起动，松手后由 KM 辅助触点保持</text>
+</svg>
