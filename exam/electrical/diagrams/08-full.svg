@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 208">
+<title>从非零初值出发的全响应</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M49 163H289" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M49 163V39" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="290" y="184" class="math" text-anchor="middle">t</text>
+<text x="44" y="32" class="math" text-anchor="middle">u꜀</text>
+<path d="M49 56H281" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="31" y="59" class="math" text-anchor="middle">U</text>
+<path d="M49.0 123.4L51.6 119.8L54.1 116.3L56.7 113.1L59.2 110.0L61.8 107.1L64.3 104.3L66.9 101.7L69.4 99.2L72.0 96.9L74.6 94.7L77.1 92.6L79.7 90.6L82.2 88.7L84.8 87.0L87.3 85.3L89.9 83.7L92.4 82.2L95.0 80.8L97.6 79.5L100.1 78.2L102.7 77.0L105.2 75.9L107.8 74.8L110.3 73.8L112.9 72.8L115.4 71.9L118.0 71.0L120.6 70.2L123.1 69.5L125.7 68.7L128.2 68.0L130.8 67.4L133.3 66.8L135.9 66.2L138.4 65.6L141.0 65.1L143.6 64.6L146.1 64.2L148.7 63.7L151.2 63.3L153.8 62.9L156.3 62.5L158.9 62.2L161.4 61.8L164.0 61.5L166.6 61.2L169.1 61.0L171.7 60.7L174.2 60.4L176.8 60.2L179.3 60.0L181.9 59.8L184.4 59.5L187.0 59.4L189.6 59.2L192.1 59.0L194.7 58.8L197.2 58.7L199.8 58.5L202.3 58.4L204.9 58.3L207.4 58.2L210.0 58.0L212.6 57.9L215.1 57.8L217.7 57.7L220.2 57.6L222.8 57.5L225.3 57.5L227.9 57.4L230.4 57.3L233.0 57.2L235.6 57.2L238.1 57.1L240.7 57.0L243.2 57.0L245.8 56.9L248.3 56.9L250.9 56.8L253.4 56.8L256.0 56.7L258.6 56.7L261.1 56.7L263.7 56.6L266.2 56.6L268.8 56.6L271.3 56.5L273.9 56.5L276.4 56.5L279.0 56.5" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="49" cy="123.41" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<text x="30" y="128.41" class="math" text-anchor="middle">U₀</text>
+</svg>

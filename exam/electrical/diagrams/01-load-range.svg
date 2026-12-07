@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 130">
+<title>从开路到短路</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M34 61L438 61" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="444" y="52" class="math blue" text-anchor="middle">I</text>
+<circle cx="55" cy="61" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="230" cy="61" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="409" cy="61" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<text x="55" y="91" class="" text-anchor="middle">开路</text>
+<text x="230" y="91" class="" text-anchor="middle">额定</text>
+<text x="409" y="91" class="" text-anchor="middle">短路</text>
+<text x="140" y="45" class="small" text-anchor="middle">轻载</text>
+<text x="320" y="45" class="small" text-anchor="middle">过载</text>
+<text x="55" y="112" class="math" text-anchor="middle">I = 0</text>
+<text x="230" y="112" class="math" text-anchor="middle">I = Iₙ</text>
+<text x="409" y="112" class="math" text-anchor="middle">I = Iₛ꜀</text>
+</svg>

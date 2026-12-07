@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 252">
+<title>三角形负载的线电流和相电流</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<g transform="translate(302.5 107) rotate(50.68370633538448)">
+<path d="M-74.96832664532403 0H-16 M16 0H74.96832664532403" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="329" y="107" class="math" text-anchor="middle">Zₐᵦ</text>
+<g transform="translate(254 165) rotate(180)">
+<path d="M-96 0H-16 M16 0H96" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="252" y="151" class="math" text-anchor="middle">Zᵦ꜀</text>
+<g transform="translate(206.5 107) rotate(-50.097399737979)">
+<path d="M-75.60588601425157 0H-16 M16 0H75.60588601425157" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="181" y="99" class="math" text-anchor="middle">Z꜀ₐ</text>
+<path d="M63 49H255 M350 165V226H63 M158 165v25H63" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="63" cy="49" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="44" y="55" class="math" text-anchor="middle">A</text>
+<circle cx="63" cy="226" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="44" y="232" class="math" text-anchor="middle">B</text>
+<circle cx="63" cy="190" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="44" y="196" class="math" text-anchor="middle">C</text>
+<path d="M103 35L183 35" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="145" y="25" class="math blue" text-anchor="middle">Iₐ</text>
+<path d="M88 213L137 213" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="109" y="205" class="math blue" text-anchor="middle">Iᵦ</text>
+<path d="M89 175L132 175" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="106" y="163" class="math blue" text-anchor="middle">I꜀</text>
+<path d="M284 64L316 103" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="343" y="67" class="math blue" text-anchor="middle">Iₐᵦ</text>
+<path d="M276 181L226 181" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="253" y="202" class="math blue" text-anchor="middle">Iᵦ꜀</text>
+<path d="M182 158L217 117" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="225" y="143" class="math blue" text-anchor="middle">I꜀ₐ</text>
+</svg>

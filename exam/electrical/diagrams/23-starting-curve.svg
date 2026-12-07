@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 235">
+<title>从机械特性读起动转矩</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M63 187H373" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M63 187V33" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="374" y="208" class="math" text-anchor="middle">T</text>
+<text x="58" y="26" class="math" text-anchor="middle">n</text>
+<path d="M63.0 48.0L88.4 49.5L113.4 51.1L137.7 52.6L161.0 54.2L183.0 55.7L203.6 57.3L222.6 58.8L239.9 60.4L255.3 61.9L269.0 63.4L281.0 65.0L291.2 66.5L299.9 68.1L307.1 69.6L312.9 71.2L317.5 72.7L321.0 74.3L323.5 75.8L325.0 77.3L325.8 78.9L326.0 80.4L325.5 82.0L324.5 83.5L323.1 85.1L321.4 86.6L319.3 88.2L317.0 89.7L314.4 91.2L311.7 92.8L308.9 94.3L305.9 95.9L302.9 97.4L299.8 99.0L296.6 100.5L293.5 102.1L290.3 103.6L287.1 105.1L284.0 106.7L280.8 108.2L277.7 109.8L274.6 111.3L271.6 112.9L268.6 114.4L265.6 116.0L262.7 117.5L259.8 119.0L257.0 120.6L254.3 122.1L251.6 123.7L248.9 125.2L246.3 126.8L243.7 128.3L241.2 129.9L238.8 131.4L236.4 132.9L234.1 134.5L231.8 136.0L229.5 137.6L227.3 139.1L225.2 140.7L223.1 142.2L221.0 143.8L219.0 145.3L217.0 146.8L215.1 148.4L213.2 149.9L211.3 151.5L209.5 153.0L207.8 154.6L206.0 156.1L204.3 157.7L202.7 159.2L201.1 160.7L199.5 162.3L197.9 163.8L196.4 165.4L194.9 166.9L193.4 168.5L192.0 170.0L190.6 171.6L189.2 173.1L187.8 174.6L186.5 176.2L185.2 177.7L183.9 179.3L182.7 180.8L181.4 182.4L180.2 183.9L179.1 185.5L177.9 187.0" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="181.97898971837282" cy="55.64500000000001" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M63 55.64500000000001H181.97898971837282V187" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="181.97898971837282" y="211" class="small" text-anchor="middle">Tₙ</text>
+<circle cx="326" cy="79.97" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M63 79.97H326V187" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="326" y="211" class="small" text-anchor="middle">Tₘₐₓ</text>
+<circle cx="177.90170006648304" cy="187" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M63 187H177.90170006648304V187" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="177.90170006648304" y="211" class="small" text-anchor="middle">Tₛₜ</text>
+<text x="39" y="50" class="math" text-anchor="middle">n₀</text>
+<text x="39" y="72" class="math" text-anchor="middle">nₙ</text>
+</svg>

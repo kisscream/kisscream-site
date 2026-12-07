@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 252">
+<title>三相四线制星形负载</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<g transform="translate(142 39) rotate(0)">
+<path d="M-29 0H-12 M12 0H29" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="140" y="21" class="math" text-anchor="middle">Uₐ</text>
+<g transform="translate(499 39) rotate(0)">
+<path d="M-30 0H-16 M16 0H30" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="498" y="21" class="math" text-anchor="middle">Zₐ</text>
+<path d="M171 39H469" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294 30L363 30" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="329" y="20" class="math blue" text-anchor="middle">Iₐ</text>
+<g transform="translate(142 103) rotate(0)">
+<path d="M-29 0H-12 M12 0H29" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="140" y="85" class="math" text-anchor="middle">Uᵦ</text>
+<g transform="translate(499 103) rotate(0)">
+<path d="M-30 0H-16 M16 0H30" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="498" y="85" class="math" text-anchor="middle">Zᵦ</text>
+<path d="M171 103H469" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294 94L363 94" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="329" y="84" class="math blue" text-anchor="middle">Iᵦ</text>
+<g transform="translate(142 169) rotate(0)">
+<path d="M-29 0H-12 M12 0H29" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="140" y="151" class="math" text-anchor="middle">U꜀</text>
+<g transform="translate(499 169) rotate(0)">
+<path d="M-30 0H-16 M16 0H30" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="498" y="151" class="math" text-anchor="middle">Z꜀</text>
+<path d="M171 169H469" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294 160L363 160" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="329" y="150" class="math blue" text-anchor="middle">I꜀</text>
+<path d="M113 39V224H529V39" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="113" cy="103" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="529" cy="103" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="113" cy="169" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="529" cy="169" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="113" cy="224" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="529" cy="224" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M367 213L295 213" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="332" y="203" class="math blue" text-anchor="middle">Iₙ</text>
+<text x="84" y="231" class="math" text-anchor="middle">N</text>
+<text x="553" y="231" class="math" text-anchor="middle">N′</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 307">
+<title>线电压与相电压的六个相量</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M212 149L278 149" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="300" y="155" class="math blue" text-anchor="middle">U̇ₐ</text>
+<path d="M212 149L179 206.15767664977295" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="168.00000000000003" y="228.6121593216773" class="math red" text-anchor="middle">U̇ᵦ</text>
+<path d="M212 149L179 91.84232335022705" fill="none" stroke="#08745d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="168.00000000000003" y="81.3878406783227" class="math blue" text-anchor="middle">U̇꜀</text>
+<circle cx="212" cy="149" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M212 149L310.726896031426 92" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="329.7794549146837" y="88.50000000000001" class="math blue" text-anchor="middle">U̇ₐᵦ</text>
+<path d="M212 149L212 263" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="212" y="288" class="math red" text-anchor="middle">U̇ᵦ꜀</text>
+<path d="M212 149L113.27310396857399 92" fill="none" stroke="#08745d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="94.22054508531633" y="88.50000000000001" class="math blue" text-anchor="middle">U̇꜀ₐ</text>
+<circle cx="212" cy="149" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M259 149A47 47 0 0 0 253 126" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="280" y="135" class="small" text-anchor="middle">30°</text>
+</svg>

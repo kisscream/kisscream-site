@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 106">
+<title>激励、电路与响应</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<rect x="20" y="30" width="110" height="43" fill="#eaf2f8" stroke="#193148" stroke-width="2" rx="1"/>
+<text x="75" y="57" class="" text-anchor="middle">激励 x</text>
+<rect x="164" y="30" width="110" height="43" fill="#eaf2f8" stroke="#193148" stroke-width="2" rx="1"/>
+<text x="219" y="57" class="" text-anchor="middle">电路 f</text>
+<rect x="310" y="30" width="110" height="43" fill="#eaf2f8" stroke="#193148" stroke-width="2" rx="1"/>
+<text x="365" y="57" class="" text-anchor="middle">响应 y</text>
+<path d="M130 52L160 52" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M274 52L306 52" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</svg>

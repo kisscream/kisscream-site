@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 231">
+<title>星形电源的三相四线引出</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<g transform="translate(105 74.5) rotate(-90)">
+<path d="M-37.5 0H-12 M12 0H37.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="74" y="74" class="math" text-anchor="middle">eₐ</text>
+<g transform="translate(81 146.5) rotate(124.82448915695679)">
+<path d="M-42.0267771783657 0H-12 M12 0H42.0267771783657" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="37" y="142" class="math" text-anchor="middle">e꜀</text>
+<g transform="translate(143.5 134) rotate(29.744881296942225)">
+<path d="M-44.34241761564202 0H-12 M12 0H44.34241761564202" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="152" y="124" class="math" text-anchor="middle">eᵦ</text>
+<path d="M105 37H420 M105 112H420 M182 156H420 M57 181v22H420" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="105" cy="112" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="420" cy="37" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="444" y="43" class="math blue" text-anchor="middle">A</text>
+<circle cx="420" cy="112" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="444" y="118" class="math blue" text-anchor="middle">N</text>
+<circle cx="420" cy="156" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="444" y="162" class="math blue" text-anchor="middle">B</text>
+<circle cx="420" cy="203" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="444" y="209" class="math blue" text-anchor="middle">C</text>
+<text x="91" y="110" class="math" text-anchor="middle">N</text>
+<text x="125" y="50" class="math red" text-anchor="middle">+</text>
+<text x="137" y="146" class="math red" text-anchor="middle">+</text>
+<text x="68" y="179" class="math red" text-anchor="middle">+</text>
+</svg>

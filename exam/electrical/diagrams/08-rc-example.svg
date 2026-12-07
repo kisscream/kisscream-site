@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 221">
+<title>开关断开后的电容放电例图</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M48 60H173 M48 177H442 M243 60H333" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(208 60) rotate(0)">
+<path d="M-35 0H-17 M17 0H35" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="208" y="46" class="math" text-anchor="middle">S</text>
+<g transform="translate(48 118.5) rotate(-90)">
+<path d="M-58.5 0H-12 M12 0H58.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="24" y="123" class="math" text-anchor="middle">1 A</text>
+<g transform="translate(118 118.5) rotate(90)">
+<path d="M-58.5 0H-16 M16 0H58.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="164" y="123.5" class="math" text-anchor="middle">R₁  6 Ω</text>
+<g transform="translate(294 118.5) rotate(90)">
+<path d="M-58.5 0H-16 M16 0H58.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="252" y="123.5" class="math" text-anchor="middle">R₂  6 Ω</text>
+<g transform="translate(387.5 60) rotate(0)">
+<path d="M-54.5 0H-16 M16 0H54.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="386" y="44" class="math" text-anchor="middle">R₃  2 Ω</text>
+<g transform="translate(442 118.5) rotate(90)">
+<path d="M-58.5 0H-5 M5 0H58.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="475" y="123.5" class="math" text-anchor="middle">0.25 F</text>
+<circle cx="118" cy="60" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="118" cy="177" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="294" cy="60" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="294" cy="177" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<text x="474" y="91" class="math red" text-anchor="middle">+</text>
+<text x="474" y="152" class="math red" text-anchor="middle">−</text>
+<text x="447" y="201" class="math red" text-anchor="middle">u꜀</text>
+</svg>

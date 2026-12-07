@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 201">
+<title>复杂 RC 电路与戴维宁等效</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M53 78V39H90 M176 39H236V111 M53 94H80 M131 94H150 M150 94H181 M225 94H236 M53 157H236" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(110.5 39) rotate(0)">
+<path d="M-20.5 0H-16 M16 0H20.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<g transform="translate(153.5 39) rotate(0)">
+<path d="M-22.5 0H-17 M17 0H22.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="151" y="24" class="math" text-anchor="middle">S</text>
+<g transform="translate(105.5 94) rotate(0)">
+<path d="M-25.5 0H-16 M16 0H25.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<g transform="translate(203 94) rotate(0)">
+<path d="M-22 0H-16 M16 0H22" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<g transform="translate(53 117.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="29" y="122.5" class="math" text-anchor="middle">6 V</text>
+<text x="29" y="94.5" class="math red" text-anchor="middle">+</text>
+<text x="29" y="146.5" class="math red" text-anchor="middle">−</text>
+<g transform="translate(150 125.5) rotate(90)">
+<path d="M-31.5 0H-5 M5 0H31.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="174" y="130.5" class="math" text-anchor="middle">C</text>
+<g transform="translate(236 134) rotate(90)">
+<path d="M-23 0H-16 M16 0H23" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<circle cx="150" cy="94" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="150" cy="157" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="236" cy="94" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M266 100L353 100" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="310" y="83" class="math blue" text-anchor="middle">戴维宁</text>
+<path d="M417 58H469 M519 58H565 M417 159H565" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(494 58) rotate(0)">
+<path d="M-25 0H-17 M17 0H25" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="495" y="39" class="math" text-anchor="middle">S</text>
+<g transform="translate(417 108.5) rotate(90)">
+<path d="M-50.5 0H-12 M12 0H50.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="385" y="113.5" class="math" text-anchor="middle">Uₜₕ</text>
+<text x="385" y="85.5" class="math red" text-anchor="middle">+</text>
+<text x="385" y="137.5" class="math red" text-anchor="middle">−</text>
+<g transform="translate(565 82.5) rotate(90)">
+<path d="M-24.5 0H-16 M16 0H24.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="596" y="87.5" class="math" text-anchor="middle">Rₜₕ</text>
+<g transform="translate(565 133) rotate(90)">
+<path d="M-26 0H-5 M5 0H26" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="587" y="138" class="math" text-anchor="middle">C</text>
+<text x="602" y="125" class="math red" text-anchor="middle">+</text>
+<text x="602" y="151" class="math red" text-anchor="middle">−</text>
+</svg>

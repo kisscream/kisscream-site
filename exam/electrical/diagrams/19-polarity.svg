@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 187">
+<title>同名端与异名端</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M175 39V150 M181 39V150" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 45H147q28 5 0 12q28 6 0 12q28 6 0 12H70 M248 110H206q-28 6 0 12q-28 6 0 12q-28 7 0 12H248" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="45" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="70" cy="81" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="248" cy="110" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="248" cy="146" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="58" y="50" class="math" text-anchor="middle">1</text>
+<text x="58" y="86" class="math" text-anchor="middle">2</text>
+<text x="262" y="115" class="math" text-anchor="middle">3</text>
+<text x="262" y="151" class="math" text-anchor="middle">4</text>
+<circle cx="101" cy="37" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="226" cy="102" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<text x="308" y="78" class="small blue" text-anchor="middle">1、3 同名</text>
+<text x="308" y="106" class="small" text-anchor="middle">1、4 异名</text>
+</svg>

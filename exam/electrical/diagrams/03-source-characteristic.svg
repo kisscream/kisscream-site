@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235">
+<title>实际电压源的外特性</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M65 184H347" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<path d="M65 184V43" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="348" y="205" class="math" text-anchor="middle">I</text>
+<text x="60" y="36" class="math" text-anchor="middle">U</text>
+<path d="M65 59L294 184" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 59H36" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="45" y="64" class="math" text-anchor="middle">E</text>
+<text x="287" y="210" class="math" text-anchor="middle">E/R₀</text>
+<circle cx="65" cy="59" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="294" cy="184" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+</svg>

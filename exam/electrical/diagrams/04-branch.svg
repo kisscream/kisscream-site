@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 204">
+<title>支路含理想电流源时的列式</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M68 49H329 M68 163H329" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(68 106) rotate(90)">
+<path d="M-57 0H-12 M12 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="38" y="111" class="math" text-anchor="middle">Iₛ</text>
+<g transform="translate(180 106) rotate(90)">
+<path d="M-57 0H-16 M16 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="204" y="111" class="math" text-anchor="middle">R₁</text>
+<circle cx="180" cy="49" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="180" cy="163" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(329 75) rotate(90)">
+<path d="M-26 0H-16 M16 0H26" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="358" y="80" class="math" text-anchor="middle">R₂</text>
+<g transform="translate(329 132) rotate(90)">
+<path d="M-31 0H-12 M12 0H31" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="358" y="137" class="math" text-anchor="middle">E</text>
+<text x="358" y="109" class="math red" text-anchor="middle">+</text>
+<text x="358" y="161" class="math red" text-anchor="middle">−</text>
+<text x="180" y="36" class="math" text-anchor="middle">a</text>
+<text x="180" y="188" class="math" text-anchor="middle">b</text>
+<path d="M156 42L98 42" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="125" y="29" class="math blue" text-anchor="middle">Iₛ</text>
+<path d="M292 42L216 42" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="253" y="29" class="math blue" text-anchor="middle">I₂</text>
+<path d="M166 78L166 125" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="146" y="109" class="math blue" text-anchor="middle">I₁</text>
+<path d="M211 127Q224 67 274 95" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586 285">
+<title>常用控制元件图形符号</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<g transform="translate(58 61.5) rotate(90)">
+<path d="M-37.5 0H-17 M17 0H37.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<g transform="translate(97 61.5) rotate(90)">
+<path d="M-37.5 0H-17 M17 0H37.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<g transform="translate(136 61.5) rotate(90)">
+<path d="M-37.5 0H-17 M17 0H37.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<path d="M48 58H148" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<g transform="translate(273.5 62) rotate(0)">
+<path d="M-54.5 0H-15 M15 0H54.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-15 0l26 -11" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0v13" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</g>
+<text x="274" y="35" class="math" text-anchor="middle">SB</text>
+<g transform="translate(466 62) rotate(0)">
+<path d="M-55 0H-15 M15 0H55" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-15 0v-9 L15 0" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0v13" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</g>
+<text x="468" y="35" class="math" text-anchor="middle">SB</text>
+<text x="97" y="124" class="small" text-anchor="middle">三极组合开关 QS</text>
+<text x="274" y="112" class="small" text-anchor="middle">常开（动合）</text>
+<text x="468" y="112" class="small" text-anchor="middle">常闭（动断）</text>
+<g transform="translate(81.5 187) rotate(0)">
+<path d="M-46.5 0H-13 M13 0H46.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-13 0v-9h26v9" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="82" y="167" class="math" text-anchor="middle">FR</text>
+<g transform="translate(207.5 187) rotate(0)">
+<path d="M-41.5 0H-15 M15 0H41.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-15 0v-9 L15 0" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0v13" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+</g>
+<text x="207" y="163" class="math" text-anchor="middle">FR</text>
+<path d="M100 168h80v13" fill="none" stroke="#8796a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<g transform="translate(349 187) rotate(0)">
+<path d="M-46 0H-16 M16 0H46" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#fffdfa" stroke="#193148" stroke-width="2" rx="1"/>
+<path d="M-16 0H16" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="349" y="164" class="math" text-anchor="middle">FU</text>
+<circle cx="482" cy="192" r="32" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="482" y="187" class="math" text-anchor="middle">M</text>
+<text x="482" y="207" class="small" text-anchor="middle">3~</text>
+<text x="82" y="245" class="small" text-anchor="middle">FR 发热元件</text>
+<text x="207" y="245" class="small" text-anchor="middle">FR 常闭触点</text>
+<text x="350" y="245" class="small" text-anchor="middle">熔断器</text>
+<text x="482" y="245" class="small" text-anchor="middle">三相电动机</text>
+</svg>

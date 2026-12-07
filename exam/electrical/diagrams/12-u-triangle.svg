@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 206">
+<title>电压三角形</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M57 159L265 159" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="157" y="186" class="math blue" text-anchor="middle">Uᵣ</text>
+<path d="M265 159L265 56" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="309" y="112" class="math red" text-anchor="middle">Uₗ − U꜀</text>
+<path d="M57 159L265 56" fill="none" stroke="#08745d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="163" y="94" class="math blue" text-anchor="middle">U</text>
+<path d="M108 159Q109 147 103 137" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="130" y="145" class="math red" text-anchor="middle">φ</text>
+</svg>

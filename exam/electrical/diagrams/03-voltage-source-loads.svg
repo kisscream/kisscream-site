@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 187">
+<title>外电路改变电压源电流</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M53 42H172 M53 142H172" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(53 92) rotate(90)">
+<path d="M-50 0H-12 M12 0H50" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="27" y="97" class="math" text-anchor="middle">5 V</text>
+<text x="27" y="69" class="math red" text-anchor="middle">+</text>
+<text x="27" y="121" class="math red" text-anchor="middle">−</text>
+<g transform="translate(172 65.5) rotate(90)">
+<path d="M-23.5 0H-12 M12 0H23.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="208" y="72" class="math" text-anchor="middle">10 V</text>
+<text x="188" y="55" class="math red" text-anchor="middle">+</text>
+<text x="188" y="92" class="math red" text-anchor="middle">−</text>
+<g transform="translate(172 115.5) rotate(90)">
+<path d="M-26.5 0H-16 M16 0H26.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="207" y="120.5" class="math" text-anchor="middle">1 Ω</text>
+<path d="M74 32L151 32" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="109" y="21" class="math blue" text-anchor="middle">I = −5 A</text>
+<path d="M326 43h87 M326 142h87" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(326 92.5) rotate(90)">
+<path d="M-49.5 0H-12 M12 0H49.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="292" y="97.5" class="math" text-anchor="middle">5 V</text>
+<text x="292" y="69.5" class="math red" text-anchor="middle">+</text>
+<text x="292" y="121.5" class="math red" text-anchor="middle">−</text>
+<circle cx="413" cy="43" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="413" cy="142" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<text x="369" y="83" class="math blue" text-anchor="middle">I = 0</text>
+<text x="367" y="120" class="small" text-anchor="middle">开路</text>
+</svg>

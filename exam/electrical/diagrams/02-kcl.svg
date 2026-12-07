@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 194">
+<title>基尔霍夫电流定律的两幅草图</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M45 47L125 90L208 65 M45 145L125 90V155" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="125" cy="90" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M52 42L101 68" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="60" y="29" class="math blue" text-anchor="middle">I₂</text>
+<path d="M59 149L102 118" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="61" y="125" class="math blue" text-anchor="middle">I₁</text>
+<path d="M137 150L137 106" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="156" y="151" class="math blue" text-anchor="middle">I₃</text>
+<path d="M144 76L198 58" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="194" y="40" class="math blue" text-anchor="middle">I₄</text>
+<path d="M276 144L345 44 421 144Z" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 69L288 129" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="296" y="88" class="math blue" text-anchor="middle">I₃</text>
+<path d="M300 155L397 155" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="350" y="181" class="math blue" text-anchor="middle">I₂</text>
+<path d="M410 118L364 60" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="410" y="82" class="math blue" text-anchor="middle">I₁</text>
+</svg>

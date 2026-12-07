@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 260">
+<title>异步电动机定子、转子与三相绕组</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<circle cx="199" cy="116" r="89" fill="#e6eef5" stroke="#193148" stroke-width="2"/>
+<circle cx="199" cy="116" r="57" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="199" cy="116" r="45" fill="#dbeee8" stroke="#193148" stroke-width="2"/>
+<text x="199" y="48" class="small" text-anchor="middle">A ⊙</text>
+<text x="262.219854476264" y="84.5" class="small" text-anchor="middle">Z ⊙</text>
+<text x="262.219854476264" y="157.5" class="small" text-anchor="middle">B ⊗</text>
+<text x="199" y="194" class="small" text-anchor="middle">X ⊗</text>
+<text x="135.78014552373597" y="157.5" class="small" text-anchor="middle">C ⊗</text>
+<text x="135.780145523736" y="84.5" class="small" text-anchor="middle">Y ⊙</text>
+<path d="M174 115A27 27 0 0 1 222 109" fill="none" stroke="#a73d29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<circle cx="199" cy="116" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<path d="M141 183l-26 36h168l-24-36 M124 219v14h45v-14 M230 219v14h45v-14" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M335 99L271 103" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="358" y="104" class="" text-anchor="middle">定子</text>
+<path d="M81 154L159 141" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="55" y="159" class="" text-anchor="middle">转子</text>
+<path d="M330 40L250 57" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="368" y="34" class="small" text-anchor="middle">三相定子绕组</text>
+</svg>

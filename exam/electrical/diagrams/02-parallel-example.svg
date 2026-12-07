@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 193">
+<title>10 V 电压源、2 A 电流源与 20 Ω 并联</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M28 52H165 M28 131H165" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(28 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="11" y="96.5" class="math" text-anchor="middle">10 V</text>
+<text x="11" y="68.5" class="math red" text-anchor="middle">+</text>
+<text x="11" y="120.5" class="math red" text-anchor="middle">−</text>
+<g transform="translate(97 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="126" y="96.5" class="math" text-anchor="middle">2 A</text>
+<circle cx="97" cy="52" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="97" cy="131" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(165 91.5) rotate(90)">
+<path d="M-39.5 0H-16 M16 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="199" y="96.5" class="math" text-anchor="middle">20 Ω</text>
+<text x="96" y="184" class="small" text-anchor="middle">原电路</text>
+<path d="M242 52H379 M242 131H379" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(242 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="225" y="96.5" class="math" text-anchor="middle">10 V</text>
+<text x="225" y="68.5" class="math red" text-anchor="middle">+</text>
+<text x="225" y="120.5" class="math red" text-anchor="middle">−</text>
+<g transform="translate(311 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="340" y="96.5" class="math" text-anchor="middle">2 A</text>
+<circle cx="311" cy="52" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="311" cy="131" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(379 91.5) rotate(90)">
+<path d="M-39.5 0H-16 M16 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="413" y="96.5" class="math" text-anchor="middle">20 Ω</text>
+<text x="392" y="50" class="math red" text-anchor="middle">+</text>
+<text x="392" y="137" class="math red" text-anchor="middle">−</text>
+<text x="310" y="184" class="small" text-anchor="middle">同一端电压</text>
+<path d="M456 52H593 M456 131H593" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(456 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="439" y="96.5" class="math" text-anchor="middle">10 V</text>
+<text x="439" y="68.5" class="math red" text-anchor="middle">+</text>
+<text x="439" y="120.5" class="math red" text-anchor="middle">−</text>
+<g transform="translate(525 91.5) rotate(90)">
+<path d="M-39.5 0H-12 M12 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="554" y="96.5" class="math" text-anchor="middle">2 A</text>
+<circle cx="525" cy="52" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="525" cy="131" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(593 91.5) rotate(90)">
+<path d="M-39.5 0H-16 M16 0H39.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="627" y="96.5" class="math" text-anchor="middle">20 Ω</text>
+<text x="606" y="50" class="math red" text-anchor="middle">+</text>
+<text x="606" y="137" class="math red" text-anchor="middle">−</text>
+<path d="M567 142L539 142" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="569" y="164" class="math blue" text-anchor="middle">0.5 A</text>
+<path d="M512 142L471 142" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="489" y="164" class="math blue" text-anchor="middle">2.5 A</text>
+<text x="524" y="184" class="small" text-anchor="middle">标出支路电流</text>
+</svg>

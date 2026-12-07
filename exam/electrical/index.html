@@ -2,334 +2,761 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="KissCream 电工与电子技术课程的分章知识点、公式和电路图。">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KissCream 电工与电子技术手写笔记图解，包含电路、相量和特性曲线，以及分章定理和公式。">
   <title>电工与电子技术 · 知识点 | KissCream</title>
   <link rel="stylesheet" href="./notes.css">
 </head>
 <body id="top">
 <div class="wrap">
-  <a class="breadcrumb" href="../">← 备考的KIssCream</a>
+  <a class="breadcrumb" href="../">← KissCream 备考</a>
   <header class="hero">
-    <h1>电工与电子技术</h1>
-    <p>第 1–4 章、第 7–9 章。根据现有 PPT 整理，课件重点沿用 PPT 的星标。</p>
-    <nav class="tabs" aria-label="电工与电子技术分栏">
-      <a href="./" aria-current="page">知识点</a>
-    </nav>
+    <div>
+      <h1>电工与电子技术</h1>
+      <p>按手写笔记复习电路、相量与电机。小节编号参照随笔记提供的教材目录。</p>
+    </div>
+    <nav class="tabs" aria-label="课程分栏"><a href="./" aria-current="page">知识点</a></nav>
   </header>
   <div class="layout">
     <nav class="contents" aria-labelledby="contents-heading">
       <h2 id="contents-heading">章节目录</h2>
       <ol>
-        <li><a href="#chapter-1"><span>第 1 章</span>电路的基本概念与基本定律</a></li>
-        <li><a href="#chapter-2"><span>第 2 章</span>电路的分析方法</a></li>
-        <li><a href="#chapter-3"><span>第 3 章</span>电路的暂态分析</a></li>
-        <li><a href="#chapter-4"><span>第 4 章</span>正弦交流电路</a></li>
-        <li><a href="#chapter-7"><span>第 7 章</span>磁路与铁心线圈电路</a></li>
-        <li><a href="#chapter-8"><span>第 8 章</span>交流电动机</a></li>
-        <li><a href="#chapter-9"><span>第 9 章</span>继电接触器控制系统</a></li>
+        <li><a href="#chapter-1"><span>01</span>电路元件与电路定律</a></li>
+        <li><a href="#chapter-2"><span>02</span>电路的分析方法</a></li>
+        <li><a href="#chapter-3"><span>03</span>电路的暂态分析</a></li>
+        <li><a href="#chapter-4"><span>04</span>正弦交流电路</a></li>
+        <li><a href="#chapter-6"><span>06</span>三相电路</a></li>
+        <li><a href="#chapter-7"><span>07</span>磁路、铁心线圈与变压器</a></li>
+        <li><a href="#chapter-8"><span>08</span>交流电动机</a></li>
+        <li><a href="#chapter-9"><span>09</span>继电接触器控制系统</a></li>
       </ol>
     </nav>
     <main id="notes">
       <section class="chapter" id="chapter-1" aria-labelledby="heading-1">
-        <h2 id="heading-1"><span>第 1 章</span>电路的基本概念与基本定律</h2>
-        <p class="intro">先定参考方向，再列元件方程和 KCL、KVL。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 1 章</span>
+          <h2 id="heading-1">电路元件与电路定律</h2>
+          <p>参考方向、工作状态与基尔霍夫定律</p>
+        </header>
         <ul class="subtopics" aria-label="第 1 章小节">
-          <li><a href="#topic-1-1">1.1–1.2 电路组成与电路模型</a></li>
-          <li><a href="#topic-1-2">1.3–1.4 参考方向、欧姆定律与功率</a></li>
-          <li><a href="#topic-1-3">1.5 有载、开路与短路</a></li>
-          <li><a href="#topic-1-4">1.6 基尔霍夫定律</a></li>
-          <li><a href="#topic-1-5">1.7 电位与电压</a></li>
+          <li><a href="#topic-1-1">1.1 电路和电路模型</a></li>
+          <li><a href="#topic-1-2">1.2–1.3 参考方向、欧姆定律与功率</a></li>
+          <li><a href="#topic-1-3">1.4 有载、开路与短路</a></li>
+          <li><a href="#topic-1-4">1.5 KCL 与 KVL</a></li>
+          <li><a href="#topic-1-5">1.2.3 电位计算</a></li>
         </ul>
         <article id="topic-1-1">
-          <h3><span class="section-number">1.1–1.2</span> 电路组成与电路模型</h3>
-          <p>电源提供电能或信号，中间环节负责传输、分配或处理，负载消耗或转换能量。电源给出<strong>激励</strong>，各支路出现的电压和电流是<strong>响应</strong>。建模时可按题意用理想电阻、电感、电容和电源表示实际装置。</p>
+          <h3><span class="section-number">1.1</span> 电路和电路模型</h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-01-excitation" data-note-page="1">
+            <a href="./diagrams/01-excitation.svg" aria-label="查看大图：激励、电路与响应"><img src="./diagrams/01-excitation.svg" width="440" height="106" alt="激励、电路与响应" loading="lazy" decoding="async"></a>
+            <figcaption><strong>激励、电路与响应</strong><span>输入是激励，电路决定输入到响应的关系。</span><small>笔记第 1 页</small></figcaption>
+          </figure>
+          </div>
+          <p>电源提供电能或信号，负载消耗或转换能量，中间环节负责传输、分配或处理信号。</p>
         </article>
         <article id="topic-1-2">
-          <h3><span class="section-number">1.3–1.4</span> 参考方向、欧姆定律与功率 <span class="priority">课件重点</span></h3>
-          <p>先标电压的正负端和电流箭头。电流求得负值，实际方向与箭头相反。U<sub>ab</sub> = V<sub>a</sub> − V<sub>b</sub>，改变下标顺序会改变符号。</p>
-          <p class="formula">电流从电压正端流入　U = RI，吸收功率 p = UI</p>
-          <p class="formula">电流从电压负端流入　U = −RI，吸收功率 p = −UI</p>
-          <p>电阻在关联参考方向下吸收功率 R I²。使用 p = UI 前先检查箭头是否进入正端。关联方向下 p &lt; 0 表示该元件对外供能。</p>
-          <figure>
-            <a href="./figures/ohm.webp" aria-label="查看大图：关联与非关联参考方向"><img src="./figures/ohm.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="关联与非关联参考方向"></a>
-            <figcaption><strong>关联与非关联参考方向</strong>第 1 章 PPT，第 27 页。上图 U = RI，下图 U = −RI。</figcaption>
+          <h3><span class="section-number">1.2–1.3</span> 参考方向、欧姆定律与功率 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-01-ideal-sources" data-note-page="1">
+            <a href="./diagrams/01-ideal-sources.svg" aria-label="查看大图：两种理想电源符号"><img src="./diagrams/01-ideal-sources.svg" width="440" height="120" alt="两种理想电源符号" loading="lazy" decoding="async"></a>
+            <figcaption><strong>两种理想电源符号</strong><span>电压源约束端电压，电流源约束支路电流。</span><small>笔记第 1 页</small></figcaption>
           </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">d</mi><mi>q</mi></mrow><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">i=\frac{\mathrm dq}{\mathrm dt}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><msub><mi>V</mi><mi>a</mi></msub><mo>−</mo><msub><mi>V</mi><mi>b</mi></msub></mrow><annotation encoding="application/x-tex">U_{ab}=V_a-V_b</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">电流参考箭头从电压正端进入</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mi>R</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">U=RI</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>p</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mi>U</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">p_{\mathrm{abs}}=UI</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">电流参考箭头从电压负端进入</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mo>−</mo><mi>R</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">U=-RI</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>p</mi><mrow><mi mathvariant="normal">a</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mo>−</mo><mi>U</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">p_{\mathrm{abs}}=-UI</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">先定箭头和极性，再看计算结果的正负。正吸收功率表示吸能，负吸收功率表示供能。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/ohm.webp" aria-label="查看大图：关联与非关联参考方向"><img src="./figures/ohm.webp" alt="关联与非关联参考方向" loading="lazy" decoding="async"></a><figcaption><strong>关联与非关联参考方向</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-1-3">
-          <h3><span class="section-number">1.5</span> 有载、开路与短路 <span class="priority">课件重点</span></h3>
-          <p>实际电压源可用电动势 E 串联内阻 R₀ 表示。电流从电源正端流出时，端电压 U = E − IR₀。有载时 I = E/(R₀ + R<sub>L</sub>)。</p>
-          <p class="formula">开路　I = 0，U = E　　短路　U = 0，I = E/R₀（R₀ &gt; 0）</p>
-          <p>额定电压、电流和功率用于描述规定的工作条件。开路端仍可能有电压，短路线仍可能有电流。</p>
+          <h3><span class="section-number">1.4</span> 有载、开路与短路 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-01-load-range" data-note-page="1">
+            <a href="./diagrams/01-load-range.svg" aria-label="查看大图：从开路到短路"><img src="./diagrams/01-load-range.svg" width="470" height="130" alt="从开路到短路" loading="lazy" decoding="async"></a>
+            <figcaption><strong>从开路到短路</strong><span>横轴用负载电流表示；额定工作点由设备额定值决定。</span><small>笔记第 1 页</small></figcaption>
+          </figure>
+          <figure  id="figure-03-source-characteristic" data-note-page="3">
+            <a href="./diagrams/03-source-characteristic.svg" aria-label="查看大图：实际电压源的外特性"><img src="./diagrams/03-source-characteristic.svg" width="400" height="235" alt="实际电压源的外特性" loading="lazy" decoding="async"></a>
+            <figcaption><strong>实际电压源的外特性</strong><span>纵截距是开路电压，横截距是短路电流，直线斜率为 −R₀。</span><small>笔记第 3 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">有载，I 从电源正端流出</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mrow><msub><mi>R</mi><mn>0</mn></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">I=\frac{E}{R_0+R_L}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mi>E</mi><mo>−</mo><mi>I</mi><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">U=E-IR_0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mi>I</mi><mo>=</mo><mi>E</mi><mi>I</mi><mo>−</mo><msup><mi>I</mi><mn>2</mn></msup><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">UI=EI-I^2R_0</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">开路</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">I_{\mathrm{oc}}=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">U_{\mathrm{oc}}=E</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">短路，R₀ &gt; 0</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">U_{\mathrm{sc}}=0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><mfrac><mi>E</mi><msub><mi>R</mi><mn>0</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">I_{\mathrm{sc}}=\frac{E}{R_0}</annotation></semantics></math></span></div></div>
+          </div>
         </article>
         <article id="topic-1-4">
-          <h3><span class="section-number">1.6</span> 基尔霍夫定律 <span class="priority">课件重点</span></h3>
-          <p><strong>KCL</strong> 对节点列式，流入电流之和等于流出电流之和。标了箭头的支路电流作为代数量使用。<strong>KVL</strong> 对闭合回路列式，任选绕行方向，沿 − 到 + 计电压升，沿 + 到 − 计电压降。</p>
-          <p class="formula">KCL　ΣI = 0　　KVL　ΣU = 0</p>
-          <p>一圈绕回出发点，电位升之和等于电位降之和。全程使用同一套符号约定即可。</p>
-          <figure>
-            <a href="./figures/kcl.webp" aria-label="查看大图：节点电流的参考方向"><img src="./figures/kcl.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="节点电流的参考方向"></a>
-            <figcaption><strong>节点电流的参考方向</strong>第 1 章 PPT，第 46 页。I₁、I₂、I₄ 流入，I₃ 流出，因此 I₁ + I₂ + I₄ = I₃。</figcaption>
+          <h3><span class="section-number">1.5</span> KCL 与 KVL <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-02-kcl" data-note-page="2">
+            <a href="./diagrams/02-kcl.svg" aria-label="查看大图：基尔霍夫电流定律的两幅草图"><img src="./diagrams/02-kcl.svg" width="460" height="194" alt="基尔霍夫电流定律的两幅草图" loading="lazy" decoding="async"></a>
+            <figcaption><strong>基尔霍夫电流定律的两幅草图</strong><span>交汇点处 I₁、I₂、I₃ 流入，I₄ 流出。三角图表示绕行方向的标记，同一回路的三边电流应逐节点判断。</span><small>笔记第 2 页</small></figcaption>
           </figure>
-          <figure>
-            <a href="./figures/kvl.webp" aria-label="查看大图：沿顺时针方向写 KVL"><img src="./figures/kvl.webp" width="1752" height="897" loading="lazy" decoding="async" alt="沿顺时针方向写 KVL"></a>
-            <figcaption><strong>沿顺时针方向写 KVL</strong>第 1 章 PPT，第 50 页。按图中极性，U₁ + U₄ = U₃ + U₂。</figcaption>
+          <figure class="wide" id="figure-02-parallel-example" data-note-page="2">
+            <a href="./diagrams/02-parallel-example.svg" aria-label="查看大图：10 V 电压源、2 A 电流源与 20 Ω 并联"><img src="./diagrams/02-parallel-example.svg" width="650" height="193" alt="10 V 电压源、2 A 电流源与 20 Ω 并联" loading="lazy" decoding="async"></a>
+            <figcaption><strong>10 V 电压源、2 A 电流源与 20 Ω 并联</strong><span>按笔记从原图到标压、再到标电流。中支路 2 A 向下，电压源支路 2.5 A 向上。</span><small>笔记第 2 页</small></figcaption>
           </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">KCL</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>∑</mo><msub><mi>I</mi><mtext>入</mtext></msub><mo>=</mo><mo>∑</mo><msub><mi>I</mi><mtext>出</mtext></msub><mspace width="1em"/><mo>⟺</mo><mspace width="1em"/><mo>∑</mo><mi>I</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum I_{\text{入}}=\sum I_{\text{出}}\quad\Longleftrightarrow\quad \sum I=0</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">KVL</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>∑</mo><msub><mi>U</mi><mtext>升</mtext></msub><mo>=</mo><mo>∑</mo><msub><mi>U</mi><mtext>降</mtext></msub><mspace width="1em"/><mo>⟺</mo><mspace width="1em"/><mo>∑</mo><mi>U</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum U_{\text{升}}=\sum U_{\text{降}}\quad\Longleftrightarrow\quad \sum U=0</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">图中 10 V 源向外送电，2 A 源吸收功率</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>R</mi></msub><mo>=</mo><mfrac><mn>10</mn><mn>20</mn></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi><mo>=</mo><mn>0.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_R=\frac{10}{20}\,\mathrm A=0.5\,\mathrm A</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mtext>源</mtext></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>0.5</mn><mo>=</mo><mn>2.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I_{\mathrm{源}}=2+0.5=2.5\,\mathrm A</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">KCL 也可用于包住若干节点的闭合面。KVL 遇到开口时，把开口两端电压计入回路电压和。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid">
+              <figure><a href="./figures/kcl.webp" aria-label="查看大图：KCL 节点示意"><img src="./figures/kcl.webp" alt="KCL 节点示意" loading="lazy" decoding="async"></a><figcaption><strong>KCL 节点示意</strong></figcaption></figure>
+              <figure><a href="./figures/kvl.webp" aria-label="查看大图：KVL 回路示意"><img src="./figures/kvl.webp" alt="KVL 回路示意" loading="lazy" decoding="async"></a><figcaption><strong>KVL 回路示意</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-1-5">
-          <h3><span class="section-number">1.7</span> 电位与电压</h3>
-          <p>选一个参考节点令 V = 0。从该节点沿任意路径走到目标点，沿途电位变化的代数和就是该点电位。参考点改动时，各点电位平移同一个量，任意两点间的电压保持原值。</p>
+          <h3><span class="section-number">1.2.3</span> 电位计算</h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>V</mi><mi>b</mi></msub><mo>=</mo><mn>0</mn><mspace width="1em"/><mo>⟹</mo><mspace width="1em"/><msub><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><msub><mi>V</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">V_b=0\quad\Longrightarrow\quad U_{ab}=V_a</annotation></semantics></math></span></div></div>
+          </div>
+          <p>从参考点沿路径到目标点，经过 − 到 + 加该电压，经过 + 到 − 减该电压。参考点换了，电位整体平移，任意两点间电压保持原值。</p>
         </article>
-        <p class="source">课件依据 · 第一章 PPT，第 12–62 页</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <footer class="chapter-footer"><span>依据手写笔记第 01–03 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-2" aria-labelledby="heading-2">
-        <h2 id="heading-2"><span>第 2 章</span>电路的分析方法</h2>
-        <p class="intro">想求全电路时先选方程法，想求一个负载时可先化简端口。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 2 章</span>
+          <h2 id="heading-2">电路的分析方法</h2>
+          <p>先选等效端口，再决定用方程法或等效源</p>
+        </header>
         <ul class="subtopics" aria-label="第 2 章小节">
-          <li><a href="#topic-2-1">2.1 电阻串并联与分压分流</a></li>
-          <li><a href="#topic-2-2">2.3 电压源与电流源的等效变换</a></li>
-          <li><a href="#topic-2-3">2.4–2.5 支路电流法与节点电压法</a></li>
-          <li><a href="#topic-2-4">2.6 叠加定理</a></li>
-          <li><a href="#topic-2-5">2.7 戴维宁与诺顿定理</a></li>
-          <li><a href="#topic-2-6">2.8–2.9 受控源与非线性电阻</a></li>
+          <li><a href="#topic-2-1">2.1 串并联与 Y–Δ 等效</a></li>
+          <li><a href="#topic-2-2">2.2 电源的等效变换</a></li>
+          <li><a href="#topic-2-3">2.3–2.4 支路电流法与节点电压法</a></li>
+          <li><a href="#topic-2-4">2.5 叠加定理</a></li>
+          <li><a href="#topic-2-5">2.6 戴维宁、诺顿与最大功率</a></li>
+          <li><a href="#topic-2-6">2.7 受控源与非线性电阻补充</a></li>
         </ul>
         <article id="topic-2-1">
-          <h3><span class="section-number">2.1</span> 电阻串并联与分压分流 <span class="priority">课件重点</span></h3>
-          <p>判断串联要看两元件间的节点是否有分支。判断并联要看元件两端是否接在同一对节点。</p>
-          <p class="formula">串联　R<sub>eq</sub> = ΣR<sub>k</sub>，U<sub>k</sub> = U · R<sub>k</sub>/R<sub>eq</sub></p>
-          <p class="formula">并联　G<sub>eq</sub> = ΣG<sub>k</sub>，I<sub>k</sub> = I · G<sub>k</sub>/G<sub>eq</sub>，G = 1/R</p>
-          <p>两电阻并联可直接算 R₁R₂/(R₁+R₂)。同串联组内，电阻越大分压越大。同并联组内，电阻越大支路电流越小。</p>
+          <h3><span class="section-number">2.1</span> 串并联与 Y–Δ 等效 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-06-star-delta" data-note-page="6">
+            <a href="./diagrams/06-star-delta.svg" aria-label="查看大图：电阻 Y 与 Δ 等效变换"><img src="./diagrams/06-star-delta.svg" width="470" height="218" alt="电阻 Y 与 Δ 等效变换" loading="lazy" decoding="async"></a>
+            <figcaption><strong>电阻 Y 与 Δ 等效变换</strong><span>保持 a、b、c 三个端口的电压与电流关系一致。</span><small>笔记第 6 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">串联共电流</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mtext>串</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><msub><mi>R</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">R_{\mathrm{串}}=\sum_k R_k</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>k</mi></msub><mo>=</mo><mi>U</mi><mfrac><msub><mi>R</mi><mi>k</mi></msub><msub><mi>R</mi><mtext>串</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">U_k=U\frac{R_k}{R_{\mathrm{串}}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">并联共电压</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>G</mi><mtext>并</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><msub><mi>G</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">G_{\mathrm{并}}=\sum_k G_k</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>G</mi><mi>k</mi></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>R</mi><mi>k</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">G_k=\frac1{R_k}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>k</mi></msub><mo>=</mo><mi>I</mi><mfrac><msub><mi>G</mi><mi>k</mi></msub><msub><mi>G</mi><mtext>并</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">I_k=I\frac{G_k}{G_{\mathrm{并}}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">Δ → Y，相邻两边相乘再除以三边和</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>D</mi><mo>=</mo><msub><mi>R</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>+</mo><msub><mi>R</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>R</mi><mrow><mi>c</mi><mi>a</mi></mrow></msub></mrow><annotation encoding="application/x-tex">D=R_{ab}+R_{bc}+R_{ca}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>a</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><msub><mi>R</mi><mrow><mi>c</mi><mi>a</mi></mrow></msub></mrow><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">R_a=\frac{R_{ab}R_{ca}}D</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>b</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><msub><mi>R</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub></mrow><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">R_b=\frac{R_{ab}R_{bc}}D</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>c</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub><msub><mi>R</mi><mrow><mi>c</mi><mi>a</mi></mrow></msub></mrow><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">R_c=\frac{R_{bc}R_{ca}}D</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">Y → Δ，三对乘积和除以对面的星形电阻</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>K</mi><mo>=</mo><msub><mi>R</mi><mi>a</mi></msub><msub><mi>R</mi><mi>b</mi></msub><mo>+</mo><msub><mi>R</mi><mi>b</mi></msub><msub><mi>R</mi><mi>c</mi></msub><mo>+</mo><msub><mi>R</mi><mi>c</mi></msub><msub><mi>R</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">K=R_aR_b+R_bR_c+R_cR_a</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><mfrac><mi>K</mi><msub><mi>R</mi><mi>c</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{ab}=\frac K{R_c}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub><mo>=</mo><mfrac><mi>K</mi><msub><mi>R</mi><mi>a</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{bc}=\frac K{R_a}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi>c</mi><mi>a</mi></mrow></msub><mo>=</mo><mfrac><mi>K</mi><msub><mi>R</mi><mi>b</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{ca}=\frac K{R_b}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">三相电阻相等时</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>Y</mi></msub><mo>=</mo><mfrac><msub><mi>R</mi><mi mathvariant="normal">Δ</mi></msub><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">R_Y=\frac{R_\Delta}{3}</annotation></semantics></math></span></div></div>
+          </div>
         </article>
         <article id="topic-2-2">
-          <h3><span class="section-number">2.3</span> 电压源与电流源的等效变换 <span class="priority">课件重点</span></h3>
-          <p>理想电压源固定端电压，理想电流源固定支路电流。实际模型可以在同一对端子间画成 E 串 R₀，或 I<sub>S</sub> 并 R₀。</p>
-          <p class="formula">I<sub>S</sub> = E/R₀　　R₀′ = R₀</p>
-          <p>电流源箭头应指向原电压源正端所在的端子。等效后外接同一个负载，负载的电压和电流相同。源支路内部的电流和功率要按各自电路计算。</p>
-          <figure>
-            <a href="./figures/sources.webp" aria-label="查看大图：实际电压源与实际电流源"><img src="./figures/sources.webp" width="1774" height="887" loading="lazy" decoding="async" alt="实际电压源与实际电流源"></a>
-            <figcaption><strong>实际电压源与实际电流源</strong>第二章第一份 PPT，第 18 页。左右分别是串联内阻和并联内阻，外端口特性相同。</figcaption>
+          <h3><span class="section-number">2.2</span> 电源的等效变换 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-03-voltage-source-loads" data-note-page="3">
+            <a href="./diagrams/03-voltage-source-loads.svg" aria-label="查看大图：外电路改变电压源电流"><img src="./diagrams/03-voltage-source-loads.svg" width="470" height="187" alt="外电路改变电压源电流" loading="lazy" decoding="async"></a>
+            <figcaption><strong>外电路改变电压源电流</strong><span>左图按图示箭头计算得负值，右图开路电流为零。</span><small>笔记第 3 页</small></figcaption>
           </figure>
+          <figure  id="figure-03-current-model" data-note-page="3">
+            <a href="./diagrams/03-current-model.svg" aria-label="查看大图：实际电流源等效模型"><img src="./diagrams/03-current-model.svg" width="420" height="168" alt="实际电流源等效模型" loading="lazy" decoding="async"></a>
+            <figcaption><strong>实际电流源等效模型</strong><span>端口电流等于理想源电流减去流入并联电阻的电流。</span><small>笔记第 3 页</small></figcaption>
+          </figure>
+          <figure  id="figure-04-mixed" data-note-page="4">
+            <a href="./diagrams/04-mixed.svg" aria-label="查看大图：原网络"><img src="./diagrams/04-mixed.svg" width="470" height="210" alt="原网络" loading="lazy" decoding="async"></a>
+            <figcaption><strong>原网络</strong><span>原电路中的 2 A 源向左，负载电流向下。</span><small>笔记第 4 页</small></figcaption>
+          </figure>
+          <figure  id="figure-04-two-converted" data-note-page="4">
+            <a href="./diagrams/04-two-converted.svg" aria-label="查看大图：两组电源变换后"><img src="./diagrams/04-two-converted.svg" width="470" height="210" alt="两组电源变换后" loading="lazy" decoding="async"></a>
+            <figcaption><strong>两组电源变换后</strong><span>左侧 6 V 串 2 Ω 化为 3 A 并 2 Ω。右上 2 A 并 2 Ω 化为 4 V 串 2 Ω。</span><small>笔记第 4 页</small></figcaption>
+          </figure>
+          <figure  id="figure-04-combined" data-note-page="4">
+            <a href="./diagrams/04-combined.svg" aria-label="查看大图：诺顿源与并联电阻合并"><img src="./diagrams/04-combined.svg" width="470" height="210" alt="诺顿源与并联电阻合并" loading="lazy" decoding="async"></a>
+            <figcaption><strong>诺顿源与并联电阻合并</strong><span>同向电流源相加成 9 A，两只 2 Ω 并为 1 Ω。</span><small>笔记第 4 页</small></figcaption>
+          </figure>
+          <figure  id="figure-04-loop" data-note-page="4">
+            <a href="./diagrams/04-loop.svg" aria-label="查看大图：最终串联回路"><img src="./diagrams/04-loop.svg" width="470" height="210" alt="最终串联回路" loading="lazy" decoding="async"></a>
+            <figcaption><strong>最终串联回路</strong><span>9 V 与 4 V 相反，净驱动 5 V，总电阻 10 Ω。</span><small>笔记第 4 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">等效的端口伏安关系，电流源箭头指向原电压源正端</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mi>E</mi><mo>−</mo><mi>I</mi><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">U=E-IR_0</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><msub><mi>I</mi><mi>s</mi></msub><mo>−</mo><mfrac><mi>U</mi><msub><mi>R</mi><mn>0</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">I=I_s-\frac{U}{R_0}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>I</mi><mi>s</mi></msub><msub><mi>R</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">E=I_sR_0</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">笔记例图的 7 Ω 负载</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mn>9</mn><mo>−</mo><mn>4</mn></mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>7</mn></mrow></mfrac><mtext> </mtext><mi mathvariant="normal">A</mi><mo>=</mo><mn>0.5</mn><mtext> </mtext><mi mathvariant="normal">A</mi></mrow><annotation encoding="application/x-tex">I=\frac{9-4}{1+2+7}\,\mathrm A=0.5\,\mathrm A</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">变换针对实际源的外端口。两个不等的理想电压源不能直接并联，两个不等的理想电流源不能直接串联。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/sources.webp" aria-label="查看大图：课件中的实际电压源与电流源"><img src="./figures/sources.webp" alt="课件中的实际电压源与电流源" loading="lazy" decoding="async"></a><figcaption><strong>课件中的实际电压源与电流源</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-2-3">
-          <h3><span class="section-number">2.4–2.5</span> 支路电流法与节点电压法 <span class="priority">课件重点</span></h3>
-          <p>有 b 条支路、n 个节点的连通电路，支路电流法可列 n−1 个独立 KCL，再列 b−n+1 个独立 KVL。每个支路先定电流方向，再写电阻压降和源的极性。</p>
-          <p>节点法先选参考点，把每条电阻支路从节点 a 流向 b 的电流写成 (V<sub>a</sub>−V<sub>b</sub>)/R，并入 KCL。理想电压源跨接两个未知节点时，可对两节点合写超节点 KCL，再补电压约束。</p>
+          <h3><span class="section-number">2.3–2.4</span> 支路电流法与节点电压法 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-04-branch" data-note-page="4">
+            <a href="./diagrams/04-branch.svg" aria-label="查看大图：支路含理想电流源时的列式"><img src="./diagrams/04-branch.svg" width="420" height="204" alt="支路含理想电流源时的列式" loading="lazy" decoding="async"></a>
+            <figcaption><strong>支路含理想电流源时的列式</strong><span>已知电流源支路的电流。KVL 可绕右侧回路，节点 a 用 KCL。</span><small>笔记第 4 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">连通电路有 n 个节点、b 条支路</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>N</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">C</mi><mi mathvariant="normal">L</mi></mrow></msub><mo>=</mo><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N_{\mathrm{KCL}}=n-1</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>N</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">V</mi><mi mathvariant="normal">L</mi></mrow></msub><mo>=</mo><mi>b</mi><mo>−</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N_{\mathrm{KVL}}=b-(n-1)</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">两节点公式。电源向 a 注入取正，求和的电阻只取可用电压写电流的支路</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mi>k</mi></munder><mo stretchy="false">(</mo><msub><mi>E</mi><mi>k</mi></msub><mi mathvariant="normal">/</mi><msub><mi>R</mi><mi>k</mi></msub><mo stretchy="false">)</mo><mo>+</mo><munder><mo>∑</mo><mi>m</mi></munder><msub><mi>I</mi><mrow><mi>s</mi><mo separator="true">,</mo><mi>m</mi></mrow></msub></mrow><mrow><munder><mo>∑</mo><mi>k</mi></munder><mo stretchy="false">(</mo><mn>1</mn><mi mathvariant="normal">/</mi><msub><mi>R</mi><mi>k</mi></msub><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">U_{ab}=\frac{\sum_k (E_k/R_k)+\sum_m I_{s,m}}{\sum_k (1/R_k)}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>右侧回路可绕开左边的理想电流源；电流源支路的已知电流直接进 KCL。理想电压源跨两个未知节点时，合写超节点 KCL，再补源电压约束。</p>
         </article>
         <article id="topic-2-4">
-          <h3><span class="section-number">2.6</span> 叠加定理 <span class="priority">课件重点</span></h3>
-          <p>在线性电路中，一次保留一个独立源，其余独立电压源置零后用短路表示，独立电流源置零后用开路表示。电阻、受控源保留。各次电压和电流按同一参考方向作代数和。</p>
-          <p class="note">先叠加电压或电流，再算功率。例如 R(I₁+I₂)² 含交叉项。</p>
+          <h3><span class="section-number">2.5</span> 叠加定理 <span class="priority">笔记重点</span></h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">I=I_1+I_2</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mi>R</mi></msub><mo>=</mo><mi>R</mi><mo stretchy="false">(</mo><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">P_R=R(I_1+I_2)^2</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">一次保留一个独立源，其余理想电压源短路、理想电流源开路。受控源保留。先叠加电压或电流，再算功率。</p>
         </article>
         <article id="topic-2-5">
-          <h3><span class="section-number">2.7</span> 戴维宁与诺顿定理 <span class="priority">课件重点</span></h3>
-          <p>先断开目标负载，计算端口开路电压 U<sub>oc</sub>。再计算等效电阻 R<sub>th</sub>，最后接回负载。若能求得同一端口的非零短路电流 I<sub>sc</sub>，也可用 U<sub>oc</sub>/I<sub>sc</sub> 求电阻，I<sub>sc</sub> 的方向取从原正端经外部短路流向负端。</p>
-          <p class="formula">戴维宁　U<sub>th</sub> = U<sub>oc</sub>，串 R<sub>th</sub>　　诺顿　I<sub>N</sub> = I<sub>sc</sub>，并 R<sub>th</sub></p>
-          <figure>
-            <a href="./figures/thevenin.webp" aria-label="查看大图：戴维宁等效前后的负载电路"><img src="./figures/thevenin.webp" width="2048" height="768" loading="lazy" decoding="async" alt="戴维宁等效前后的负载电路"></a>
-            <figcaption><strong>戴维宁等效前后的负载电路</strong>第二章第二份 PPT，第 4 页。将原网络在 a、b 端的等效模型接回同一负载。</figcaption>
+          <h3><span class="section-number">2.6</span> 戴维宁、诺顿与最大功率 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-05-thevenin" data-note-page="5">
+            <a href="./diagrams/05-thevenin.svg" aria-label="查看大图：戴维宁等效接回负载"><img src="./diagrams/05-thevenin.svg" width="535" height="180" alt="戴维宁等效接回负载" loading="lazy" decoding="async"></a>
+            <figcaption><strong>戴维宁等效接回负载</strong><span>等效后仍通过 a、b 两端接回原负载。</span><small>笔记第 5 页</small></figcaption>
           </figure>
+          <figure  id="figure-05-norton" data-note-page="5">
+            <a href="./diagrams/05-norton.svg" aria-label="查看大图：诺顿等效接回负载"><img src="./diagrams/05-norton.svg" width="535" height="180" alt="诺顿等效接回负载" loading="lazy" decoding="async"></a>
+            <figcaption><strong>诺顿等效接回负载</strong><span>端口 a、b 短接时，外部短路电流等于 Iₛ。</span><small>笔记第 5 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">短路电流非零，方向从 a 经外部短路到 b</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub></mrow><annotation encoding="application/x-tex">E_{\mathrm{Th}}=U_{\mathrm{oc}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi mathvariant="normal">N</mi></msub><mo>=</mo><msub><mi>I</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">c</mi></mrow></msub></mrow><annotation encoding="application/x-tex">I_{\mathrm N}=I_{\mathrm{sc}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><msub><mi>R</mi><mi mathvariant="normal">N</mi></msub><mo>=</mo><mfrac><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><msub><mi>I</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">c</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=R_{\mathrm N}=\frac{U_{\mathrm{oc}}}{I_{\mathrm{sc}}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">直流电阻负载，等效内阻为正</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><mfrac><msub><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></msub><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>+</mo><msub><mi>R</mi><mi>L</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">I_L=\frac{U_{\mathrm{oc}}}{R_{\mathrm{Th}}+R_L}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mi>L</mi></msub><mo>=</mo><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mtext> </mtext><mo>⇒</mo><mtext> </mtext><msub><mi>P</mi><mi>max</mi><mo>⁡</mo></msub><mo>=</mo><mfrac><msubsup><mi>U</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow><mn>2</mn></msubsup><mrow><mn>4</mn><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">R_L=R_{\mathrm{Th}}\ \Rightarrow\ P_{\max}=\frac{U_{\mathrm{oc}}^2}{4R_{\mathrm{Th}}}</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">① 拆负载求开路电压。② 求端口等效电阻。③ 接回负载。独立源置零后求内阻时，仍要保留受控源。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/thevenin.webp" aria-label="查看大图：课件中的戴维宁负载电路"><img src="./figures/thevenin.webp" alt="课件中的戴维宁负载电路" loading="lazy" decoding="async"></a><figcaption><strong>课件中的戴维宁负载电路</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-2-6">
-          <h3><span class="section-number">2.8–2.9</span> 受控源与非线性电阻 <span class="priority">课件重点</span></h3>
-          <p>识别控制量与受控输出各是电压还是电流，把比例关系一起列入方程。求含受控源的 R<sub>th</sub> 时令独立源置零，保留受控源，在端口加测试源取得 U<sub>test</sub>/I<sub>test</sub>，测试电流取流入测试电压正端。</p>
-          <p>非线性电阻给出伏安曲线。把外部线性网络化成 E 串 R 后，外电路满足 U = E − RI。外电路负载线与元件伏安曲线的交点给出工作点。</p>
+          <h3><span class="section-number">2.7</span> 受控源与非线性电阻补充</h3>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">测试电流流入端口正端</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>R</mi><mrow><mi mathvariant="normal">T</mi><mi mathvariant="normal">h</mi></mrow></msub><mo>=</mo><mfrac><msub><mi>U</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub><msub><mi>I</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{\mathrm{Th}}=\frac{U_{\mathrm{test}}}{I_{\mathrm{test}}}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>受控源和它的控制方程一起列式。非线性电阻可用伏安曲线与外电路负载线的交点求工作点。</p>
         </article>
-        <p class="source">课件依据 · 第二章两份 PPT。编号采用正文标题</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <footer class="chapter-footer"><span>依据手写笔记第 03–06 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-3" aria-labelledby="heading-3">
-        <h2 id="heading-3"><span>第 3 章</span>电路的暂态分析</h2>
-        <p class="intro">换路前求储能，换路后求初值、终值和时间常数。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 3 章</span>
+          <h2 id="heading-3">电路的暂态分析</h2>
+          <p>先画换路前后电路，再求初值、终值和时间常数</p>
+        </header>
         <ul class="subtopics" aria-label="第 3 章小节">
-          <li><a href="#topic-3-1">3.1–3.2 换路定则和初值</a></li>
-          <li><a href="#topic-3-2">3.3 RC 的零输入、零状态与全响应</a></li>
-          <li><a href="#topic-3-3">3.4 一阶电路三要素法</a></li>
-          <li><a href="#topic-3-4">3.5 微分与积分电路</a></li>
-          <li><a href="#topic-3-5">3.6 RL 电路的响应</a></li>
+          <li><a href="#topic-3-1">3.2–3.3 储能与换路定则</a></li>
+          <li><a href="#topic-3-2">3.4–3.6 RC 零输入、零状态与全响应</a></li>
+          <li><a href="#topic-3-3">3.7 一阶电路的三要素法</a></li>
+          <li><a href="#topic-3-5">3.4–3.6 RL 零输入、零状态与全响应</a></li>
+          <li><a href="#topic-3-4">3.8 微分与积分电路</a></li>
         </ul>
         <article id="topic-3-1">
-          <h3><span class="section-number">3.1–3.2</span> 换路定则和初值 <span class="priority">课件重点</span></h3>
-          <p>在电容电流、电感电压有限的通常换路模型下，电容电压和电感电流在换路瞬间连续。先画 0⁻ 电路求储能量，再画 0⁺ 电路求其余支路量。若换路前为直流稳态，先把 C 看成开路、L 看成短路。</p>
-          <p class="formula">u<sub>C</sub>(0⁺) = u<sub>C</sub>(0⁻)　　i<sub>L</sub>(0⁺) = i<sub>L</sub>(0⁻)</p>
-          <p>求 0⁺ 其他电量时，可用带初值极性的电压源表示 C，用带初值方向的电流源表示 L。初值为零时，这两种替代才分别表现为短路和开路。</p>
+          <h3><span class="section-number">3.2–3.3</span> 储能与换路定则 <span class="priority">笔记重点</span></h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mi>C</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>C</mi><msubsup><mi>u</mi><mi>C</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">W_C=\frac12Cu_C^2</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mi>L</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>L</mi><msubsup><mi>i</mi><mi>L</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">W_L=\frac12Li_L^2</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>C</mi></msub><mo>=</mo><mi>C</mi><mfrac><mrow><mi mathvariant="normal">d</mi><msub><mi>u</mi><mi>C</mi></msub></mrow><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">i_C=C\frac{\mathrm du_C}{\mathrm dt}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>L</mi></msub><mo>=</mo><mi>L</mi><mfrac><mrow><mi mathvariant="normal">d</mi><msub><mi>i</mi><mi>L</mi></msub></mrow><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">u_L=L\frac{\mathrm di_L}{\mathrm dt}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">通常换路模型，电容电流、电感电压有限</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>−</mo></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u_C(0^+)=u_C(0^-)</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>−</mo></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">i_L(0^+)=i_L(0^-)</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">换路瞬间能突变的是电容电流和电感电压。直流稳态 C 开路、L 短路。换路后 0⁺ 若初始储能为零，则 C 等效短路、L 等效开路。</p>
         </article>
         <article id="topic-3-2">
-          <h3><span class="section-number">3.3</span> RC 的零输入、零状态与全响应 <span class="priority">课件重点</span></h3>
-          <p>零输入响应由电容原有初始电压产生。换路后若电容只经 R 放电，u<sub>C</sub>(t) = U₀ exp(−t/RC)。零状态响应由新接入的电源产生，初始储能为零。简单的直流 RC 充电满足 u<sub>C</sub>(t) = U[1 − exp(−t/RC)]。线性电路的全响应等于两者相加。</p>
-          <figure>
-            <a href="./figures/rc.webp" aria-label="查看大图：RC 换路放电电路"><img src="./figures/rc.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="RC 换路放电电路"></a>
-            <figcaption><strong>RC 换路放电电路</strong>第三章第一份 PPT，第 24 页。图示切换前接 1 的状态。切到 2 后，R 与 C 形成放电回路，Rₛ 脱离放电路径。</figcaption>
+          <h3><span class="section-number">3.4–3.6</span> RC 零输入、零状态与全响应 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure class="wide" id="figure-08-rc-schematics" data-note-page="8">
+            <a href="./diagrams/08-rc-schematics.svg" aria-label="查看大图：零输入、零状态与全响应的三个 RC 回路"><img src="./diagrams/08-rc-schematics.svg" width="700" height="270" alt="零输入、零状态与全响应的三个 RC 回路" loading="lazy" decoding="async"></a>
+            <figcaption><strong>零输入、零状态与全响应的三个 RC 回路</strong><span>电源是否参与、初始储能是否为零，是区分三种响应的两个条件。</span><small>笔记第 8 页</small></figcaption>
           </figure>
+          <figure  id="figure-08-decay" data-note-page="8">
+            <a href="./diagrams/08-decay.svg" aria-label="查看大图：零输入的衰减曲线"><img src="./diagrams/08-decay.svg" width="330" height="208" alt="零输入的衰减曲线" loading="lazy" decoding="async"></a>
+            <figcaption><strong>零输入的衰减曲线</strong><span>时间常数越大，衰减越慢。</span><small>笔记第 8 页</small></figcaption>
+          </figure>
+          <figure  id="figure-08-rise" data-note-page="8">
+            <a href="./diagrams/08-rise.svg" aria-label="查看大图：零状态的充电曲线"><img src="./diagrams/08-rise.svg" width="330" height="208" alt="零状态的充电曲线" loading="lazy" decoding="async"></a>
+            <figcaption><strong>零状态的充电曲线</strong><span>时间常数越小，上升越快。两条曲线趋向同一个终值。</span><small>笔记第 8 页</small></figcaption>
+          </figure>
+          <figure  id="figure-08-full" data-note-page="8">
+            <a href="./diagrams/08-full.svg" aria-label="查看大图：从非零初值出发的全响应"><img src="./diagrams/08-full.svg" width="330" height="208" alt="从非零初值出发的全响应" loading="lazy" decoding="async"></a>
+            <figcaption><strong>从非零初值出发的全响应</strong><span>示意图采用初值低于终值；初值高于终值时，曲线向下趋近。</span><small>笔记第 8 页</small></figcaption>
+          </figure>
+          <figure  id="figure-08-rc-example" data-note-page="8">
+            <a href="./diagrams/08-rc-example.svg" aria-label="查看大图：开关断开后的电容放电例图"><img src="./diagrams/08-rc-example.svg" width="505" height="221" alt="开关断开后的电容放电例图" loading="lazy" decoding="async"></a>
+            <figcaption><strong>开关断开后的电容放电例图</strong><span>断开后左侧 1 A 支路退出，C 经右侧 2 Ω 与 6 Ω 放电。</span><small>笔记第 8 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi>C</mi><mo separator="true">,</mo><mrow><mi mathvariant="normal">z</mi><mi mathvariant="normal">i</mi></mrow></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">u_{C,\mathrm{zi}}(t)=U_0e^{-\frac{t}{\tau}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mrow><mi>C</mi><mo separator="true">,</mo><mrow><mi mathvariant="normal">z</mi><mi mathvariant="normal">s</mi></mrow></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>U</mi><mi mathvariant="normal">∞</mi></msub><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u_{C,\mathrm{zs}}(t)=U_\infty(1-e^{-\frac{t}{\tau}})</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>U</mi><mi mathvariant="normal">∞</mi></msub><mo>+</mo><mo stretchy="false">(</mo><msub><mi>U</mi><mn>0</mn></msub><mo>−</mo><msub><mi>U</mi><mi mathvariant="normal">∞</mi></msub><mo stretchy="false">)</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">u_C(t)=U_\infty+(U_0-U_\infty)e^{-\frac{t}{\tau}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><msub><mi>R</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">q</mi></mrow></msub><mi>C</mi></mrow><annotation encoding="application/x-tex">\tau=R_{\mathrm{eq}}C</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">开关断开的笔记例图，t 以秒计</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(0^+)=3\,\mathrm V</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mo stretchy="false">(</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo stretchy="false">)</mo><mo>×</mo><mn>0.25</mn><mtext> </mtext><mi mathvariant="normal">s</mi><mo>=</mo><mn>2</mn><mtext> </mtext><mi mathvariant="normal">s</mi></mrow><annotation encoding="application/x-tex">\tau=(6+2)\times0.25\,\mathrm s=2\,\mathrm s</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>C</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mn>2</mn></mfrac></mrow></msup><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">u_C(t)=3e^{-\frac{t}{2}}\,\mathrm V</annotation></semantics></math></span></div></div>
+          </div>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/rc.webp" aria-label="查看大图：课件中的双位开关放电电路"><img src="./figures/rc.webp" alt="课件中的双位开关放电电路" loading="lazy" decoding="async"></a><figcaption><strong>课件中的双位开关放电电路</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-3-3">
-          <h3><span class="section-number">3.4</span> 一阶电路三要素法 <span class="priority">课件重点</span></h3>
-          <p><strong>① 初值</strong>用换路定则和 0⁺ 电路。<strong>② 终值</strong>用换路后的直流稳态电路。<strong>③ 时间常数</strong>用换路后的拓扑，从储能元件端口向外求 R<sub>eq</sub>，独立源置零，受控源保留。</p>
-          <p class="formula">x(t) = x(∞) + [x(0⁺) − x(∞)] exp(−t/τ)</p>
-          <p class="formula">RC　τ = R<sub>eq</sub>C　　RL　τ = L/R<sub>eq</sub></p>
-          <p>稳定一阶电路在 t = τ 时完成初末差值的约 63.2%，t = 5τ 时约为 99.3%。公式适用于换路后恒定激励、具有单个稳定时间常数的一阶响应。</p>
-        </article>
-        <article id="topic-3-4">
-          <h3><span class="section-number">3.5</span> 微分与积分电路</h3>
-          <p>RC 串联取 R 上电压作输出，若 τ 远小于方波脉宽，则输出在上升沿和下降沿附近形成正、负窄脉冲，近似 u<sub>R</sub> ≈ RC · du<sub>in</sub>/dt。取 C 上电压作输出，若在信号关注时段内 τ 足够大，则输出对输入作近似积分，u<sub>C</sub> 的短时变化近似 (1/RC)∫u<sub>in</sub>dt。</p>
+          <h3><span class="section-number">3.7</span> 一阶电路的三要素法 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure class="wide" id="figure-09-three-elements" data-note-page="9">
+            <a href="./diagrams/09-three-elements.svg" aria-label="查看大图：复杂 RC 电路与戴维宁等效"><img src="./diagrams/09-three-elements.svg" width="640" height="201" alt="复杂 RC 电路与戴维宁等效" loading="lazy" decoding="async"></a>
+            <figcaption><strong>复杂 RC 电路与戴维宁等效</strong><span>先断开 C 并从它的端口看入，换路后用等效源和等效电阻表示外部网络。</span><small>笔记第 9 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>x</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mi>x</mi><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">[</mo><mi>x</mi><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>−</mo><mi>x</mi><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mtext> </mtext><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">x(t)=x(\infty)+[x(0^+)-x(\infty)]\,e^{-\frac{t}{\tau}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">C</mi></mrow></msub><mo>=</mo><msub><mi>R</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">q</mi></mrow></msub><mi>C</mi></mrow><annotation encoding="application/x-tex">\tau_{\mathrm{RC}}=R_{\mathrm{eq}}C</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">L</mi></mrow></msub><mo>=</mo><mfrac><mi>L</mi><msub><mi>R</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">q</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">\tau_{\mathrm{RL}}=\frac{L}{R_{\mathrm{eq}}}</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">① 用换路定则取初值。② 用换路后的直流稳态图取终值。③ 从储能元件端口看入求等效电阻。约 3τ 到 5τ 后可按题目精度近似进入稳态。</p>
         </article>
         <article id="topic-3-5">
-          <h3><span class="section-number">3.6</span> RL 电路的响应 <span class="priority">课件重点</span></h3>
-          <p>RL 放电求 i<sub>L</sub> 时，由初始值按指数衰减至零。简单串联 RL 接直流源时，i<sub>L</sub>(∞) = U/R。先用三要素求 i<sub>L</sub>(t)，再用关联参考方向下的 u<sub>L</sub> = L · di<sub>L</sub>/dt 及 KVL 求其他电压。</p>
+          <h3><span class="section-number">3.4–3.6</span> RL 零输入、零状态与全响应</h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-09-rl" data-note-page="9">
+            <a href="./diagrams/09-rl.svg" aria-label="查看大图：串联 RL 换路电路"><img src="./diagrams/09-rl.svg" width="415" height="216" alt="串联 RL 换路电路" loading="lazy" decoding="async"></a>
+            <figcaption><strong>串联 RL 换路电路</strong><span>正电流参考方向进入线圈上端，对应图中的正电压端。</span><small>笔记第 9 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">[</mo><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><msup><mn>0</mn><mo>+</mo></msup><mo stretchy="false">)</mo><mo>−</mo><msub><mi>i</mi><mi>L</mi></msub><mo stretchy="false">(</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">i_L(t)=i_L(\infty)+[i_L(0^+)-i_L(\infty)]e^{-\frac{t}{\tau}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mi>L</mi><mi>R</mi></mfrac></mrow><annotation encoding="application/x-tex">\tau=\frac LR</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mrow><mi>L</mi><mo separator="true">,</mo><mrow><mi mathvariant="normal">z</mi><mi mathvariant="normal">i</mi></mrow></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>I</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">i_{L,\mathrm{zi}}(t)=I_0e^{-\frac{t}{\tau}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>i</mi><mrow><mi>L</mi><mo separator="true">,</mo><mrow><mi mathvariant="normal">z</mi><mi mathvariant="normal">s</mi></mrow></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mi>U</mi><mi>R</mi></mfrac><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mi>t</mi><mi>τ</mi></mfrac></mrow></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">i_{L,\mathrm{zs}}(t)=\frac UR(1-e^{-\frac{t}{\tau}})</annotation></semantics></math></span></div></div>
+          </div>
+          <p>上式是换路后串联 RL 的表达式，直流电源 U 接入后，终值为电源电压除以串联电阻。</p>
         </article>
-        <p class="source">课件依据 · 第三章两份 PPT。编号采用正文标题</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <article id="topic-3-4">
+          <h3><span class="section-number">3.8</span> 微分与积分电路</h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>u</mi><mi>R</mi></msub><mo>≈</mo><mi>R</mi><mi>C</mi><mfrac><mrow><mi mathvariant="normal">d</mi><msub><mi>u</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub></mrow><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac><mspace width="1em"/><mo stretchy="false">(</mo><mi>τ</mi><mo>≪</mo><msub><mi>t</mi><mi>w</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u_R\approx RC\frac{\mathrm du_{\mathrm{in}}}{\mathrm dt}\quad(\tau\ll t_w)</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">积分近似还需相应的初值与小输出条件</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>u</mi><mi>C</mi></msub><mo>≈</mo><mfrac><mn>1</mn><mrow><mi>R</mi><mi>C</mi></mrow></mfrac><mo>∫</mo><msub><mi>u</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mtext> </mtext><mi mathvariant="normal">d</mi><mi>t</mi><mspace width="1em"/><mo stretchy="false">(</mo><mi>τ</mi><mo>≫</mo><msub><mi>t</mi><mi>w</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\Delta u_C\approx\frac1{RC}\int u_{\mathrm{in}}\,\mathrm dt\quad(\tau\gg t_w)</annotation></semantics></math></span></div></div>
+          </div>
+          <p>同一个串联 RC，取 R 的电压看微分脉冲，取 C 的电压看积分。式中的脉宽用下标 w 标记。</p>
+        </article>
+        <footer class="chapter-footer"><span>依据手写笔记第 07–09 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-4" aria-labelledby="heading-4">
-        <h2 id="heading-4"><span>第 4 章</span>正弦交流电路</h2>
-        <p class="intro">用有效值相量列方程，再按要求换回瞬时式或计算功率。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 4 章</span>
+          <h2 id="heading-4">正弦交流电路</h2>
+          <p>从波形与相量过渡到电路计算、功率和谐振</p>
+        </header>
         <ul class="subtopics" aria-label="第 4 章小节">
-          <li><a href="#topic-4-1">4.1–4.2 正弦量与相量</a></li>
-          <li><a href="#topic-4-2">4.3 R、L、C 的交流特性</a></li>
-          <li><a href="#topic-4-3">4.4–4.5 串并联阻抗与交流功率</a></li>
-          <li><a href="#topic-4-4">4.7–4.8 谐振与功率因数提高</a></li>
+          <li><a href="#topic-4-1">4.2–4.3 正弦三要素与相量</a></li>
+          <li><a href="#topic-4-2">4.4 单一 R、L、C 元件</a></li>
+          <li><a href="#topic-4-3">4.5–4.6 RLC 串联、阻抗合成与功率</a></li>
+          <li><a href="#topic-4-4">4.7–4.8 串并联谐振与无功补偿</a></li>
         </ul>
         <article id="topic-4-1">
-          <h3><span class="section-number">4.1–4.2</span> 正弦量与相量 <span class="priority">课件重点</span></h3>
-          <p>正弦量的三要素是幅值、角频率、初相位。以正弦作约定时，u(t) = √2 U sin(ωt+ψ)，有效值相量写成 U∠ψ。用余弦作约定也可以，全题应统一。</p>
-          <p class="formula">f = 1/T　　ω = 2πf　　U = U<sub>m</sub>/√2</p>
-          <p>两个同频量的相位差用初相角相减。角为正时前者超前后者。相加减时转成直角坐标，乘除时用模相乘除、相角相加减。</p>
+          <h3><span class="section-number">4.2–4.3</span> 正弦三要素与相量 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-10-sine" data-note-page="10">
+            <a href="./diagrams/10-sine.svg" aria-label="查看大图：正弦电压的正、负半周"><img src="./diagrams/10-sine.svg" width="418" height="183" alt="正弦电压的正、负半周" loading="lazy" decoding="async"></a>
+            <figcaption><strong>正弦电压的正、负半周</strong><span>同一个周期内有正半周和负半周，正弦量的有效值来自平方后取平均。</span><small>笔记第 10 页</small></figcaption>
+          </figure>
+          <figure  id="figure-10-phase" data-note-page="10">
+            <a href="./diagrams/10-phase.svg" aria-label="查看大图：从正向过零点读初相位"><img src="./diagrams/10-phase.svg" width="440" height="205" alt="从正向过零点读初相位" loading="lazy" decoding="async"></a>
+            <figcaption><strong>从正向过零点读初相位</strong><span>当正向过零出现在 t = 0 前，图示初相位为正。</span><small>笔记第 10 页</small></figcaption>
+          </figure>
+          <figure  id="figure-10-projection" data-note-page="10">
+            <a href="./diagrams/10-projection.svg" aria-label="查看大图：旋转向量的纵轴投影"><img src="./diagrams/10-projection.svg" width="330" height="209" alt="旋转向量的纵轴投影" loading="lazy" decoding="async"></a>
+            <figcaption><strong>旋转向量的纵轴投影</strong><span>以幅值 Iₘ 为向量长度时，纵向投影为瞬时值 i(t)。</span><small>笔记第 10 页</small></figcaption>
+          </figure>
+          <figure  id="figure-10-complex" data-note-page="10">
+            <a href="./diagrams/10-complex.svg" aria-label="查看大图：复数的直角坐标与极坐标"><img src="./diagrams/10-complex.svg" width="330" height="209" alt="复数的直角坐标与极坐标" loading="lazy" decoding="async"></a>
+            <figcaption><strong>复数的直角坐标与极坐标</strong><span>横坐标 a、纵坐标 b，向量长度 r，角度 ψ₀。</span><small>笔记第 10 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>u</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>U</mi><mi>m</mi></msub><mi>sin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>ω</mi><mi>t</mi><mo>+</mo><msub><mi>ψ</mi><mi>u</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">u(t)=U_m\sin(\omega t+\psi_u)</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>f</mi><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac></mrow><annotation encoding="application/x-tex">f=\frac1T</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">\omega=2\pi f</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><mfrac><msub><mi>U</mi><mi>m</mi></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">U=\frac{U_m}{\sqrt2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><msub><mi>I</mi><mi>m</mi></msub><msqrt><mn>2</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">I=\frac{I_m}{\sqrt2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mo>=</mo><mi>U</mi><mi mathvariant="normal">∠</mi><msub><mi>ψ</mi><mi>u</mi></msub><mo>=</mo><mi>U</mi><mo stretchy="false">(</mo><mi>cos</mi><mo>⁡</mo><msub><mi>ψ</mi><mi>u</mi></msub><mo>+</mo><mi>j</mi><mi>sin</mi><mo>⁡</mo><msub><mi>ψ</mi><mi>u</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\dot U=U\angle\psi_u=U(\cos\psi_u+j\sin\psi_u)</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>j</mi><mi>b</mi><mo>=</mo><mi>r</mi><msup><mi>e</mi><mrow><mi>j</mi><mi>θ</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A=a+jb=re^{j\theta}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>r</mi><mo>=</mo><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">r=\sqrt{a^2+b^2}</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">同频才有固定的相位差。相量乘 j 逆时针转 90°，乘 −j 顺时针转 90°。相量加减宜用直角形式，乘除宜用极坐标。</p>
         </article>
         <article id="topic-4-2">
-          <h3><span class="section-number">4.3</span> R、L、C 的交流特性 <span class="priority">课件重点</span></h3>
-          <p>电阻电压和电流同相。电感电压超前电流 90°，电容电压滞后电流 90°。频率升高时感抗上升、容抗幅值下降。</p>
-          <p class="formula">Z<sub>R</sub> = R　　Z<sub>L</sub> = jωL　　Z<sub>C</sub> = 1/(jωC) = −j/(ωC)</p>
+          <h3><span class="section-number">4.4</span> 单一 R、L、C 元件 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-11-inductor" data-note-page="11">
+            <a href="./diagrams/11-inductor.svg" aria-label="查看大图：纯电感电压相量超前电流"><img src="./diagrams/11-inductor.svg" width="360" height="177" alt="纯电感电压相量超前电流" loading="lazy" decoding="async"></a>
+            <figcaption><strong>纯电感电压相量超前电流</strong><span>以电流相量为水平参考；电感电压逆时针旋转 90°。</span><small>笔记第 11 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mi>R</mi></msub><mo>=</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">Z_R=R</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mi>L</mi></msub><mo>=</mo><mi>j</mi><mi>ω</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">Z_L=j\omega L</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mi>C</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>j</mi><mi>ω</mi><mi>C</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">Z_C=\frac1{j\omega C}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mi>ω</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">X_L=\omega L</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>C</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>ω</mi><mi>C</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">X_C=\frac1{\omega C}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Q</mi><mi>L</mi></msub><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><msub><mi>X</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">Q_L=I^2X_L</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Q</mi><mi>C</mi></msub><mo>=</mo><mo>−</mo><msup><mi>I</mi><mn>2</mn></msup><msub><mi>X</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">Q_C=-I^2X_C</annotation></semantics></math></span></div></div>
+          </div>
+          <p>以电流为水平参考，R 同相，L 的电压超前 90°，C 的电压滞后 90°。理想 L、C 的平均有功功率为零。</p>
         </article>
         <article id="topic-4-3">
-          <h3><span class="section-number">4.4–4.5</span> 串并联阻抗与交流功率 <span class="priority">课件重点</span></h3>
-          <p>串联共电流，直接加阻抗。并联共电压，先加导纳 1/Z，再取倒数。列相量形式的欧姆定律、KCL 和 KVL 后求解。串联时以电流为参考，R 上电压沿电流方向，L 上电压向上转 90°，C 上电压向下转 90°。</p>
-          <p class="formula">Z<sub>RLC</sub> = R + j(ωL − 1/ωC)　　φ = arg Z = ψ<sub>u</sub> − ψ<sub>i</sub></p>
-          <p class="formula">P = UI cos φ（W）　　Q = UI sin φ（var）　　S = UI（VA）</p>
-          <p>P 为有功功率，Q 为无功功率，S 为视在功率。采用负载关联参考方向时，感性负载 Q &gt; 0，容性负载 Q &lt; 0。有效值相量下的复功率可写为电压相量乘电流相量的共轭。</p>
-          <figure>
-            <a href="./figures/rlc.webp" aria-label="查看大图：R、L、C 串联电路"><img src="./figures/rlc.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="R、L、C 串联电路"></a>
-            <figcaption><strong>R、L、C 串联电路</strong>4.4–4.5 PPT，第 2 页。三个元件共用一个电流参考方向，端电压是各段电压的相量和。</figcaption>
+          <h3><span class="section-number">4.5–4.6</span> RLC 串联、阻抗合成与功率 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-12-series-rlc" data-note-page="12">
+            <a href="./diagrams/12-series-rlc.svg" aria-label="查看大图：RLC 串联等效电路"><img src="./diagrams/12-series-rlc.svg" width="350" height="258" alt="RLC 串联等效电路" loading="lazy" decoding="async"></a>
+            <figcaption><strong>RLC 串联等效电路</strong><span>串联电流相同。电阻、电感、电容的参考电压均为上正下负。</span><small>笔记第 12 页</small></figcaption>
           </figure>
+          <figure  id="figure-12-u-triangle" data-note-page="12">
+            <a href="./diagrams/12-u-triangle.svg" aria-label="查看大图：电压三角形"><img src="./diagrams/12-u-triangle.svg" width="360" height="206" alt="电压三角形" loading="lazy" decoding="async"></a>
+            <figcaption><strong>电压三角形</strong><span>竖直边是带符号的电抗电压差 Uₗ − U꜀。</span><small>笔记第 12 页</small></figcaption>
+          </figure>
+          <figure  id="figure-12-u-phasors" data-note-page="12">
+            <a href="./diagrams/12-u-phasors.svg" aria-label="查看大图：串联电压相量作图"><img src="./diagrams/12-u-phasors.svg" width="400" height="252" alt="串联电压相量作图" loading="lazy" decoding="async"></a>
+            <figcaption><strong>串联电压相量作图</strong><span>Uₗ 与 U꜀ 的相量方向相反，端电压上图示为感性工况。</span><small>笔记第 12 页</small></figcaption>
+          </figure>
+          <figure  id="figure-12-z-triangle" data-note-page="12">
+            <a href="./diagrams/12-z-triangle.svg" aria-label="查看大图：阻抗三角形"><img src="./diagrams/12-z-triangle.svg" width="360" height="206" alt="阻抗三角形" loading="lazy" decoding="async"></a>
+            <figcaption><strong>阻抗三角形</strong><span>与电压三角形相似。用 R 与净电抗确定阻抗模和阻抗角。</span><small>笔记第 12 页</small></figcaption>
+          </figure>
+          <figure  id="figure-12-power-triangle" data-note-page="12">
+            <a href="./diagrams/12-power-triangle.svg" aria-label="查看大图：功率三角形"><img src="./diagrams/12-power-triangle.svg" width="360" height="206" alt="功率三角形" loading="lazy" decoding="async"></a>
+            <figcaption><strong>功率三角形</strong><span>感性时 Q 向上，容性时 Q 向下。</span><small>笔记第 12 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mo>=</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>R</mi></msub><mo>+</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>L</mi></msub><mo>+</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">\dot U=\dot U_R+\dot U_L+\dot U_C</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>=</mo><msqrt><mrow><msubsup><mi>U</mi><mi>R</mi><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false">(</mo><msub><mi>U</mi><mi>L</mi></msub><mo>−</mo><msub><mi>U</mi><mi>C</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">U=\sqrt{U_R^2+(U_L-U_C)^2}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>R</mi><mo>+</mo><mi>j</mi><mo stretchy="false">(</mo><msub><mi>X</mi><mi>L</mi></msub><mo>−</mo><msub><mi>X</mi><mi>C</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Z=R+j(X_L-X_C)</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>Z</mi><mi mathvariant="normal">∣</mi><mo>=</mo><msqrt><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>+</mo><mo stretchy="false">(</mo><msub><mi>X</mi><mi>L</mi></msub><mo>−</mo><msub><mi>X</mi><mi>C</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">|Z|=\sqrt{R^2+(X_L-X_C)^2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>φ</mi><mo>=</mo><mi>arctan</mi><mo>⁡</mo><mfrac><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>−</mo><msub><mi>X</mi><mi>C</mi></msub></mrow><mi>R</mi></mfrac></mrow><annotation encoding="application/x-tex">\varphi=\arctan\frac{X_L-X_C}{R}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mtext>串</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><msub><mi>Z</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">Z_{\mathrm{串}}=\sum_k Z_k</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Y</mi><mtext>并</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><mfrac><mn>1</mn><msub><mi>Z</mi><mi>k</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">Y_{\mathrm{并}}=\sum_k\frac1{Z_k}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Z</mi><mtext>并</mtext></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>Y</mi><mtext>并</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">Z_{\mathrm{并}}=\frac1{Y_{\mathrm{并}}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><mi>U</mi><mi>I</mi><mi>cos</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">P=UI\cos\varphi</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>U</mi><mi>I</mi><mi>sin</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">Q=UI\sin\varphi</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><mo>=</mo><mi>U</mi><mi>I</mi><mo>=</mo><msqrt><mrow><msup><mi>P</mi><mn>2</mn></msup><mo>+</mo><msup><mi>Q</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">S=UI=\sqrt{P^2+Q^2}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder accentunder="true"><mi>S</mi><mo stretchy="true">‾</mo></munder><mo>=</mo><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mtext> </mtext><msup><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mtext> </mtext><mo>∗</mo></mrow></msup><mo>=</mo><mi>P</mi><mo>+</mo><mi>j</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">\underline S=\dot U\,\dot I^{\,*}=P+jQ</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>φ</mi><mo>=</mo><mfrac><mi>P</mi><mi>S</mi></mfrac></mrow><annotation encoding="application/x-tex">\cos\varphi=\frac PS</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">串联选公共电流作参考，并联选公共电压。幅值按电压三角形相加，复功率里的电流要取共轭。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/rlc.webp" aria-label="查看大图：课件中的串联 RLC"><img src="./figures/rlc.webp" alt="课件中的串联 RLC" loading="lazy" decoding="async"></a><figcaption><strong>课件中的串联 RLC</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-4-4">
-          <h3><span class="section-number">4.7–4.8</span> 谐振与功率因数提高 <span class="priority">课件重点</span></h3>
-          <p>RLC 串联谐振时 X<sub>L</sub> = X<sub>C</sub>，f₀ = 1/(2π√LC)，此时 |Z| = R。电源有效值一定时，电流最大。若品质因数高，L、C 上的电压幅值可能各自超过端电压，两者相量相抵。并联谐振看输入导纳的虚部是否为零，简单理想并联回路的输入电流在谐振时最小。</p>
-          <p>感性负载并联适量电容可补偿无功、减小上游电流。若负载有功 P 和端电压 U 固定，从 φ₁ 补到 φ₂ 时，单相补偿电容 C = P(tan φ₁ − tan φ₂)/(ωU²)。</p>
+          <h3><span class="section-number">4.7–4.8</span> 串并联谐振与无功补偿 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-14-parallel-rlc" data-note-page="14">
+            <a href="./diagrams/14-parallel-rlc.svg" aria-label="查看大图：并联 RLC 谐振图解"><img src="./diagrams/14-parallel-rlc.svg" width="470" height="173" alt="并联 RLC 谐振图解" loading="lazy" decoding="async"></a>
+            <figcaption><strong>并联 RLC 谐振图解</strong><span>谐振时电容支路与电感支路的电流相量相抵，总电流等于电阻支路电流。</span><small>笔记第 14 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><msub><mi>X</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">X_L=X_C</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mi>L</mi><mi>C</mi></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\omega_0=\frac1{\sqrt{LC}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mn>0</mn></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi><msqrt><mrow><mi>L</mi><mi>C</mi></mrow></msqrt></mrow></mfrac></mrow><annotation encoding="application/x-tex">f_0=\frac1{2\pi\sqrt{LC}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">理想 RLC 分别全串、全并时的品质因数</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Q</mi><mi mathvariant="normal">s</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>ω</mi><mn>0</mn></msub><mi>L</mi></mrow><mi>R</mi></mfrac><mo>=</mo><mfrac><msub><mi>U</mi><mi>L</mi></msub><mi>U</mi></mfrac></mrow><annotation encoding="application/x-tex">Q_{\mathrm{s}}=\frac{\omega_0 L}{R}=\frac{U_L}{U}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>Q</mi><mi mathvariant="normal">p</mi></msub><mo>=</mo><mfrac><mi>R</mi><mrow><msub><mi>ω</mi><mn>0</mn></msub><mi>L</mi></mrow></mfrac><mo>=</mo><mfrac><msub><mi>I</mi><mi>L</mi></msub><mi>I</mi></mfrac></mrow><annotation encoding="application/x-tex">Q_{\mathrm{p}}=\frac{R}{\omega_0 L}=\frac{I_L}{I}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">单相感性负载并联补偿，P 与端电压固定</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>C</mi><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>tan</mi><mo>⁡</mo><msub><mi>φ</mi><mn>1</mn></msub><mo>−</mo><mi>tan</mi><mo>⁡</mo><msub><mi>φ</mi><mn>2</mn></msub><mo stretchy="false">)</mo></mrow><mrow><mi>ω</mi><msup><mi>U</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">C=\frac{P(\tan\varphi_1-\tan\varphi_2)}{\omega U^2}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>串联谐振时总电流最大，L、C 上可能过电压。全并联谐振时电源电流最小，L、C 支路可能过电流。</p>
         </article>
-        <p class="source">课件依据 · 4.1–4.2、4.3、4.4–4.5、4.7–4.8 四份 PPT</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <footer class="chapter-footer"><span>依据手写笔记第 10–14 页</span><a href="#top">返回目录 ↑</a></footer>
+      </section>
+      <section class="chapter" id="chapter-6" aria-labelledby="heading-6">
+        <header class="chapter-head">
+          <span class="chapter-no">第 6 章</span>
+          <h2 id="heading-6">三相电路</h2>
+          <p>分清电源相序、线量与相量、中性线</p>
+        </header>
+        <ul class="subtopics" aria-label="第 6 章小节">
+          <li><a href="#topic-6-1">6.1 三相电动势与线电压</a></li>
+          <li><a href="#topic-6-2">6.2 星形负载与中性点</a></li>
+          <li><a href="#topic-6-3">6.3 三角形负载</a></li>
+          <li><a href="#topic-6-4">6.4 三相功率</a></li>
+        </ul>
+        <article id="topic-6-1">
+          <h3><span class="section-number">6.1</span> 三相电动势与线电压 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-15-emf-phasors" data-note-page="15">
+            <a href="./diagrams/15-emf-phasors.svg" aria-label="查看大图：三相对称电动势相量"><img src="./diagrams/15-emf-phasors.svg" width="352" height="241" alt="三相对称电动势相量" loading="lazy" decoding="async"></a>
+            <figcaption><strong>三相对称电动势相量</strong><span>按 A、B、C 正相序，B 相滞后 A 相 120°，C 相超前 A 相 120°。</span><small>笔记第 15 页</small></figcaption>
+          </figure>
+          <figure  id="figure-15-star-source" data-note-page="15">
+            <a href="./diagrams/15-star-source.svg" aria-label="查看大图：星形电源的三相四线引出"><img src="./diagrams/15-star-source.svg" width="480" height="231" alt="星形电源的三相四线引出" loading="lazy" decoding="async"></a>
+            <figcaption><strong>星形电源的三相四线引出</strong><span>每相电动势由 N 指向该相线，第四根导线接在中性点 N。</span><small>笔记第 15 页</small></figcaption>
+          </figure>
+          <figure  id="figure-15-line-phasors" data-note-page="15">
+            <a href="./diagrams/15-line-phasors.svg" aria-label="查看大图：线电压与相电压的六个相量"><img src="./diagrams/15-line-phasors.svg" width="440" height="307" alt="线电压与相电压的六个相量" loading="lazy" decoding="async"></a>
+            <figcaption><strong>线电压与相电压的六个相量</strong><span>ABC 正相序下，U̇ₐᵦ 比 U̇ₐ 超前 30°。其余两组依次类推。</span><small>笔记第 15 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mi>E</mi><mi mathvariant="normal">∠</mi><msup><mn>0</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\dot E_A=E\angle0^\circ</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>=</mo><mi>E</mi><mi mathvariant="normal">∠</mi><mo stretchy="false">(</mo><mo>−</mo><msup><mn>120</mn><mo>∘</mo></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\dot E_B=E\angle(-120^\circ)</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>C</mi></msub><mo>=</mo><mi>E</mi><mi mathvariant="normal">∠</mi><msup><mn>120</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\dot E_C=E\angle120^\circ</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>+</mo><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>+</mo><msub><mover accent="true"><mi>E</mi><mo>˙</mo></mover><mi>C</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dot E_A+\dot E_B+\dot E_C=0</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">以 A 相为 0°，ABC 正相序</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>−</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>P</mi></msub><mi mathvariant="normal">∠</mi><msup><mn>30</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\dot U_{AB}=\dot U_A-\dot U_B=\sqrt3 U_P\angle30^\circ</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">U_L=\sqrt3 U_P</annotation></semantics></math></span></div></div>
+          </div>
+        </article>
+        <article id="topic-6-2">
+          <h3><span class="section-number">6.2</span> 星形负载与中性点 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure class="wide" id="figure-16-star-load" data-note-page="16">
+            <a href="./diagrams/16-star-load.svg" aria-label="查看大图：三相四线制星形负载"><img src="./diagrams/16-star-load.svg" width="650" height="252" alt="三相四线制星形负载" loading="lazy" decoding="async"></a>
+            <figcaption><strong>三相四线制星形负载</strong><span>N 与 N′ 由中性线相连，Iₙ 取从负载流向电源。拆去中性线后，三相不对称时可能出现中性点位移。</span><small>笔记第 16 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">图中有中性线，Iₙ 由 N′ 指向 N</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mfrac><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>A</mi></msub><msub><mi>Z</mi><mi>A</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\dot I_A=\frac{\dot U_A}{Z_A}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><msub><mi>I</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">I_L=I_P</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>N</mi></msub><mo>=</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>+</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>B</mi></msub><mo>+</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">\dot I_N=\dot I_A+\dot I_B+\dot I_C</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mrow><msup><mi>N</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mi>N</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>A</mi></msub><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>A</mi></msub><mo>+</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>B</mi></msub><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>B</mi></msub><mo>+</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>C</mi></msub><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>C</mi></msub></mrow><mrow><mn>1</mn><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>A</mi></msub><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>B</mi></msub><mo>+</mo><mn>1</mn><mi mathvariant="normal">/</mi><msub><mi>Z</mi><mi>C</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\dot U_{N&#x27;N}=\frac{\dot U_A/Z_A+\dot U_B/Z_B+\dot U_C/Z_C}{1/Z_A+1/Z_B+1/Z_C}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">三相三线制，先求中性点位移再算各相负载电压</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mrow><mi>A</mi><msup><mi>N</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></mrow></msub><mo>=</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>−</mo><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mrow><msup><mi>N</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mi>N</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\dot U_{AN&#x27;}=\dot U_A-\dot U_{N&#x27;N}</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">对称负载时中性线电流为零。不对称负载缺少中性线时，各相负载电压要重新计算。</p>
+        </article>
+        <article id="topic-6-3">
+          <h3><span class="section-number">6.3</span> 三角形负载 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-17-delta-load" data-note-page="17">
+            <a href="./diagrams/17-delta-load.svg" aria-label="查看大图：三角形负载的线电流和相电流"><img src="./diagrams/17-delta-load.svg" width="460" height="252" alt="三角形负载的线电流和相电流" loading="lazy" decoding="async"></a>
+            <figcaption><strong>三角形负载的线电流和相电流</strong><span>以 A → B、B → C、C → A 为三条相电流方向。由 A 节点得 İₐ = İₐᵦ − İ꜀ₐ。</span><small>笔记第 17 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mi>L</mi></msub><mo>=</mo><msub><mi>U</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">U_L=U_P</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><mfrac><msub><mover accent="true"><mi>U</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub><msub><mi>Z</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">\dot I_{AB}=\frac{\dot U_{AB}}{Z_{AB}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>−</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>C</mi><mi>A</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\dot I_A=\dot I_{AB}-\dot I_{CA}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">对称负载、ABC 正相序，箭头如图</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>I</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">I_L=\sqrt3 I_P</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>arg</mi><mo>⁡</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mi>A</mi></msub><mo>=</mo><mi>arg</mi><mo>⁡</mo><msub><mover accent="true"><mi>I</mi><mo>˙</mo></mover><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>−</mo><msup><mn>30</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\arg\dot I_A=\arg\dot I_{AB}-30^\circ</annotation></semantics></math></span></div></div>
+          </div>
+        </article>
+        <article id="topic-6-4">
+          <h3><span class="section-number">6.4</span> 三相功率 <span class="priority">笔记重点</span></h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><msub><mi>P</mi><mi>A</mi></msub><mo>+</mo><msub><mi>P</mi><mi>B</mi></msub><mo>+</mo><msub><mi>P</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">P=P_A+P_B+P_C</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Q</mi><mo>=</mo><msub><mi>Q</mi><mi>A</mi></msub><mo>+</mo><msub><mi>Q</mi><mi>B</mi></msub><mo>+</mo><msub><mi>Q</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">Q=Q_A+Q_B+Q_C</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>P</mi><mo>=</mo><mn>3</mn><msub><mi>U</mi><mi>P</mi></msub><msub><mi>I</mi><mi>P</mi></msub><mi>cos</mi><mo>⁡</mo><mi>φ</mi><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>L</mi></msub><msub><mi>I</mi><mi>L</mi></msub><mi>cos</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">P=3U_PI_P\cos\varphi=\sqrt3U_LI_L\cos\varphi</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Q</mi><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>L</mi></msub><msub><mi>I</mi><mi>L</mi></msub><mi>sin</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">Q=\sqrt3U_LI_L\sin\varphi</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><mo>=</mo><msqrt><mrow><msup><mi>P</mi><mn>2</mn></msup><mo>+</mo><msup><mi>Q</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">S=\sqrt{P^2+Q^2}</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">√3 的线量公式用于对称三相负载，φ 是同相负载电压与电流的相位差。不对称时按相求和。</p>
+        </article>
+        <footer class="chapter-footer"><span>依据手写笔记第 15–17 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-7" aria-labelledby="heading-7">
-        <h2 id="heading-7"><span>第 7 章</span>磁路与铁心线圈电路</h2>
-        <p class="intro">从磁通和磁阻入手，再看铁损和变压器的端口关系。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 7 章</span>
+          <h2 id="heading-7">磁路、铁心线圈与变压器</h2>
+          <p>从磁化曲线读材料，再按匝数比变换</p>
+        </header>
         <ul class="subtopics" aria-label="第 7 章小节">
-          <li><a href="#topic-7-1">7.1 磁场物理量、磁性材料与磁路</a></li>
-          <li><a href="#topic-7-2">7.2 交流铁心线圈</a></li>
-          <li><a href="#topic-7-3">7.3 变压器的电压、电流与阻抗变换</a></li>
-          <li><a href="#topic-7-4">7.4 电磁铁</a></li>
+          <li><a href="#topic-7-1">7.1–7.3 磁路物理量、磁化与磁滞</a></li>
+          <li><a href="#topic-7-2">7.4 铁心线圈与损耗</a></li>
+          <li><a href="#topic-7-3">7.5 变压器、阻抗匹配和绕组极性</a></li>
+          <li><a href="#topic-7-4">7.6 电磁铁</a></li>
         </ul>
         <article id="topic-7-1">
-          <h3><span class="section-number">7.1</span> 磁场物理量、磁性材料与磁路 <span class="priority">课件重点</span></h3>
-          <p>B 表示磁感应强度，H 表示磁场强度。磁通垂直且均匀通过截面时 Φ = BS。在线性近似下 B = μH，μ 跟材料和工作状态有关。</p>
-          <p class="formula">磁动势 F = NI　　磁阻 ℛ = ℓ/(μS)　　单一磁路 Φ = NI/ℛ</p>
-          <p>磁饱和后继续提高励磁，B 增长变慢。磁滞回线表示 B 落后于 H 的变化，周期磁滞损耗与回线面积有关。有气隙时应把铁心段和气隙段的磁阻分别计算，再按磁路连接合并。</p>
+          <h3><span class="section-number">7.1–7.3</span> 磁路物理量、磁化与磁滞 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-18-bh" data-note-page="18">
+            <a href="./diagrams/18-bh.svg" aria-label="查看大图：基本磁化曲线 B–H"><img src="./diagrams/18-bh.svg" width="330" height="215" alt="基本磁化曲线 B–H" loading="lazy" decoding="async"></a>
+            <figcaption><strong>基本磁化曲线 B–H</strong><span>随 H 增大，B 先快速上升，再逐渐接近饱和。</span><small>笔记第 18 页</small></figcaption>
+          </figure>
+          <figure  id="figure-18-mu" data-note-page="18">
+            <a href="./diagrams/18-mu.svg" aria-label="查看大图：磁导率随磁场强度的变化"><img src="./diagrams/18-mu.svg" width="330" height="215" alt="磁导率随磁场强度的变化" loading="lazy" decoding="async"></a>
+            <figcaption><strong>磁导率随磁场强度的变化</strong><span>图中 μ 是同一点的 B/H，随工作点变化。</span><small>笔记第 18 页</small></figcaption>
+          </figure>
+          <figure  id="figure-18-hysteresis" data-note-page="18">
+            <a href="./diagrams/18-hysteresis.svg" aria-label="查看大图：磁滞回线"><img src="./diagrams/18-hysteresis.svg" width="340" height="242" alt="磁滞回线" loading="lazy" decoding="async"></a>
+            <figcaption><strong>磁滞回线</strong><span>H = 0 时读剩磁 Bᵣ，B = 0 时读矫顽力的大小 H꜀。</span><small>笔记第 18 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Φ</mi><mo>=</mo><mi>B</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Phi=BS</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>∮</mo><mi mathvariant="bold">H</mi><mo>⋅</mo><mi mathvariant="normal">d</mi><mi mathvariant="bold">ℓ</mi><mo>=</mo><mo>∑</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">\oint\mathbf H\cdot\mathrm d\boldsymbol\ell=\sum I</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><mi>B</mi><mi>H</mi></mfrac></mrow><annotation encoding="application/x-tex">\mu=\frac BH</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>μ</mi><mi>r</mi></msub><mo>=</mo><mfrac><mi>μ</mi><msub><mi>μ</mi><mn>0</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\mu_r=\frac{\mu}{\mu_0}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">均匀磁路的近似模型</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>F</mi><mo>=</mo><mi>N</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">F=NI</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="script">R</mi><mo>=</mo><mfrac><mi mathvariant="normal">ℓ</mi><mrow><mi>μ</mi><mi>S</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mathcal R=\frac{\ell}{\mu S}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">Φ</mi><mo>=</mo><mfrac><mi>F</mi><mi mathvariant="script">R</mi></mfrac></mrow><annotation encoding="application/x-tex">\Phi=\frac{F}{\mathcal R}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>软磁材料的矫顽力小，常用于铁心。硬磁材料的矫顽力较大，适合做永磁体。</p>
         </article>
         <article id="topic-7-2">
-          <h3><span class="section-number">7.2</span> 交流铁心线圈 <span class="priority">课件重点</span></h3>
-          <p>正弦主磁通时，N 匝线圈的感应电动势有效值 E = 4.44 fNΦ<sub>m</sub>。若线圈电阻压降与漏磁影响较小，U ≈ E。频率下降而电压维持原值时，主磁通增大，铁心可能接近饱和。</p>
-          <p>铜损近似 I²R。铁损主要包含磁滞损耗与涡流损耗，叠片铁心可以减小涡流。带铁心线圈的交流励磁特性受材料非线性影响。</p>
+          <h3><span class="section-number">7.4</span> 铁心线圈与损耗</h3>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">正弦主磁通，忽略绕组与漏抗压降时 U ≈ E</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>E</mi><mo>=</mo><mn>4.44</mn><mtext> </mtext><mi>f</mi><mi>N</mi><msub><mi mathvariant="normal">Φ</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">E=4.44\,fN\Phi_m</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>U</mi><mo>≈</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">U\approx E</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">u</mi></mrow></msub><mo>≈</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">P_{\mathrm{Cu}}\approx I^2R</annotation></semantics></math></span></div></div>
+          </div>
+          <p>铁损主要包括磁滞和涡流损耗。叠片铁心减小涡流；电压不变却降低频率，主磁通增大，可能饱和。</p>
         </article>
         <article id="topic-7-3">
-          <h3><span class="section-number">7.3</span> 变压器的电压、电流与阻抗变换 <span class="priority">课件重点</span></h3>
-          <p>在理想变压器模型中，设匝数比 k = N₁/N₂。用有效值大小比较时，电压随匝数同倍比，电流反比。负载阻抗折算到一次侧要乘匝数比的平方。</p>
-          <p class="formula">U₁/U₂ = k　　I₁/I₂ = 1/k　　Z′<sub>L</sub> = k²Z<sub>L</sub></p>
-          <p>实际变压器空载时二次侧开路，I₂ = 0，一次侧仍有励磁电流和铁损分量。区分同名端与相位方向时，要结合图上的绕向和参考极性。</p>
-          <figure>
-            <a href="./figures/xfmr-symbol.webp" aria-label="查看大图：变压器的电路符号"><img src="./figures/xfmr-symbol.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="变压器的电路符号"></a>
-            <figcaption><strong>变压器的电路符号</strong>7.3 PPT，第 7 页。左右绕组通过铁心磁耦合，各有独立端子。</figcaption>
+          <h3><span class="section-number">7.5</span> 变压器、阻抗匹配和绕组极性 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-19-transformer-core" data-note-page="19">
+            <a href="./diagrams/19-transformer-core.svg" aria-label="查看大图：带负载的铁心变压器"><img src="./diagrams/19-transformer-core.svg" width="548" height="232" alt="带负载的铁心变压器" loading="lazy" decoding="async"></a>
+            <figcaption><strong>带负载的铁心变压器</strong><span>一次与二次绕组电路分开，主磁通沿铁心闭合，二次端接负载。</span><small>笔记第 19 页</small></figcaption>
           </figure>
+          <figure  id="figure-19-matching" data-note-page="19">
+            <a href="./diagrams/19-matching.svg" aria-label="查看大图：用变压器做阻抗匹配"><img src="./diagrams/19-matching.svg" width="480" height="204" alt="用变压器做阻抗匹配" loading="lazy" decoding="async"></a>
+            <figcaption><strong>用变压器做阻抗匹配</strong><span>笔记例采用 10∶1，副边 1 Ω 折算为原边 100 Ω，等于源内阻。</span><small>笔记第 19 页</small></figcaption>
+          </figure>
+          <figure  id="figure-19-polarity" data-note-page="19">
+            <a href="./diagrams/19-polarity.svg" aria-label="查看大图：同名端与异名端"><img src="./diagrams/19-polarity.svg" width="390" height="187" alt="同名端与异名端" loading="lazy" decoding="async"></a>
+            <figcaption><strong>同名端与异名端</strong><span>1 与 3 同名，1 与 4 异名。点号表示同名端。</span><small>笔记第 19 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">理想变压器，电压电流比取有效值大小</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>k</mi><mo>=</mo><mfrac><msub><mi>N</mi><mn>1</mn></msub><msub><mi>N</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>U</mi><mn>1</mn></msub><msub><mi>U</mi><mn>2</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">k=\frac{N_1}{N_2}=\frac{U_1}{U_2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msub><mi>I</mi><mn>1</mn></msub><msub><mi>I</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>k</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{I_1}{I_2}=\frac1k</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msubsup><mi>Z</mi><mi>L</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msubsup><mo>=</mo><msup><mi>k</mi><mn>2</mn></msup><msub><mi>Z</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">Z&#x27;_L=k^2Z_L</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">单相额定容量与图中匹配例</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>S</mi><mi>N</mi></msub><mo>=</mo><msub><mi>U</mi><mrow><mn>2</mn><mi>N</mi></mrow></msub><msub><mi>I</mi><mrow><mn>2</mn><mi>N</mi></mrow></msub></mrow><annotation encoding="application/x-tex">S_N=U_{2N}I_{2N}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>100</mn><mrow><mn>100</mn><mo>+</mo><mn>100</mn></mrow></mfrac><mo>⋅</mo><mn>8</mn><mtext> </mtext><mi mathvariant="normal">V</mi><mo>=</mo><mn>4</mn><mtext> </mtext><mi mathvariant="normal">V</mi></mrow><annotation encoding="application/x-tex">U_1=\frac{100}{100+100}\cdot8\,\mathrm V=4\,\mathrm V</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">看同名端判断瞬时极性。实际变压器副边开路时，原边仍有励磁电流。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/xfmr-symbol.webp" aria-label="查看大图：课件中的变压器符号"><img src="./figures/xfmr-symbol.webp" alt="课件中的变压器符号" loading="lazy" decoding="async"></a><figcaption><strong>课件中的变压器符号</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-7-4">
-          <h3><span class="section-number">7.4</span> 电磁铁</h3>
-          <p>通电线圈建立磁场，铁心与衔铁在气隙处产生磁吸力。电磁铁可用于接触器和电磁执行机构。交流电磁铁衔铁未吸合时气隙较大，线圈电感较小，通电电流通常大于吸合后。短路环形成相位不同的辅助磁通，能减轻吸力周期性变化带来的振动。</p>
+          <h3><span class="section-number">7.6</span> 电磁铁</h3>
+          <p>交流电磁铁衔铁未吸合时气隙较大，电感较小，电流通常较大。短路环的辅助磁通可减轻吸力振动。</p>
         </article>
-        <p class="source">课件依据 · 第 7 章六份 PPT。三份磁场与磁路专题合并阅读</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <footer class="chapter-footer"><span>依据手写笔记第 18–19 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-8" aria-labelledby="heading-8">
-        <h2 id="heading-8"><span>第 8 章</span>交流电动机</h2>
-        <p class="intro">把旋转磁场转速、转子转速和转子电流频率分开。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 8 章</span>
+          <h2 id="heading-8">交流电动机</h2>
+          <p>用相序判转向，用转差率读特性曲线</p>
+        </header>
         <ul class="subtopics" aria-label="第 8 章小节">
-          <li><a href="#topic-8-1">8.1–8.2 三相异步电动机的结构与转动原理</a></li>
-          <li><a href="#topic-8-2">8.3–8.4 转子电路、转矩与机械特性</a></li>
-          <li><a href="#topic-8-3">8.5 直接起动与降压起动</a></li>
-          <li><a href="#topic-8-4">8.6、8.8–8.9 调速、制动与铭牌</a></li>
-          <li><a href="#topic-8-5">8.11 单相异步电动机</a></li>
+          <li><a href="#topic-8-1">8.2–8.3 定转子、旋转磁场与转差率</a></li>
+          <li><a href="#topic-8-2">8.4 转子每相电路</a></li>
+          <li><a href="#topic-8-5">8.5–8.6 转矩、机械特性与铭牌</a></li>
+          <li><a href="#topic-8-3">8.7 直接起动与 Y–Δ 降压起动</a></li>
+          <li><a href="#topic-8-4">8.8–8.9 调速与制动</a></li>
+          <li><a href="#topic-8-6">课件补充 单相异步电动机</a></li>
         </ul>
         <article id="topic-8-1">
-          <h3><span class="section-number">8.1–8.2</span> 三相异步电动机的结构与转动原理 <span class="priority">课件重点</span></h3>
-          <p>定子三相绕组产生旋转磁场，转子导体切割磁场后产生感应电流，并受到电磁转矩。鼠笼转子以导条和端环组成闭路，绕线转子可经滑环接入外电阻。调换任意两相可改变旋转磁场方向。</p>
-          <p class="formula">n₁ = 60f₁/p（r/min）　　s = (n₁ − n)/n₁</p>
-          <p>其中 p 是极对数。50 Hz、四极电机的 p = 2，同步转速 n₁ = 1500 r/min。若转子转速 1440 r/min，转差率为 4%。</p>
+          <h3><span class="section-number">8.2–8.3</span> 定转子、旋转磁场与转差率 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-20-motor-section" data-note-page="20">
+            <a href="./diagrams/20-motor-section.svg" aria-label="查看大图：异步电动机定子、转子与三相绕组"><img src="./diagrams/20-motor-section.svg" width="444" height="260" alt="异步电动机定子、转子与三相绕组" loading="lazy" decoding="async"></a>
+            <figcaption><strong>异步电动机定子、转子与三相绕组</strong><span>外环是定子，内圆是转子，三相定子绕组的轴线在空间错开。</span><small>笔记第 20 页</small></figcaption>
+          </figure>
+          <figure  id="figure-20-stator-winding" data-note-page="20">
+            <a href="./diagrams/20-stator-winding.svg" aria-label="查看大图：三相定子绕组与电流参考方向"><img src="./diagrams/20-stator-winding.svg" width="410" height="235" alt="三相定子绕组与电流参考方向" loading="lazy" decoding="async"></a>
+            <figcaption><strong>三相定子绕组与电流参考方向</strong><span>三组绕组按星形连接。在图示相序和绕组布置下，合成磁场依次转过各相轴线。</span><small>笔记第 20 页</small></figcaption>
+          </figure>
+          <figure  id="figure-20-three-waveforms" data-note-page="20">
+            <a href="./diagrams/20-three-waveforms.svg" aria-label="查看大图：三相电流波形和四个观察时刻"><img src="./diagrams/20-three-waveforms.svg" width="506" height="234" alt="三相电流波形和四个观察时刻" loading="lazy" decoding="async"></a>
+            <figcaption><strong>三相电流波形和四个观察时刻</strong><span>三相电流互差 120°。虚线对应笔记中选取的 0°、60°、120°、180°。</span><small>笔记第 20 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><mn>60</mn><msub><mi>f</mi><mn>1</mn></msub></mrow><mi>p</mi></mfrac></mrow><annotation encoding="application/x-tex">n_0=\frac{60f_1}{p}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>−</mo><mi>n</mi></mrow><msub><mi>n</mi><mn>0</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">s=\frac{n_0-n}{n_0}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>n</mi><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>s</mi><mo stretchy="false">)</mo><msub><mi>n</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">n=(1-s)n_0</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">p 是极对数。调换 A、B、C 任意两相，旋转磁场反向。起动时 n = 0、s = 1，正常电动运行时 n &lt; n₀。</p>
         </article>
         <article id="topic-8-2">
-          <h3><span class="section-number">8.3–8.4</span> 转子电路、转矩与机械特性 <span class="priority">课件重点</span></h3>
-          <p>电动状态下常用 f₂ = sf₁，E₂(s) = sE₂₀，X₂(s) = sX₂₀，下标 20 表示转子静止时的量。转子静止时 s = 1，接近同步速时 s 接近 0。</p>
-          <p>曲线上要分清额定转矩、最大转矩和起动转矩。固定频率和电机参数时，在相同转差率下转矩近似与定子电压平方成正比。起动转矩须足以克服起动负载转矩。</p>
-        </article>
-        <article id="topic-8-3">
-          <h3><span class="section-number">8.5</span> 直接起动与降压起动 <span class="priority">课件重点</span></h3>
-          <p>直接起动线路简单，起动电流较大。Y–Δ 起动适用于在该电网线电压下额定运行时定子应接 Δ、且六端可引出的电机。起动接 Y，每相承受的电压是 Δ 接时的 1/√3，电源线电流和起动转矩约为直接 Δ 起动的 1/3。负载起动转矩需求较大时，要核对能否带动。</p>
-          <figure>
-            <a href="./figures/motor.webp" aria-label="查看大图：Δ 接与 Y 接的起动电流比较"><img src="./figures/motor.webp" width="1774" height="887" loading="lazy" decoding="async" alt="Δ 接与 Y 接的起动电流比较"></a>
-            <figcaption><strong>Δ 接与 Y 接的起动电流比较</strong>8-456789 PPT，第 19 页。比较同一电源线电压和同一相绕组阻抗。</figcaption>
+          <h3><span class="section-number">8.4</span> 转子每相电路 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-21-rotor-coupling" data-note-page="21">
+            <a href="./diagrams/21-rotor-coupling.svg" aria-label="查看大图：定子和转子每相绕组的电磁耦合"><img src="./diagrams/21-rotor-coupling.svg" width="420" height="231" alt="定子和转子每相绕组的电磁耦合" loading="lazy" decoding="async"></a>
+            <figcaption><strong>定子和转子每相绕组的电磁耦合</strong><span>定子加交变电压，转子回路闭合，转子侧电动势频率与转差率有关。</span><small>笔记第 21 页</small></figcaption>
           </figure>
-        </article>
-        <article id="topic-8-4">
-          <h3><span class="section-number">8.6、8.8–8.9</span> 调速、制动与铭牌 <span class="priority">课件重点</span></h3>
-          <p>由 n = (1−s)60f₁/p 可知，调速可改变 f₁、p 或 s。基频以下常令 U/f 近似恒定，基频以上受电压上限约束进入弱磁区。</p>
-          <p>能耗制动把机械能转为损耗，反接制动通过改变供电相序产生反向转矩，转速接近零时应切除反接电源。反馈制动时转子转速超过同向同步转速，机械能可向电源侧回送。</p>
-          <p class="formula">三相输入功率 P₁ = √3 U<sub>L</sub>I<sub>L</sub>cos φ　　η = P₂/P₁　　T = 9550P₂/n</p>
-          <p>末式中 P₂ 用 kW、n 用 r/min、T 得 N·m。铭牌额定功率通常指轴输出功率。Y 接时 U<sub>L</sub> = √3U<sub>ph</sub>、I<sub>L</sub> = I<sub>ph</sub>。Δ 接时 U<sub>L</sub> = U<sub>ph</sub>、I<sub>L</sub> = √3I<sub>ph</sub>。</p>
+          <figure  id="figure-22-rotor-current" data-note-page="22">
+            <a href="./diagrams/22-rotor-current.svg" aria-label="查看大图：转子电流 I₂ 随转差率 s 的变化"><img src="./diagrams/22-rotor-current.svg" width="420" height="220" alt="转子电流 I₂ 随转差率 s 的变化" loading="lazy" decoding="async"></a>
+            <figcaption><strong>转子电流 I₂ 随转差率 s 的变化</strong><span>曲线按简化表达式绘制。低转差近似成正比，高转差时上升趋缓。</span><small>笔记第 22 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>f</mi><mn>2</mn></msub><mo>=</mo><mi>s</mi><msub><mi>f</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">f_2=sf_1</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>E</mi><mn>2</mn></msub><mo>=</mo><mi>s</mi><msub><mi>E</mi><mn>20</mn></msub></mrow><annotation encoding="application/x-tex">E_2=sE_{20}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mi>s</mi><msub><mi>X</mi><mn>20</mn></msub></mrow><annotation encoding="application/x-tex">X_2=sX_{20}</annotation></semantics></math></span></div></div>
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mi>s</mi><msub><mi>E</mi><mn>20</mn></msub></mrow><msqrt><mrow><msubsup><mi>R</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false">(</mo><mi>s</mi><msub><mi>X</mi><mn>20</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">I_2=\frac{sE_{20}}{\sqrt{R_2^2+(sX_{20})^2}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><msub><mi>φ</mi><mn>2</mn></msub><mo>=</mo><mfrac><msub><mi>R</mi><mn>2</mn></msub><msqrt><mrow><msubsup><mi>R</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false">(</mo><mi>s</mi><msub><mi>X</mi><mn>20</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\cos\varphi_2=\frac{R_2}{\sqrt{R_2^2+(sX_{20})^2}}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>下标 20 表示转子静止时的量。低转差率时 I₂ 近似与 s 成正比。</p>
         </article>
         <article id="topic-8-5">
-          <h3><span class="section-number">8.11</span> 单相异步电动机</h3>
-          <p>理想单相绕组产生脉动磁场，可分解成两组等幅反向旋转磁场。转子静止时两个起动转矩相抵。电容分相式加辅助绕组并串电容，使主、辅绕组电流错相，形成起动转矩。</p>
+          <h3><span class="section-number">8.5–8.6</span> 转矩、机械特性与铭牌 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid">
+          <figure  id="figure-22-torque-slip" data-note-page="22">
+            <a href="./diagrams/22-torque-slip.svg" aria-label="查看大图：电磁转矩 T–s 特性"><img src="./diagrams/22-torque-slip.svg" width="420" height="220" alt="电磁转矩 T–s 特性" loading="lazy" decoding="async"></a>
+            <figcaption><strong>电磁转矩 T–s 特性</strong><span>sₘ 为临界转差率。s = 1 对应起动转矩。</span><small>笔记第 22 页</small></figcaption>
+          </figure>
+          <figure  id="figure-22-speed-torque" data-note-page="22">
+            <a href="./diagrams/22-speed-torque.svg" aria-label="查看大图：转速–转矩机械特性"><img src="./diagrams/22-speed-torque.svg" width="420" height="235" alt="转速–转矩机械特性" loading="lazy" decoding="async"></a>
+            <figcaption><strong>转速–转矩机械特性</strong><span>纵轴为转速，横轴为转矩。n = 0 读 Tₛₜ，最高转矩处读 Tₘₐₓ。</span><small>笔记第 22 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><p class="equation-label">简化电路模型，电源频率固定</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>T</mi><mo>=</mo><mi>k</mi><mfrac><mrow><mi>s</mi><msub><mi>R</mi><mn>2</mn></msub><msubsup><mi>U</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mrow><msubsup><mi>R</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false">(</mo><mi>s</mi><msub><mi>X</mi><mn>20</mn></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">T=k\frac{sR_2U_1^2}{R_2^2+(sX_{20})^2}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>s</mi><mi>m</mi></msub><mo>=</mo><mfrac><msub><mi>R</mi><mn>2</mn></msub><msub><mi>X</mi><mn>20</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">s_m=\frac{R_2}{X_{20}}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mi>max</mi><mo>⁡</mo></msub><mo>=</mo><mi>k</mi><mfrac><msubsup><mi>U</mi><mn>1</mn><mn>2</mn></msubsup><mrow><mn>2</mn><msub><mi>X</mi><mn>20</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">T_{\max}=k\frac{U_1^2}{2X_{20}}</annotation></semantics></math></span></div></div>
+            <div class="equation"><p class="equation-label">末式中 P₂ₙ 用 kW、nₙ 用 r/min、Tₙ 得 N·m</p><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><msub><mi>U</mi><mi>L</mi></msub><msub><mi>I</mi><mi>L</mi></msub><mi>cos</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">P_1=\sqrt3 U_LI_L\cos\varphi</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>η</mi><mo>=</mo><mfrac><msub><mi>P</mi><mn>2</mn></msub><msub><mi>P</mi><mn>1</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\eta=\frac{P_2}{P_1}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>T</mi><mi>N</mi></msub><mo>=</mo><mn>9550</mn><mfrac><msub><mi>P</mi><mrow><mn>2</mn><mi>N</mi></mrow></msub><msub><mi>n</mi><mi>N</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">T_N=9550\frac{P_{2N}}{n_N}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>改变 R₂ 会移动临界转差率；在该简化模型下，最大转矩与 R₂ 无关，随 U₁² 变化。</p>
         </article>
-        <p class="source">课件依据 · 8-123、8-456789、8-11 三份 PPT</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <article id="topic-8-3">
+          <h3><span class="section-number">8.7</span> 直接起动与 Y–Δ 降压起动 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure  id="figure-23-starting-curve" data-note-page="23">
+            <a href="./diagrams/23-starting-curve.svg" aria-label="查看大图：从机械特性读起动转矩"><img src="./diagrams/23-starting-curve.svg" width="420" height="235" alt="从机械特性读起动转矩" loading="lazy" decoding="async"></a>
+            <figcaption><strong>从机械特性读起动转矩</strong><span>纵轴为转速，横轴为转矩。n = 0 读 Tₛₜ，最高转矩处读 Tₘₐₓ。</span><small>笔记第 23 页</small></figcaption>
+          </figure>
+          </div>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msub><mi>U</mi><mrow><mi>P</mi><mo separator="true">,</mo><mi>Y</mi></mrow></msub><msub><mi>U</mi><mrow><mi>P</mi><mo separator="true">,</mo><mi mathvariant="normal">Δ</mi></mrow></msub></mfrac><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>3</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\frac{U_{P,Y}}{U_{P,\Delta}}=\frac1{\sqrt3}</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msub><mi>I</mi><mrow><mi>L</mi><mo separator="true">,</mo><mi>Y</mi></mrow></msub><msub><mi>I</mi><mrow><mi>L</mi><mo separator="true">,</mo><mi mathvariant="normal">Δ</mi></mrow></msub></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{I_{L,Y}}{I_{L,\Delta}}=\frac13</annotation></semantics></math></span><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><msub><mi>T</mi><mrow><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo separator="true">,</mo><mi>Y</mi></mrow></msub><msub><mi>T</mi><mrow><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi></mrow><mo separator="true">,</mo><mi mathvariant="normal">Δ</mi></mrow></msub></mfrac><mo>≈</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{T_{\mathrm{st},Y}}{T_{\mathrm{st},\Delta}}\approx\frac13</annotation></semantics></math></span></div></div>
+          </div>
+          <p class="takeaway">同一电源线电压下比较，电机额定运行应接 Δ，且绕组六端可引出。降压起动时也要验算负载所需的起动转矩。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/motor.webp" aria-label="查看大图：课件中的 Δ 接与 Y 接"><img src="./figures/motor.webp" alt="课件中的 Δ 接与 Y 接" loading="lazy" decoding="async"></a><figcaption><strong>课件中的 Δ 接与 Y 接</strong></figcaption></figure>
+            </div>
+          </details>
+        </article>
+        <article id="topic-8-4">
+          <h3><span class="section-number">8.8–8.9</span> 调速与制动</h3>
+          <div class="equations">
+            <div class="equation"><div class="math-row" tabindex="0"><span class="math-display"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>n</mi><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>s</mi><mo stretchy="false">)</mo><mfrac><mrow><mn>60</mn><msub><mi>f</mi><mn>1</mn></msub></mrow><mi>p</mi></mfrac></mrow><annotation encoding="application/x-tex">n=(1-s)\frac{60f_1}{p}</annotation></semantics></math></span></div></div>
+          </div>
+          <p>调速可改变频率、极对数或转差率。能耗制动切掉交流后通入直流，反接制动调换两相，反馈制动在转速超过同向同步转速时将能量回送。</p>
+        </article>
+        <article id="topic-8-6">
+          <h3><span class="section-number">课件补充</span> 单相异步电动机</h3>
+          <p>单相绕组的脉动磁场可分解成等幅反向的旋转磁场，静止时转矩相抵。电容分相用辅助绕组产生起动转矩。</p>
+        </article>
+        <footer class="chapter-footer"><span>依据手写笔记第 20–24 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
       <section class="chapter" id="chapter-9" aria-labelledby="heading-9">
-        <h2 id="heading-9"><span>第 9 章</span>继电接触器控制系统</h2>
-        <p class="intro">分清主回路和控制回路，再沿线看自锁、互锁和保护。</p>
+        <header class="chapter-head">
+          <span class="chapter-no">第 9 章</span>
+          <h2 id="heading-9">继电接触器控制系统</h2>
+          <p>沿主回路看相序，沿控制回路看自锁与互锁</p>
+        </header>
         <ul class="subtopics" aria-label="第 9 章小节">
           <li><a href="#topic-9-1">9.1 常用控制电器</a></li>
           <li><a href="#topic-9-2">9.2 直接起动与自锁</a></li>
           <li><a href="#topic-9-3">9.3 正反转与互锁</a></li>
         </ul>
         <article id="topic-9-1">
-          <h3><span class="section-number">9.1</span> 常用控制电器 <span class="priority">课件重点</span></h3>
-          <p>按钮按下时常开触点闭合、常闭触点断开，松手复位。接触器线圈得电会带动同名触点转换，主触点用于接通电机主回路，辅助触点用于控制。熔断器 FU 用于短路保护，热继电器 FR 用于持续过载保护，控制回路通常串 FR 的常闭触点。</p>
+          <h3><span class="section-number">9.1</span> 常用控制电器 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure class="wide" id="figure-25-symbols" data-note-page="25">
+            <a href="./diagrams/25-symbols.svg" aria-label="查看大图：常用控制元件图形符号"><img src="./diagrams/25-symbols.svg" width="586" height="285" alt="常用控制元件图形符号" loading="lazy" decoding="async"></a>
+            <figcaption><strong>常用控制元件图形符号</strong><span>QS 三极组合开关；SB 常开与常闭；FR 发热元件与常闭触点；FU 熔断器；M 三相电动机。</span><small>笔记第 25 页</small></figcaption>
+          </figure>
+          </div>
+          <p>按钮按下后改变触点状态，松手复位。接触器主触点通断主回路，辅助触点用于控制。FR 发热元件串主回路，FR 常闭触点串控制回路。FU 用于短路保护。</p>
         </article>
         <article id="topic-9-2">
-          <h3><span class="section-number">9.2</span> 直接起动与自锁 <span class="priority">课件重点</span></h3>
-          <p>沿控制回路追踪：按下启动按钮 SB2，KM 线圈得电，主触点闭合，电机启动。与 SB2 并联的 KM 常开辅助触点闭合，松开 SB2 后线圈仍有电。按下停止按钮 SB1，或 FR 常闭触点因过载断开，线圈失电，自锁解除。</p>
-          <figure>
-            <a href="./figures/starter.webp" aria-label="查看大图：鼠笼式电动机直接起动原理图"><img src="./figures/starter.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="鼠笼式电动机直接起动原理图"></a>
-            <figcaption><strong>鼠笼式电动机直接起动原理图</strong>9-123 PPT，第 29 页。沿节点 1 → 3 → 5 → 4 → 2 追踪控制回路。</figcaption>
-          </figure>
+          <h3><span class="section-number">9.2</span> 直接起动与自锁</h3>
+          <p class="takeaway">按下 SB2，KM 线圈得电。与 SB2 并联的 KM 常开触点闭合，松手仍保持。SB1 或 FR 常闭触点断开，解除自锁。</p>
+          <details class="ppt" open>
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/starter.webp" aria-label="查看大图：鼠笼式电动机直接起动"><img src="./figures/starter.webp" alt="鼠笼式电动机直接起动" loading="lazy" decoding="async"></a><figcaption><strong>鼠笼式电动机直接起动</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
         <article id="topic-9-3">
-          <h3><span class="section-number">9.3</span> 正反转与互锁 <span class="priority">课件重点</span></h3>
-          <p>正转与反转接触器的主回路有两相互换。各接触器的一对常开辅助触点可并联于自己的启动按钮形成自锁，各自的常闭辅助触点串入对方线圈支路形成电气互锁。</p>
-          <p class="note">自锁常开触点维持本支路。互锁常闭触点切断对方支路，防止两个接触器同时闭合造成相间短路。</p>
-          <figure>
-            <a href="./figures/interlock.webp" aria-label="查看大图：正反转接触器的电气互锁"><img src="./figures/interlock.webp" width="2046" height="768" loading="lazy" decoding="async" alt="正反转接触器的电气互锁"></a>
-            <figcaption><strong>正反转接触器的电气互锁</strong>9-123 PPT，第 40 页控制回路。每个线圈回路串对方的常闭辅助触点。</figcaption>
+          <h3><span class="section-number">9.3</span> 正反转与互锁 <span class="priority">笔记重点</span></h3>
+          <div class="diagram-grid single">
+          <figure class="wide" id="figure-26-reversing-power" data-note-page="26">
+            <a href="./diagrams/26-reversing-power.svg" aria-label="查看大图：正反转主回路的相序换接"><img src="./diagrams/26-reversing-power.svg" width="560" height="330" alt="正反转主回路的相序换接" loading="lazy" decoding="async"></a>
+            <figcaption><strong>正反转主回路的相序换接</strong><span>正转 KMF 将 A、B、C 依次送到 U、V、W；反转 KMR 交换 A 与 C。交叉线用跨线弧表示未连接。</span><small>笔记第 26 页</small></figcaption>
           </figure>
+          </div>
+          <p class="takeaway">主回路换 A、C 两相，B 相保留。各接触器自己的常开触点用于自锁，对方的常闭触点串进本线圈支路构成电气互锁。</p>
+          <details class="ppt">
+            <summary>课件图解</summary>
+            <div class="diagram-grid single">
+              <figure><a href="./figures/interlock.webp" aria-label="查看大图：正反转控制回路的电气互锁"><img src="./figures/interlock.webp" alt="正反转控制回路的电气互锁" loading="lazy" decoding="async"></a><figcaption><strong>正反转控制回路的电气互锁</strong></figcaption></figure>
+            </div>
+          </details>
         </article>
-        <p class="source">课件依据 · 9-123 PPT，第 1–41 页</p>
-        <a class="back-top" href="#top">返回顶部 ↑</a>
+        <footer class="chapter-footer"><span>依据手写笔记第 25–26 页</span><a href="#top">返回目录 ↑</a></footer>
       </section>
     </main>
   </div>

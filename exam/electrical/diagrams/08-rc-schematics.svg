@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270">
+<title>零输入、零状态与全响应的三个 RC 回路</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<g transform="translate(67 75) rotate(0)">
+<path d="M-33 0H-17 M17 0H33" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="67" y="60" class="math" text-anchor="middle">S</text>
+<g transform="translate(144 75) rotate(0)">
+<path d="M-44 0H-16 M16 0H44" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="144" y="61" class="math" text-anchor="middle">R</text>
+<g transform="translate(188 126) rotate(90)">
+<path d="M-51 0H-5 M5 0H51" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="214" y="131" class="math" text-anchor="middle">C</text>
+<path d="M34 177h154" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 75v102" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="213" y="106" class="math red" text-anchor="middle">+</text>
+<text x="213" y="157" class="math red" text-anchor="middle">−</text>
+<path d="M171 43L115 43" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="143" y="33" class="math blue" text-anchor="middle">i</text>
+<text x="109" y="204" class="math" text-anchor="middle">u꜀(0⁺) ≠ 0</text>
+<text x="109" y="226" class="small" text-anchor="middle">零输入</text>
+<g transform="translate(300 75) rotate(0)">
+<path d="M-33 0H-17 M17 0H33" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="300" y="60" class="math" text-anchor="middle">S</text>
+<g transform="translate(377 75) rotate(0)">
+<path d="M-44 0H-16 M16 0H44" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="377" y="61" class="math" text-anchor="middle">R</text>
+<g transform="translate(421 126) rotate(90)">
+<path d="M-51 0H-5 M5 0H51" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="447" y="131" class="math" text-anchor="middle">C</text>
+<path d="M267 177h154" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(267 126) rotate(90)">
+<path d="M-51 0H-12 M12 0H51" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="238" y="131" class="math" text-anchor="middle">U</text>
+<text x="238" y="103" class="math red" text-anchor="middle">+</text>
+<text x="238" y="155" class="math red" text-anchor="middle">−</text>
+<text x="446" y="106" class="math red" text-anchor="middle">+</text>
+<text x="446" y="157" class="math red" text-anchor="middle">−</text>
+<path d="M348 43L404 43" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="376" y="33" class="math blue" text-anchor="middle">i</text>
+<text x="342" y="204" class="math" text-anchor="middle">u꜀(0⁺) = 0</text>
+<text x="342" y="226" class="small" text-anchor="middle">零状态</text>
+<g transform="translate(533 75) rotate(0)">
+<path d="M-33 0H-17 M17 0H33" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-17 0l28 -12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="17" cy="0" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="533" y="60" class="math" text-anchor="middle">S</text>
+<g transform="translate(610 75) rotate(0)">
+<path d="M-44 0H-16 M16 0H44" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="610" y="61" class="math" text-anchor="middle">R</text>
+<g transform="translate(654 126) rotate(90)">
+<path d="M-51 0H-5 M5 0H51" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5 -12V12 M5 -12V12" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="680" y="131" class="math" text-anchor="middle">C</text>
+<path d="M500 177h154" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(500 126) rotate(90)">
+<path d="M-51 0H-12 M12 0H51" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="471" y="131" class="math" text-anchor="middle">U</text>
+<text x="471" y="103" class="math red" text-anchor="middle">+</text>
+<text x="471" y="155" class="math red" text-anchor="middle">−</text>
+<text x="679" y="106" class="math red" text-anchor="middle">+</text>
+<text x="679" y="157" class="math red" text-anchor="middle">−</text>
+<path d="M637 43L581 43" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="609" y="33" class="math blue" text-anchor="middle">i</text>
+<text x="575" y="204" class="math" text-anchor="middle">u꜀(0⁺) ≠ 0</text>
+<text x="575" y="226" class="small" text-anchor="middle">全响应</text>
+</svg>

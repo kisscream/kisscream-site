@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 168">
+<title>实际电流源等效模型</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M93 31H326 M93 135H326" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(93 83) rotate(-90)">
+<path d="M-52 0H-12 M12 0H52" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="63" y="89" class="math" text-anchor="middle">Iₛ</text>
+<g transform="translate(205 83) rotate(90)">
+<path d="M-52 0H-16 M16 0H52" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="233" y="88" class="math" text-anchor="middle">R₀</text>
+<circle cx="205" cy="31" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="205" cy="135" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="326" cy="31" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="326" cy="135" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M250 19L311 19" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="280" y="16" class="math blue" text-anchor="middle">I</text>
+<text x="326" y="88" class="math red" text-anchor="middle">U</text>
+<text x="327" y="62" class="math red" text-anchor="middle">+</text>
+<text x="327" y="115" class="math red" text-anchor="middle">−</text>
+</svg>

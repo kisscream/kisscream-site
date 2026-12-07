@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 231">
+<title>定子和转子每相绕组的电磁耦合</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M51 41H157 M51 180H157 M241 41H354V180H241" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="51" cy="41" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<circle cx="51" cy="180" r="3" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<g transform="translate(157 110.5) rotate(90)">
+<path d="M-69.5 0H-25 M25 0H69.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-25 0q5 -13 10 0q5 -13 10 0q5 -13 10 0q5 -13 10 0q5 -13 10 0" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="101" y="115.5" class="math" text-anchor="middle">e₁、eδ₁</text>
+<g transform="translate(241 110.5) rotate(90)">
+<path d="M-69.5 0H-25 M25 0H69.5" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-25 0q5 -13 10 0q5 -13 10 0q5 -13 10 0q5 -13 10 0q5 -13 10 0" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="293" y="115.5" class="math" text-anchor="middle">e₂、eδ₂</text>
+<path d="M87 29L137 29" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="114" y="19" class="math blue" text-anchor="middle">i₁</text>
+<path d="M269 29L328 29" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="298" y="19" class="math blue" text-anchor="middle">i₂</text>
+<text x="50" y="113" class="math" text-anchor="middle">U₁</text>
+<text x="157" y="210" class="" text-anchor="middle">定子一相</text>
+<text x="259" y="210" class="" text-anchor="middle">转子一相</text>
+<text x="127" y="70" class="math red" text-anchor="middle">−</text>
+<text x="127" y="154" class="math red" text-anchor="middle">+</text>
+<text x="269" y="70" class="math red" text-anchor="middle">+</text>
+<text x="269" y="154" class="math red" text-anchor="middle">−</text>
+</svg>

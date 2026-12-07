@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 210">
+<title>两组电源变换后</title>
+<style>text{font:16px system-ui,"Microsoft YaHei",sans-serif;fill:#193148}.math{font:italic 20px Georgia,serif}.small{font-size:13px}.blue{fill:#155b9c}.red{fill:#a73d29}.green{fill:#08745d}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#fffdfa"/>
+<path d="M39 181H420 M39 67H272" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(39 124) rotate(-90)">
+<path d="M-57 0H-12 M12 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="21" y="130" class="math" text-anchor="middle">3 A</text>
+<g transform="translate(109 124) rotate(90)">
+<path d="M-57 0H-16 M16 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="138" y="129" class="math" text-anchor="middle">2 Ω</text>
+<circle cx="109" cy="67" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="109" cy="181" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(174 124) rotate(-90)">
+<path d="M-57 0H-12 M12 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+<path d="M-8 0H8" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+</g>
+<text x="204" y="130" class="math" text-anchor="middle">6 A</text>
+<circle cx="174" cy="67" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="174" cy="181" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(241 124) rotate(90)">
+<path d="M-57 0H-16 M16 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="264" y="129" class="math" text-anchor="middle">2 Ω</text>
+<circle cx="241" cy="67" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<circle cx="241" cy="181" r="3" fill="#193148" stroke="#193148" stroke-width="2"/>
+<g transform="translate(311.22 67) rotate(0)">
+<path d="M-39.22 0H-12 M12 0H39.22" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="12" fill="#fffdfa" stroke="#193148" stroke-width="2"/>
+</g>
+<text x="311.22" y="42" class="math" text-anchor="middle">4 V</text>
+<text x="291.22" y="94" class="math red" text-anchor="middle">+</text>
+<text x="330.22" y="94" class="math red" text-anchor="middle">−</text>
+<g transform="translate(385.22 67) rotate(0)">
+<path d="M-34.78 0H-16 M16 0H34.78" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="385.22" y="42" class="math" text-anchor="middle">2 Ω</text>
+<g transform="translate(420 124) rotate(90)">
+<path d="M-57 0H-16 M16 0H57" fill="none" stroke="#193148" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-16" y="-6" width="32" height="12" fill="#e4eff8" stroke="#193148" stroke-width="2" rx="1"/>
+</g>
+<text x="450" y="129" class="math" text-anchor="middle">7 Ω</text>
+<path d="M429 88L429 110" fill="none" stroke="#155b9c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)"/>
+<text x="446" y="105" class="math blue" text-anchor="middle">I</text>
+</svg>
