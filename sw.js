@@ -2,7 +2,7 @@
    - 页面导航：网络优先 → 每次打开都拿最新 HTML（发版即时生效），断网回落缓存
    - 静态资源：缓存优先 + 后台静默更新（这次用旧的，下次自动换新）
    改了图片/图标不必手动改版本号，第二次打开就会自动更新 */
-const CACHE = 'KissCream-v36';
+const CACHE = 'KissCream-v37';
 const CORE = [
   './',
   './index.html',
@@ -12,7 +12,6 @@ const CORE = [
   './diy.html',
   './imitate.html',
   './rover.html',
-  './mama.html',
   './gk.js',
   './fonts/xingshu.css',
   './manifest.json',
@@ -49,6 +48,12 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  // Retired private resources must never be served from an old cache.
+  if (/\/(?:mama\.html|photos\/[1-8]\.jpg)$/.test(url.pathname)) {
+    e.respondWith(Promise.resolve(new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store' } })));
+    return;
+  }
 
   // 页面导航：网络优先，断网回落缓存
   if (req.mode === 'navigate') {

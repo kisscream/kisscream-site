@@ -970,15 +970,6 @@ var DATA = [
 
 ];
 
-/* 私人星球：妈妈生日页。默认不出现在星空里 */
-var PRIVATE = {
-  id:'mama', name:'生日 · 星屑成诗', href:'mama.html', badge:'私人', k:1.0, mine:true,
-  c1:'#ffb0d0', c2:'#8c2e57', ring:'rgba(255,170,205,.50)',
-  msgs:['这颗是你的私人星球：妈妈的生日页。',
-        '粒子倒计时 → 粒子写字 → 蛋糕点亮 → 握拳切蛋糕 → 张开双手展开照片墙。对着摄像头比手势就能一路玩下去。'],
-  tags:['手势交互','粒子动画','8 张照片'], cta:'进去看'
-};
-
 /* ========== 二、宇宙：粒子星空 ========== */
 var cv = document.getElementById('space');
 var ctx = cv.getContext('2d');
@@ -1145,7 +1136,7 @@ function hexA(hex, a){
     var cnv = document.createElement('canvas'); cnv.width = W; cnv.height = H;
     var g2 = cnv.getContext('2d');
     var A = hexRGB(d.c1), B = hexRGB(d.c2);
-    var gas = (d.id === 'aigc' || d.id === 'football' || d.id === 'mama');
+    var gas = (d.id === 'aigc' || d.id === 'football');
     var bands = gas ? 9 : 5;
     var img = g2.createImageData(W, H), px = img.data;
     for(var y=0;y<H;y++){
@@ -1444,8 +1435,8 @@ function clearSel(){
   document.body.classList.remove('sel');
   if(tipEl) tipEl.textContent = '点一颗星球，看它是什么';
 }
-/* ========== 五、私人星球：只有你能唤出来 ========== */
-var mineG = null, toastTm = 0;
+/* ========== 五、提示与键盘 ========== */
+var toastTm = 0;
 var toastEl = document.getElementById('toast');
 
 function toast(msg){
@@ -1456,40 +1447,9 @@ function toast(msg){
   toastTm = setTimeout(function(){ toastEl.classList.remove('on'); }, 2400);
 }
 
-function renderMine(openIt){
-  if(!mineG){
-    mineG = addPlanet(PRIVATE);
-    try{ localStorage.setItem('kc_mine','1'); }catch(e){}
-  }
-  if(openIt){
-    toast('这颗星球只有你能看见');
-    setTimeout(function(){ if(mineG) select(mineG); }, 720);
-  }
-}
-
-/* 1) 键盘连打 mama  2) 长按左上角 Logo 900ms  3) ?mine=1 或 #mine */
-var keys = '';
 document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape'){ clearSel(); return; }
-  if(!e.key || e.key.length !== 1) return;
-  keys = (keys + e.key.toLowerCase()).slice(-12);
-  if(keys.indexOf('mama') >= 0){ keys = ''; renderMine(true); }
+  if(e.key === 'Escape') clearSel();
 });
-
-var brandEl = document.getElementById('brand'), holdTm = 0;
-if(brandEl){
-  var holdStart = function(){
-    holdTm = setTimeout(function(){ renderMine(true); }, 900);
-  };
-  var holdEnd = function(){ clearTimeout(holdTm); };
-  brandEl.addEventListener('pointerdown', holdStart);
-  brandEl.addEventListener('pointerup', holdEnd);
-  brandEl.addEventListener('pointercancel', holdEnd);
-  brandEl.addEventListener('pointerleave', holdEnd);
-  brandEl.addEventListener('contextmenu', function(e){ e.preventDefault(); });
-}
-
-/* 解锁判定放在初始化之后（见文件末尾），那时 W/H 才量得准 */
 
 /* ========== 六、装到桌面 + 尺寸 + 主循环 ========== */
 var installBtn = document.getElementById('installBtn');
@@ -1564,12 +1524,6 @@ resize();
 for(var n=0; n<DATA.length; n++) addPlanet(DATA[n]);
 requestAnimationFrame(frame);
 
-/* 初始化完成后再亮出私人星球 */
-try{
-  if(localStorage.getItem('kc_mine') === '1') renderMine(false);
-}catch(e){}
-
-if(/[?&]mine=1/.test(location.search) || location.hash === '#mine') renderMine(true);
 
 if('serviceWorker' in navigator && location.protocol === 'https:'){
   navigator.serviceWorker.register('./sw.js').catch(function(){});
